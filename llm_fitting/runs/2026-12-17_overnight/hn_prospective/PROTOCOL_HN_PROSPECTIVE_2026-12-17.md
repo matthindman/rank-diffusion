@@ -200,3 +200,35 @@ the run Hacker News 2018-12…2022-12 becomes DEVELOPMENT and is logged in
 `EXPOSURE_LEDGER.md`; Gate v1 rows go to `GATE_LEDGER.md`; the result goes to
 MODEL_STATUS. No hostnames are printed in committed outputs except in a
 clearly labelled descriptive table written after the run.
+
+## 8. Amendments made after the protocol commit (a8cc0a6) and before any registered-window value was seen
+
+The download ran blind (counts only) while the runner was written and dry-run. Each amendment
+below was made before the intake report or any statistic of the registered window was produced.
+
+- **A1 C2 fallback.** The synthetic dry run found that the frozen C2 constructor
+  (`parsimony_combo_check.fit_combo_arms`) divides by the Gaussian base fit's jump rate, which is
+  zero when that fit switches jumps off while the meta fit keeps them. Rule: C2 is then "not run"
+  for that fit (E3 omits it; in E4 the arm is dropped at every origin), and G3 is "not
+  adjudicated". The frozen file is not edited.
+- **A2 `RWemp` members.** Fork C's note (`ml_baseline/API_READY.md`) shows that fixed quantile
+  members score about 2% too low under the fair ensemble CRPS, which assumes exchangeable draws.
+  The registered `RWemp` (members at j/40) is run and scored as registered (G2). An extra arm,
+  `B_rw_emp_iid`, draws its 39 members IID from the same empirical increments, and is reported
+  beside it.
+- **A3 GBM frozen.** `ml_baseline/gbm_forecaster.py`, sha256 `9600410379c7f7a1…eb471`
+  (version `gbm_ls_v1`), frozen at 20:55 JST before the runner commit. Its members are IID draws
+  from out-of-sample standardized residuals (its API note), not j/40 quantiles. It is run with
+  `OMP_NUM_THREADS=4`.
+- **A4 ties.** Weekly ranks break ties by domain id, which is the alphabetical order of hostnames
+  (the `_rank_within` convention of ordering by entity id). Small point totals tie often on Hacker
+  News.
+- **A5 dependencies.** `FROZEN_HASHES.json` also pins the modules the frozen files import:
+  `parsimony_ablation_g2.py`, `rankdiff_kalman.py` and `fable_v2/common_rankdiff_fable.py`. The
+  runner's own hash is the one in the commit that adds it.
+- **A6 dry runs.**
+  - The builder and every runner stage ran in quick mode on a synthetic download of 3,000
+    domains.
+  - The runner's E2 path ran on the development panel `reddit_submissions_long`, written in the
+    runner's input format by `dryrun_dev_panel.py`. Its job was to reproduce the recorded tail
+    and temperament statistics. The comparison is in the run report.

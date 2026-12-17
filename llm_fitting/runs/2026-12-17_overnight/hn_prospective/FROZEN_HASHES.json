@@ -1,0 +1,14 @@
+{
+ "runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py": "3ac654e22618e171e0a1bb665f17aea9c230ecfc62aabae3fa81b03334b9e58b",
+ "runs/2026-11-25_common_model/round10_council/parsimony_fit_helper.py": "2fde7dc67c9cc3f3085017e484950a9e79817b83947bb6762997f7ac5c5c4bcc",
+ "runs/2026-11-25_common_model/round10_council/parsimony_combo_check.py": "457873a7eae8e25cbb049bcf8fed6bf8bce6727eddc0586cd2fc2b6d2b966b45",
+ "runs/2026-11-25_common_model/round10_council/parsimony_ablation_g2.py": "2513df0a9e04fdb0a8ec30606e8cb207e10d5b99f90465007244ae4791045d8e",
+ "runs/2026-11-25_common_model/rival_models_2026-12-10/rival_models_suite.py": "9e5c10b89d049b137db4feaadf71611ea94eac96503cb02c982ba90f9e36e7f3",
+ "runs/2026-11-25_common_model/round3_gold_benchmark.py": "44d68fa134b8e3905630ec9baaaeac20899a87dbdd218d1a204561064065b6c5",
+ "runs/2026-11-25_common_model/round3_frozen_gate.py": "616ba88dc08d7f2cb5e94952b2d44aeda8b812220a68b61631e26dffd1cd15fd",
+ "rankdiff_kalman.py": "20496a90b6c9003b1f0bc457bcbe2160ca97be830612732ad995cfccf8977c7f",
+ "runs/2026-11-25_common_model/fable_v2/diag_variogram_shape.py": "27a619efce3397415505659acdc8139ff35d7f0af5faf280418f8ac7aacec784",
+ "runs/2026-11-25_common_model/fable_v2/common_rankdiff_fable.py": "854adf9bfcaf0cb400be5f7936ce48bc848ad2397d8b22cf89238c539be2d765",
+ "runs/2026-12-17_overnight/ml_baseline/gbm_forecaster.py": "9600410379c7f7a1514b6056005cb715e17243a6f536e5f3800b9e80dd3eb471",
+ "runs/2026-12-17_overnight/hn_prospective/hn_build_panel.py": "f36f7610376cc9bab878cae1b8af75b73b6da404f3cab6cdb0dace7c88ddd298"
+}
