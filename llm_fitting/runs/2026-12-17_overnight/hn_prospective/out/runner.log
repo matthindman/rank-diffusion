@@ -1,0 +1,1222 @@
+waiting for a heavy-job slot; held by:
+  pid 93699 since 2026-12-17 21:14:46 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/diagnose_presence_conditioning.py
+  pid 92067 since 2026-12-17 21:13:25 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels instagram_hm --tag IG
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 93517 since 2026-12-17 21:17:17 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/mechanism_jumps :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u run_posthoc.py reddit_submissions_long
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:252: RuntimeWarning: Mean of empty slice
+  Xb[b] = np.where(cnt >= 7, np.nanmean(blk, axis=0), np.nan)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:161: RuntimeWarning: divide by zero encountered in divide
+  ratio = m[:, 2].mean(axis=0) / m[:, 0].mean(axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/hn_runner.py:153: RuntimeWarning: All-NaN slice encountered
+  score = np.nanmedian(np.abs(diff), axis=0)
+E2 done 1.9s
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+
+=== GOAL 1 RIVAL BENCHMARK: hacker_news_domains (20 seeds) ===
+  EMP: bnd=nan t10=0.133 k64=0.333 k4=0.188 r1=0.223 hd=nan dep=0.1425
+  M0_R6              (12) | bnd=  nan t10=0.200 k64=0.333 k4=0.150 r1=0.922 hd=  nan dep=0.1735 maxX= 12.1
+  P4_m3_9sc          ( 9) | bnd=  nan t10=0.267 k64=0.400 k4=0.144 r1=0.773 hd=  nan dep=0.1708 maxX= 10.7
+  R0_rw_raw          ( 1) | bnd=0.821 t10=0.583 k64=0.600 k4=0.429 r1=0.201 hd=0.080 dep=0.0218 maxX= 96.9
+  R1_gibrat_core     ( 6) | bnd=  nan t10=0.200 k64=0.200 k4=0.181 r1=0.839 hd=  nan dep=0.1773 maxX= 12.5
+  R2_ar1_fixedhome   ( 5) | bnd=  nan t10=0.233 k64=0.200 k4=0.165 r1=0.863 hd=  nan dep=0.1777 maxX= 12.6
+  R3_firm_gabaix     ( 6) | bnd=  nan t10=0.183 k64=0.200 k4=0.169 r1=0.872 hd=  nan dep=0.1823 maxX= 12.0
+  R4_atlas_smooth    ( 6) | bnd=  nan t10=0.183 k64=0.267 k4=0.158 r1=0.889 hd=  nan dep=0.1813 maxX= 12.1
+  R5_neutral_wf      ( 4) | bnd=  nan t10=0.067 k64=0.000 k4=0.083 r1=0.000 hd=  nan dep=0.0581 maxX=  8.8
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:386: RuntimeWarning: Mean of empty slice
+  dB = dB - np.nanmean(dB, axis=1, keepdims=True)
+  R6_iniguez_flux    ( 4) | bnd=  nan t10=  nan k64=  nan k4=  nan r1=0.694 hd=  nan dep=0.5140 maxX=  8.5
+  [hacker_news_domains Goal 1 done in 11.5s]
+Saved /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/out/rival_g1_hacker.json (11.5s)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+  G1 P4_m3_9sc_suiteA     bnd=nan t10=0.267 dep=0.1708
+  G1 A2_svol0             bnd=nan t10=0.200 dep=0.1781
+  G1 A3_s2var             bnd=nan t10=0.200 dep=0.1735
+  G1 C2_9sc_pure_param    bnd=nan t10=0.183 dep=0.1696
+E3 done 22.7s
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+  origin T0=78: N=1280 cohort=271 done in 35.1s
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+  origin T0=98: N=1280 cohort=260 done in 37.8s
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+  origin T0=118: N=1280 cohort=276 done in 40.8s
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+  origin T0=139: N=1280 cohort=257 done in 45.8s
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+  origin T0=159: N=1280 cohort=261 done in 46.6s
+E4 done 206.3s
+
+================ EXACT FROZEN GATE v1: hacker_news_domains ================
+  T=212 K=320 test_len=53 origins=[53, 80, 106, 132, 159] hor=[1, 4, 13]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1708: RuntimeWarning: Mean of empty slice
+  mean_X_i = np.nanmean(X_tr, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: divide by zero encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: overflow encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: invalid value encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: divide by zero encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: overflow encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: invalid value encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: divide by zero encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: overflow encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: invalid value encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+    T0= 53 | base=0.759 | S2=1.509 (ci=True, w1=2.6) | S3=1.612 (ci=True, w1=1.6)
+           | S2 moment err: dRank1:0.06 dRank4:0.09 dRank13:0.09 coll1:8.78 coll5:0.03 coll20:0.01
+           | S3 moment err: dRank1:0.00 dRank4:0.00 dRank13:0.03 coll1:9.60 coll5:0.03 coll20:0.01
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1708: RuntimeWarning: Mean of empty slice
+  mean_X_i = np.nanmean(X_tr, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: divide by zero encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: overflow encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: invalid value encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: divide by zero encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: overflow encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: invalid value encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: divide by zero encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: overflow encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: invalid value encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+    T0= 80 | base=0.138 | S2=0.477 (ci=True, w1=7.1) | S3=0.452 (ci=True, w1=6.5)
+           | S2 moment err: dRank1:0.00 dRank4:0.00 dRank13:0.11 coll1:2.71 coll5:0.04 coll20:0.01
+           | S3 moment err: dRank1:0.06 dRank4:0.06 dRank13:0.00 coll1:2.54 coll5:0.04 coll20:0.00
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1708: RuntimeWarning: Mean of empty slice
+  mean_X_i = np.nanmean(X_tr, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+    T0=106 | base=0.157 | S2=0.421 (ci=False, w1=4.0) | S3=0.383 (ci=True, w1=3.7)
+           | S2 moment err: dRank1:0.14 dRank4:0.10 dRank13:0.03 RACF1:0.66 coll1:1.92 coll5:0.09 coll20:0.01
+           | S3 moment err: dRank1:0.07 dRank4:0.03 dRank13:0.03 RACF1:0.35 coll1:2.08 coll5:0.10 coll20:0.02
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:967: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1708: RuntimeWarning: Mean of empty slice
+  mean_X_i = np.nanmean(X_tr, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+    T0=132 | base=0.255 | S2=0.673 (ci=False, w1=11.1) | S3=0.673 (ci=False, w1=11.1)
+           | S2 moment err: dRank1:0.14 dRank4:0.14 dRank13:0.03 RACF1:0.48 coll1:3.85 coll5:0.07 coll20:0.00
+           | S3 moment err: dRank1:0.14 dRank4:0.14 dRank13:0.03 RACF1:0.48 coll1:3.85 coll5:0.07 coll20:0.00
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1666: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1667: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1668: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: divide by zero encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: overflow encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1812: RuntimeWarning: invalid value encountered in matmul
+  x_new = xi_sub @ FT
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: divide by zero encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: overflow encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1843: RuntimeWarning: invalid value encountered in matmul
+  S = np.maximum(HP @ H_vec + R_obs[u], 1e-8)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: divide by zero encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: overflow encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/frozen/common_rankdiff.py:1845: RuntimeWarning: invalid value encountered in matmul
+  innov = Xc[t, u] - (x_st[u] @ H_vec)
+    T0=159 | base=0.140 | S2=0.485 (ci=False, w1=16.1) | S3=0.356 (ci=False, w1=16.4)
+           | S2 moment err: dRank1:0.22 dRank4:0.17 dRank13:0.13 RACF1:0.54 coll1:2.27 coll5:0.00 coll20:0.05
+           | S3 moment err: dRank1:0.22 dRank4:0.17 dRank13:0.13 RACF1:0.41 coll1:1.50 coll5:0.01 coll20:0.05
+  SUMMARY hacker_news_domains: base=0.290±0.238 | S2=0.713±0.407 (cov=40%, wins=0/5) | S3=0.695±0.472 (cov=60%, wins=0/5, vsS2=3/5)
+E5 done 11.3s
+{
+ "H1": {
+  "stat": 0.9943374858437146,
+  "rule": ">= 0.85",
+  "passed": true
+ },
+ "H2": {
+  "stat": {
+   "13": 1.3892214101986673,
+   "26": 1.3463692184636618,
+   "52": 1.3040336320413652
+  },
+  "rule": "> 1.3 at 13, 26, 52",
+  "passed": true
+ },
+ "H2b": {
+  "stat": {
+   "26": 1.1630218520975304,
+   "52": 1.2647457275757015
+  },
+  "rule": "> 1.3 at block lags 2 and 4",
+  "passed": false
+ },
+ "H3": {
+  "stat": 1.9100898463816842,
+  "null_q95": 1.3470908462691862,
+  "rule": ">= 2.0 and > null q95",
+  "passed": false
+ },
+ "H4": {
+  "stat": [
+   0.9060558151761626,
+   0.9075213794845869,
+   0.9184776469438027,
+   0.8989615846808243,
+   0.8876796242325475
+  ],
+  "rule": "in [0.86, 0.94] at >= 4/5 horizons",
+  "passed": true
+ },
+ "H5": {
+  "stat": {
+   "lr_crps_P4_vs_rankbin": [
+    [
+     0.31892867957939297,
+     0.3901737697764224
+    ],
+    [
+     0.34332311962495343,
+     0.3954143182642707
+    ],
+    [
+     0.3458439508139665,
+     0.40021724335050957
+    ],
+    [
+     0.3284547835160584,
+     0.38141861211458206
+    ],
+    [
+     0.363822573623141,
+     0.42035670102414835
+    ]
+   ],
+   "mae_P4kalman_vs_ewma": [
+    [
+     1.0701652605791696,
+     1.0810052164135595
+    ],
+    [
+     1.0701054278861721,
+     1.0765129785784648
+    ],
+    [
+     1.0905184066821636,
+     1.0874999089071646
+    ],
+    [
+     1.0922390968432758,
+     1.098908142148432
+    ],
+    [
+     1.113453386479698,
+     1.1122081835156534
+    ]
+   ]
+  },
+  "rule": "P4 lower at >= 4/5 horizons on both",
+  "passed": false
+ },
+ "H6": {
+  "stat": {
+   "R0_rw_raw": 5,
+   "R2_ar1_fixedhome": 0,
+   "R5_neutral_wf": 5,
+   "R6_iniguez_flux": 5
+  },
+  "rule": "P4 lower at >= 4/5 horizons vs every off-the-shelf rival",
+  "passed": false
+ },
+ "H7": {
+  "stat": {
+   "R1_gibrat_core": -2.0417020685176572,
+   "R3_firm_gabaix": -1.6525550113405898,
+   "R4_atlas_smooth": -1.6464209092187487
+  },
+  "rule": "rival worse than P4 (mean rel X-CRPS over horizons > 0) for each",
+  "passed": false
+ },
+ "H8": {
+  "stat": -2.3051517547605735,
+  "rule": "|P4 vs M0_R6| <= 2%",
+  "passed": false
+ },
+ "H9": {
+  "stat": {
+   "26": 3.3051865087466736,
+   "52": 3.987150188493014
+  },
+  "rule": "A3 worse than M0_R6 at head, h=26 and 52",
+  "passed": true
+ },
+ "G1": {
+  "stat": {
+   "h1": 0.5968478195286397,
+   "long": {
+    "13": -0.5425202572941753,
+    "26": 1.7002860706905394,
+    "52": -4.1791490571889
+   }
+  },
+  "rule": "GBM better at h=1; |GBM vs P4| <= 5% at h >= 13",
+  "passed": false
+ },
+ "G2": {
+  "stat": 5,
+  "rule": "P4 beats RWemp at >= 3/5 horizons",
+  "passed": true
+ },
+ "G3": {
+  "stat": null,
+  "rule": "|C2 vs P4| <= 2%",
+  "passed": null,
+  "note": "not adjudicated: C2 not constructible at some origin"
+ },
+ "H10": {
+  "stat": {
+   "p4": 0.1708125994582198,
+   "emp": 0.1424653113907712,
+   "ratio": 1.1989767740000525
+  },
+  "rule": "ratio in [0.67, 1.5]",
+  "passed": true
+ },
+ "H11": {
+  "stat": {
+   "A3": 0.1734883513572038,
+   "P4_suiteA": 0.1708125994582198
+  },
+  "rule": "A3 >= P4",
+  "passed": true
+ },
+ "H12": {
+  "stat": {
+   "s2_rel": 0.7132869723791939,
+   "s2_sd": 0.4070017034817327,
+   "base_rel": 0.28989669762491455,
+   "wins": 0
+  },
+  "rule": "S2 beats persistence on >= 3/5 splits",
+  "passed": false
+ }
+}
