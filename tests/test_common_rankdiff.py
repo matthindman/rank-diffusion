@@ -438,6 +438,28 @@ def test_model_increment_ratio_gaussian_is_one():
     assert np.all(np.abs(r - 1.0) < 0.05)
 
 
+def test_model_increment_ratio_jump_dist_respected():
+    """_model_increment_ratio matches Gaussian (~1.0) vs Laplace (~0.528) jump-mark laws."""
+    zeros = np.array([0.0])
+    jump = (1.0, np.array([1.0]))
+    r_g = cr._model_increment_ratio(
+        zeros, zeros, zeros, phi=0.5, s_vol=0.0, pool=np.array([0.0]),
+        innov_mode="gaussian", H=2, jump=jump, jump_dist="gaussian", n_mc=65536,
+    )
+    r_l = cr._model_increment_ratio(
+        zeros, zeros, zeros, phi=0.5, s_vol=0.0, pool=np.array([0.0]),
+        innov_mode="gaussian", H=2, jump=jump, jump_dist="laplace", n_mc=65536,
+    )
+    assert abs(r_g[0, 0] - 1.0) < 0.03
+    laplace_exact = (math.sqrt(2.0) * math.log(2.0) / cr.IQR_TO_SD) ** 2  # ~0.5280
+    assert abs(r_l[0, 0] - laplace_exact) < 0.03
+    with pytest.raises(ValueError, match="Unknown jump_dist"):
+        cr._model_increment_ratio(
+            zeros, zeros, zeros, phi=0.5, s_vol=0.0, pool=np.array([0.0]),
+            innov_mode="gaussian", H=2, jump=jump, jump_dist="invalid", n_mc=64,
+        )
+
+
 def test_jumps_inactive_on_jump_free_gaussian_panel():
     """No lasting-variance gap -> opt-in robust fit keeps jumps off and 11 scalars."""
     p_true, L0 = _make_planted_params(

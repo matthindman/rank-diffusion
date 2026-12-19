@@ -804,6 +804,7 @@ def _model_increment_ratio(
     surge: tuple[float, float, float, np.ndarray] | None = None,
     drift: tuple[float, float] | None = None,
     jump: tuple[float, np.ndarray] | None = None,
+    jump_dist: str = "gaussian",
     n_mc: int = 16384,
     seed: int = 4242,
 ) -> np.ndarray:
@@ -865,8 +866,13 @@ def _model_increment_ratio(
     jump_cum = None
     if jump is not None and jump[0] > 0.0:
         hits = rng.random((H, n_mc)) < float(jump[0])
-        jl = np.where(rng.random((H, n_mc)) < 0.5, -1.0, 1.0) * rng.standard_exponential((H, n_mc)) / math.sqrt(2.0)
-        jump_cum = np.cumsum(hits * jl, axis=0)
+        if jump_dist == "laplace":
+            jm = np.where(rng.random((H, n_mc)) < 0.5, -1.0, 1.0) * rng.standard_exponential((H, n_mc)) / math.sqrt(2.0)
+        elif jump_dist == "gaussian":
+            jm = rng.standard_normal((H, n_mc))
+        else:
+            raise ValueError(f"Unknown jump_dist: {jump_dist!r}")
+        jump_cum = np.cumsum(hits * jm, axis=0)
 
     out = np.full((nb, H), np.nan)
     for b in range(nb):
@@ -1106,7 +1112,8 @@ def estimate_common(
             ratio_j = None
             D_extra = None
             for _it in range(n_it):
-                s_sc_b = _surge_scale_of(_b_xi_of(fit_j["vxi_b"]), band_z, z_K)
+                b_xi_it = _b_xi_of(fit_j["vxi_b"])
+                s_sc_b = _surge_scale_of(b_xi_it, band_z, z_K) if jump_dist == "laplace" else _jump_scale_of(b_xi_it, band_z, z_K)
                 jump_arg = None
                 D_extra = None
                 if c_j > 0.0:
@@ -1119,7 +1126,7 @@ def estimate_common(
                 drift_arg = (fit_j["decline_var"], fit_j["decline_rho"]) if fit_j["decline_var"] > 0.0 else None
                 ratio_j = _model_increment_ratio(
                     fit_j["sL2_b"], fit_j["vxi_b"], fit_j["so2_b"], fit_j["phi"], s_vol, pool_mc, innov_mode, H,
-                    surge=surge_arg, drift=drift_arg, jump=jump_arg,
+                    surge=surge_arg, drift=drift_arg, jump=jump_arg, jump_dist=jump_dist,
                 )
                 with np.errstate(all="ignore"):
                     D_target = np.where(np.isfinite(ratio_j) & (ratio_j > 1e-6) & np.isfinite(D_rob),
@@ -1130,7 +1137,8 @@ def estimate_common(
             # h > ROBUST_H_MAX: how far the IQR has absorbed jumps by h = 26..52 is set by lambda h.
             # The weekly jump variance lam_c is fixed ONCE from the jump-free robust core (iterating it
             # against the jump-aware core erodes the diffusive core band by band; recorded in EXPERIMENT_LOG).
-            s_sc_b = _surge_scale_of(_b_xi_of(fit_j["vxi_b"]), band_z, z_K)
+            b_xi_end = _b_xi_of(fit_j["vxi_b"])
+            s_sc_b = _surge_scale_of(b_xi_end, band_z, z_K) if jump_dist == "laplace" else _jump_scale_of(b_xi_end, band_z, z_K)
             jump_arg = (lam_j, math.sqrt(c_j) * s_sc_b) if c_j > 0.0 else None
             D_extra = (lam_c * (s_sc_b[:, None] ** 2)) * hs[None, :] if c_j > 0.0 else None
             surge_arg = None
@@ -1140,7 +1148,7 @@ def estimate_common(
             drift_arg = (fit_j["decline_var"], fit_j["decline_rho"]) if fit_j["decline_var"] > 0.0 else None
             ratio_j = _model_increment_ratio(
                 fit_j["sL2_b"], fit_j["vxi_b"], fit_j["so2_b"], fit_j["phi"], s_vol, pool_mc, innov_mode, H,
-                surge=surge_arg, drift=drift_arg, jump=jump_arg,
+                surge=surge_arg, drift=drift_arg, jump=jump_arg, jump_dist=jump_dist,
             )
             var_model = (2.0 * fit_j["so2_b"][:, None] + 2.0 * fit_j["vxi_b"][:, None] * (1.0 - fit_j["phi"] ** hs)[None, :]
                          + fit_j["sL2_b"][:, None] * hs[None, :])

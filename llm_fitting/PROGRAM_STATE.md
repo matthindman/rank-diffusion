@@ -1,6 +1,6 @@
 # Program state — one-page orientation
 
-**As of 2026-11-26** (pointers to §2z-ea and §2z-eb added on 2026-11-26; pointers to §2z-dx, §2z-dy, and §2z-dz added on 2026-11-25; the paragraphs on §2z-da … §2z-dv date from 2026-10-18 to 10-22 and the rest from 2026-10-13 to 10-15). This page is a digest for starting a session quickly.
+**As of 2026-11-26** (pointers to §2z-ea and §2z-eb added on 2026-11-26; pointers to §2z-dx, §2z-dy, and §2z-dz added on 2026-11-25 and §2z-dw on 2026-11-10; the paragraphs on §2z-da … §2z-dv date from 2026-10-18 to 10-22 and the rest from 2026-10-13 to 10-15). This page is a digest for starting a session quickly.
 It goes stale; MODEL_STATUS.md is the record and wins every disagreement.
 A session that finds this page out of date says so and corrects it in the
 same commit as its own record entry. It is rewritten whenever the owner
@@ -492,6 +492,11 @@ spine, "size does not protect", and the model and momentum. The outline
     3. a joint re-estimation of fixed differences with boosts present;
     4. a longer Facebook history;
     5. comments in Table 1.
+- **Takeover assessment and plan (§2z-dw, 2026-11-10; PLANNING ONLY, nothing adopted, nothing run).**
+  `TAKEOVER_ASSESSMENT_AND_PLAN_FABLE_2026-11-10.md`, by a new model at the owner's request.
+  - **Reading:** the manuscript's ceiling is evidence, not text. No further referee rounds are proposed until new evidence exists.
+  - **Proposed order:** a number manifest and reference audit; a blind re-implementation of the headline estimators; a reference model of about ten scalars; bounded innovations and a deconvolved starting ladder; third-moment measurements of the asymmetry; then one frozen protocol run once on several new ladders (Wikipedia from 2015 first), and the paper rebuilt around what is confirmed.
+  - **Waiting for the owner:** the eight decisions in the document's section 8.
 - **Common Rank-Diffusion model Stages 1–4 (§2z-dx, 2026-11-25; EXPLORATORY DEVELOPMENT, opt-in only, nothing adopted, zero sealed contact).**
   `llm_fitting/common_rankdiff.py`, `tests/test_common_rankdiff.py` (9/9 passing; full suite 592 passed, package 8 passed, legacy guard 14/15 churn 0.013), full atlas & report in `llm_fitting/runs/2026-11-25_common_model/REPORT.md`.
   - **Stage 2 (11 scalars, `asymmetry=False`):** closed-form moment-identified core fixing V2 temperament bias, rank-20 drift freeze, `expm1` blowups, $c=0.96$ starting ladder, departure crossing composition (`98.9–100%`), and calendar-aligned 2-state Kalman + EB $\hat{v}_i$ endpoint forecasts (beats `no_change`, `rank_bin`, and no-EB on 16/17 cells).

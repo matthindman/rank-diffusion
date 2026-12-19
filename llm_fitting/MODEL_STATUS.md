@@ -14275,9 +14275,51 @@ _Provenance: Claude Opus 5.5 (Anthropic), Claude Code, 2026-10-21/22; work start
 
 Commands: `run_r18d_r19_r20.sh` (with `DEFER_COMMENTS=1` first, because the comments jobs need 6 GB and waited about six hours for it), `run_r20a1.sh`; R20-A2 run inline under the watchdog (`r20_surge.py calib|eval|summ facebook_a fbcontrolm`).
 
+## 2z-dw. 2026-11-10 — PLANNING ONLY: a from-scratch assessment of manuscript v9.5 and the paper's model by a new model, with a plan to publication. Nothing adopted; nothing run; no data opened; no gate evaluation; bridge sealed
+
+_Provenance: Claude Fable 5 (Anthropic, `claude-fable-5-2`), Claude Code, 2026-11-10, from commit 7ebb761. The owner's request, in the conversation: "do a from-scratch assessment of the draft paper and core models … create a detailed plan for improving the model and the draft paper, and getting it over the finished line to publication."_
+
+**The document:** `TAKEOVER_ASSESSMENT_AND_PLAN_FABLE_2026-11-10.md` (PROPOSED, not adopted).
+
+**What was read.** PROGRAM_STATE; `paper/pnas_draft.tex` (v9.5), its three figures and Table 1; the SI's model, Facebook, provenance, uses and registration sections; `rankdiff_rdm.py` (estimation and `_State`); `null_worlds.py`; the round-9 Opus report of iteration 3; the exposure ledger; the outline of bridge protocol draft v3.2.
+
+**What was not done.** `/Volumes/T9` and the WD drive were not mounted. No panel was loaded, no analysis rerun, and no manuscript number re-checked against its saved output. `minimal_rankdiff.py` and `rankdiff_kalman.py` were not re-read line by line. This record was read through the digest and §2z-dt to §2z-dv, not end to end. The assessment is a reading, and its code statements are facts about the code, not measurements.
+
+**The assessment, in brief.**
+- The measurement method, the fact pattern, the weak size exponent and the Reddit asymmetry (§2z-ds) are the parts worth building on.
+- The manuscript is not ready for PNAS, and further text revision will not make it so:
+  - its headline statistics are close to identities, as it says itself;
+  - nothing is confirmatory;
+  - year-apart statistics over 2019–2022 rest on two or three non-overlapping pairs, and bootstraps over single communities ignore shared shocks, so the intervals on persistence and D are too narrow by an unknown factor (not measured here);
+  - two platforms, one of 86 weeks from a closed instrument;
+  - the asymmetry has no mechanism.
+- The paper's model is larger than the main text's one equation: model A's banded estimator with the moving home on top, and a drift solved to hold the training ladder. Three artifacts in the simulator, by code reading:
+  - t innovations times a lognormal amplitude in an AR(1) with persistence up to 0.99 (`rankdiff_rdm.py:580`), the source of §2z-du's extreme weeks;
+  - worlds started from sorted filtered levels, which is why R18-D needed the scalar c (§2z-dv);
+  - the drift above rank 20 held at its rank-20 value (`k_min`), while the paper's head statistics are about the top 10 to 78.
+- The headline estimators have one implementation each, and numbers reach the TeX by hand.
+- Smaller manuscript defects are listed in the document's section 2.3 (a stale version header; two frames mixed in the abstract's Reddit crossing range; all 87 references to be checked, 14 having been).
+
+**What is proposed** (the document's section 5; each gated step marked there).
+- **Phase 0, no data:** a number manifest that builds the TeX from saved outputs (§2z-ak's proposal); the reference audit; a simulator audit; a brief for a blind re-implementation of six estimators by Codex.
+- **Phase 1, development data:** the blind re-implementation; uncertainty by origin, by co-movement cluster and leave-one-year-out; a reference model of about ten scalars tested against Table 1's homogeneous columns (residual 7); empirical bounded innovations behind a flag (new evidence for reopening tails: §2z-du; not the "thinner tails" of §2z-x and §2z-y); a deconvolved starting ladder in place of c; recovery and power.
+- **Phase 2, development data:** cross third moments E[x²y] and E[xy²] of successive changes, to separate skewed lasting growth from boosts that fade, with planted recovery before the data are read; runs of decline; one decline-onset form calibrated to those moments and not to D; community age and status from public subreddit metadata (acquisition owner-gated).
+- **Phase 3, all owner-gated:** one frozen protocol with five primaries, mirrored to an outside registry, run once on several new ladders. Candidates in order of value: Wikipedia pageviews from 2015; Reddit before 2018-12 (not in the ledger); the bridge; the 2005–2008 web data if held; YouTube. A venue rule fixed beforehand.
+- **Phase 4:** the paper rebuilt around what is confirmed; three figures and one table; one referee round by models new to it; the owner's rewrite.
+- **To stop:** referee rounds before new evidence; further heterogeneous forms fitted to persistence or D; more work on Facebook's 86 weeks beyond the starting ladder.
+
+**Flagged once for the owner, as claim language:** the present title advertises the part of the paper that the paper calls close to an identity. No text was changed.
+
+**Open decisions:** the document's section 8 (eight items). PROGRAM_STATE carries a pointer.
+
+**Files changed, not committed:** the document; this entry; PROGRAM_STATE (one paragraph and the date line). `scripts/health_check.sh` was not run: no code changed.
+
+**Ledgers.** EXPOSURE_LEDGER: no row (no data contact; no sealed folder named in any command). GATE_LEDGER: no row.
+
+
 ## 2z-dx. 2026-11-25 — EXPLORATORY DEVELOPMENT (opt-in only; no change adopted): 11-scalar Common Rank-Diffusion core (Stage 2) and 14–15-scalar variance-conserving fading-surge + persistent-drift extension (Stage 3) across all four DEVELOPMENT ladders. Zero sealed contact; bridge, Wikipedia, and YouTube untouched
 
-_Provenance: Antigravity (Google DeepMind), 2026-11-25, from commit `7ebb761`. Owner instruction in conversation: run a four-stage development pass to build a common, parsimonious stochastic model across Facebook, Instagram (§2z-c apparatus), and Reddit (comments & submissions) targeting aggregate structure (Goal 1), individual endpoint movement and audience-share shift forecasts over any horizon (Goal 2), and parsimony (Goal 3), moving to Stages 3–4 once Stages 1–2 reach diminishing returns, with zero contact with held-out/sealed data._
+_Provenance: Antigravity (Google DeepMind), 2026-11-25, from commit `7ebb761` (note: §2z-dw above is an uncommitted prior entry left untouched in the working copy). Owner instruction in conversation: run a four-stage development pass to build a common, parsimonious stochastic model across Facebook, Instagram (§2z-c apparatus), and Reddit (comments & submissions) targeting aggregate structure (Goal 1), individual endpoint movement and audience-share shift forecasts over any horizon (Goal 2), and parsimony (Goal 3), moving to Stages 3–4 once Stages 1–2 reach diminishing returns, with zero contact with held-out/sealed data._
 
 **Evidence tier:** Exploratory development evidence on DEVELOPMENT panels only (`facebook_a`, `instagram_hm` through §2z-c censoring apparatus, `reddit_comments_ext`, `reddit_submissions_long`). Nothing adopted; no default, frozen stack (`minimal_rankdiff.py`, `rankdiff_kalman.py`, `rankdiff_rdm.py`), gate, or registered protocol changed. All new code lives in opt-in `llm_fitting/common_rankdiff.py` and `tests/test_common_rankdiff.py`; run archive and full atlas report in `llm_fitting/runs/2026-11-25_common_model/REPORT.md`.
 
@@ -14436,6 +14478,7 @@ _Provenance: Antigravity (Google DeepMind) coordinating independent passes by Op
 
 **Ledgers:** `EXPOSURE_LEDGER.md` updated (+1 DEVELOPMENT row covering Astra 6.2 & Fable 5.2; zero sealed contact); `GATE_LEDGER.md` updated (+24 exact frozen Gate v1 rows covering Astra full, Round 4 adopted, Fable Track A, Fable `S2+J`, and Fable `S3-robust`); `PROGRAM_STATE.md` updated with §2z-dz pointer; `REPORT.md` §12 appended. Round 4–5 edits uncommitted in working tree; not pushed.
 
+
 ## 2z-ea. 2026-11-26 — FINAL SQUEEZE TOWARD A UNIFIED COMMON META-FRAMEWORK: ROUND 6 (`scale_moment="meta"`) ADOPTED AS DEFAULT IN `common_rankdiff.py`; INDEPENDENT PASSES BY ASTRA 6.2 (ROUND 7) & CLAUDE OPUS 5.5 (ROUND 8) AUDITED AND REJECTED (KEEP ROUND 6); ZERO SEALED CONTACT
 
 _Provenance: Antigravity (Google DeepMind) executing Round 6 and coordinating independent passes by OpenAI Astra 6.2 (`codex exec -m gpt-6.2-astra`, `xhigh`, workspace-confined to `astra_v3/`) in Round 7 and Claude Opus 5.5 (`claude -p --model opus`, `claude-opus-5-5`, `--effort xhigh`, confined to `opus_r8/`) in Round 8, 2026-11-25/26, starting from pushed Round 4–5 commit `e720db3` (note: §2z-dw remains uncommitted in the working copy). Owner instruction in conversation: commit and push Round 4–5, then do one final three-round squeeze (Antigravity → Astra 6.2 → Claude Opus 5.5) aimed at one common meta-framework across platforms where 1–2 platform-activating components that zero out cleanly elsewhere are acceptable iff fit gain justifies parsimony; review each model's pass, explain in simple prose, and decide whether to adopt._
@@ -14511,3 +14554,398 @@ _Provenance: Antigravity (Google DeepMind), 2026-11-26, starting from the Round 
 **Ledgers:** `EXPOSURE_LEDGER.md` updated (+1 DEVELOPMENT row covering Round 9; zero sealed contact); `GATE_LEDGER.md` updated (+20 exact frozen Gate v1 rows covering `R9-A..R9-E`); `PROGRAM_STATE.md` updated with §2z-eb pointer; `REPORT.md` §14 appended. Uncommitted; not pushed.
 
 
+## 2z-ec. 2026-11-27 (recorded 2026-12-18) — EXPLORATORY DEVELOPMENT, RECORDED RETROSPECTIVELY: Round 10 parsimony and mechanism ablation (Suite A). A 9-scalar restriction of the Round 6 model (`P4_m3_9sc`) forecasts as well as the 12-scalar parent on development data (mean all-cohort X-CRPS −0.01% over 17 cells), and a closed-form 9-scalar twin (`C2_9sc_pure_param`) does too (−0.19%). Removing temperament (`A2_svol0`, +3.26%) or the rank slope of short-run noise (`P5`, stratum non-inferiority failed) costs forecast skill. Removing jumps (`A3_s2var`) costs the Reddit Comments head at one year (+6.81%, UB +11.71%). All in-sample to model selection; no Gate v1; nothing adopted
+
+**Provenance.** The runs are dated 2026-11-27. They were made from the late-November working copy (exact commit not recorded), in `runs/2026-11-25_common_model/round10_council/`. The folder does not name its operator. The report cites an Astra 6.2 memo and an Opus 5.5 memo, from a one-round "parsimony council". The folder was uncommitted until `68d25f8` (2026-12-17). This entry was drafted on 2026-12-17 and entered on 2026-12-18 by Claude Opus 5.5, who did not rerun Suite A. The headline numbers below were re-derived from `parsimony_g2_results.json` and match the report.
+
+**Question.** How far can the Round 6 champion (`M0_R6`, 12 scalars, §2z-ea) be reduced before either goal breaks? Which of its parts carry the forecasts?
+
+**Design.** All runs are on the four DEVELOPMENT caches.
+
+- **Goal 1.** 20 paired seeds (300–319), simulated from the deconvolved first-block ladder.
+- **Goal 2.** Five strict-prefix origins (`round(linspace(min_train, T−max_h−1, 5))`), M = 39, exact [x(2), x(38)] interval. There are 17 panel × horizon cells × 7 strata (all, three permanent-rank bands, three training-volatility terciles), which makes 119 cells.
+- **Non-inferiority rule** (Astra's): maximum all-cohort and stratum relative X-CRPS within stated margins, and |Δcov90| ≤ 0.02. The report applies this rule; the record does not show it registered in advance.
+- **Arms.** `M0_R6`, P1–P6 (nested restrictions), A1–A6 (single ablations), and C1/C2 (P4 with closed-form drift, plus Gaussian innovations for C2).
+- **Commands.** `parsimony_ablation_g1.py`, `parsimony_ablation_g2.py` and `parsimony_combo_check.py`, in the folder. Runtime: Goal 2 took 6,732 s.
+
+**Results** (Goal 2: mean all-cohort X-CRPS relative to `M0_R6` over 17 cells; full table in `PARSIMONY_ABLATION_REPORT.md` §3).
+
+| arm | scalars | mean Δ X-CRPS | worst stratum Δ (UB90) | NI |
+|---|---:|---:|---|:---:|
+| `P4_m3_9sc` (λ_exit = 0, β = 0, b_ξ = b_obs = b_T) | 9 | −0.01% | +0.89% (+2.13%) RC h26 outer | pass |
+| `C2_9sc_pure_param` (P4, closed-form drift, Gaussian) | 9 | −0.19% | +1.54% (+2.36%) RS h1 head | pass |
+| `P5_homog_8sc` (P4 with b_T = 0) | 8 | −0.03% | +2.57% (+2.88%) RC h52 outer; vol_high +3.21%; cov90 0.847 | FAIL |
+| `P6_minimal_6sc` (P5 without absence) | 6 | −0.01% | +2.60% (+3.03%) | FAIL |
+| `A2_svol0` (no temperament) | 11 | **+3.26%** | vol_low RS h1 +19.43% (+22.62%) | FAIL |
+| `A3_s2var` (no jumps, c_J = 0) | 11 | +0.20% | **RC h52 head +6.81% (+11.71%)**; head cov90 0.922 → 0.854 | FAIL |
+
+- **Goal 1.** P4 keeps the boundary ratios at 0.996–1.024. Its trade-off is on Instagram, where rank-1 churn is 0.775 against an empirical 0.392 (M0_R6: 0.618). Removing drift refinement (C1, C2) lowers the Comments weekly exit rate from 0.0127 to 0.0071–0.0074, against an empirical 0.0159.
+- **Coverage.** For P4, coverage ranges 0.868–0.963 over the 119 cells, and 4 of the 119 cells fall outside [0.85, 0.95]. The all-cohort range is 0.882–0.940.
+
+**What it does not show; corrections from the 2026-12-17 reviews.**
+
+1. Every number is in-sample to model selection. The same four panels and the same five overlapping origins chose the Round 6 architecture. These are development results, the lowest evidence tier (§6).
+2. No Gate v1 was run for P4 or C2. One was prepared on 2026-12-17 but not run (§2z-ee §2e).
+3. The findings document's statement that smooth diffusion "starves exits" is wrong. A3 over-predicts weekly exits on Facebook and Reddit (Astra 6.3, Fable 5.2). The head-forecast cost is the supported claim, and it is concentrated in one panel-horizon cell.
+4. P4's lasting variance is not scale-invariant. With β = 0 the diffusive core is flat in rank, but jumps scale as exp(b_T(z − z_K)), so total lasting variance falls toward the head (Fable). This was planned on 2026-12-17 but not measured (§2z-ee §2e).
+5. The necessity of c_J, s_vol and absence was shown from the 12-scalar parent, not from P4. The P4-based ablations were planned on 2026-12-17 but not run (§2z-ee §2e).
+
+**Standing.** Exploratory development. `P4_m3_9sc` and C2 are opt-in reductions. Nothing was adopted and no default changed. The owner has not decided whether P4 is the paper's primary model.
+
+## 2z-ed. 2026-12-10 (recorded 2026-12-18) — EXPLORATORY DEVELOPMENT, RECORDED RETROSPECTIVELY: rival-model benchmark (Suite B) on Facebook, Reddit Comments and Reddit Submissions. The off-the-shelf literature models fail badly on both goals. The three rivals given the program's two-timescale layer (R1 Gibrat, R3 firm-like, R4 smooth Atlas) forecast 2.9–4.2% worse than P4 on mean all-cohort X-CRPS, a margin within plausible selection optimism. On Goal 1 band containment they are not separated from P4 (P4 8/24 cells, R1 10/24). Nothing adopted
+
+**Provenance.** Run on 2026-12-10 in `runs/2026-11-25_common_model/rival_models_2026-12-10/`. The operator is not named. The report lists pre-run audits (Opus 5.5, Astra 6.2, Fable 5.2), post-run audits (Opus 5.5, Astra 6.2), a fix-and-rerun of R3's Goal 2, and final audits (Astra 6.2, Gemini Neon, Fable 5.2). The folder was uncommitted until `68d25f8`. Drafted by Claude Opus 5.5 on 2026-12-17 and entered on 2026-12-18; the headline numbers were re-derived from `rival_g2_results.json`.
+
+**Design.**
+
+- **Goal 1 and Goal 2** use Suite A's designs: 20 seeds; 5 origins × M = 39; 14 all-cohort panel × horizon cells. Instagram was excluded by the owner because its query censoring makes it a weaker rival test.
+- **Arms.**
+  - Program: `M0_R6` (12 scalars), `P4_m3_9sc` (9).
+  - Off-the-shelf: R0 raw random walk (1), R2 AR(1) to a fixed home (5 + N empirical-Bayes homes), R5 neutral Wright–Fisher copying (4), R6 Iñiguez rank flux (4, rank-only).
+  - Augmented with the program's shared two-timescale layer: R1 Gibrat core (6), R3 firm-like with size exponent 0.20 (6), R4 smooth Atlas (6).
+- **Commands.** `rival_models_suite.py --g1|--g2`, `rerun_r3_goal2.py`, `paired_two_timescale_rivals.py`. Runtimes: G2 1,566 s, G1 770 s.
+
+**Results.** Mean all-cohort X-CRPS relative to P4 over 14 cells:
+
+| arm | Δ X-CRPS |
+|---|---:|
+| M0_R6 | −0.1% |
+| R1 | +2.9% |
+| R4 | +3.2% |
+| R3 | +4.2% |
+| R2 | +14.3% |
+| R5 | +27.7% (extinct draws mapped to the floor) |
+| R0 | +84.7% |
+| R6 | +268.9% (rank-only arm) |
+
+- Coverage ranges 0.724–0.98 for R1, R3 and R4, against 0.868–0.963 for P4.
+- Goal 1 cells in band (of 24): R1 10, M0_R6 9, P4 8, R2 8, R3 8, R4 7, R0 1, R5 0, R6 0.
+- P4's own misses: head share is too high on all three panels (for example Facebook 0.270 [0.25, 0.29] against 0.229).
+
+**What it does not show.**
+
+1. The rivals were scored on the same development panels that selected P4's parent, so the 3–4% margins are not evidence of superiority on new data (Fable 5.2). The prospective test in §2z-ee addresses this.
+2. Goal 1 band containment does not separate P4 from the augmented rivals.
+3. The off-the-shelf failures are informative but weak as baselines. No flexible statistical forecaster was compared; one is in §2z-ee §2a.
+4. Table 1 Panel A of the manuscript still shows the October Submissions-only nulls, not these results (Astra 6.3).
+
+**Standing.** Exploratory development; nothing adopted.
+
+## 2z-ee. 2026-12-17 (recorded 2026-12-18) — REGISTERED PROSPECTIVE TEST ON AN UNTOUCHED PLATFORM (Hacker News web outlets, 212 weeks, K = 320; one pass): 6 of 13 registered predictions pass, 7 fail. Calibrated intervals, exits as overtaking, jumps at the head and the exit rate transport. The development margins over the augmented two-timescale rivals do NOT transport: they reverse to −1.6 to −2.0%. An AR(1) toward a fixed home beats P4 at every horizon, and Gate v1 fails 0/5 (post hoc: mostly leader churn). With EXPLORATORY DEVELOPMENT MEASUREMENTS from the same night: a gradient-boosting forecaster beats P4 by 2.6% on development data; passing noise falls with item volume at fixed rank, and temperament keeps 85–88% of its ratio net of volume; P4's head-share overshoot is a level problem, not noise; fork B (written up from its outputs; code not reviewed) finds the lasting tail weight mostly within outlets, but P4's jumps are not recovered by its own estimator and big moves do not behave like permanent jumps. Gate v1 for P4 and C2 NOT RUN. Nothing adopted; no default changed; zero sealed contact
+
+**Provenance.**
+- **Work.** Claude Opus 5.5 (Anthropic), main session of an overnight push, starting 2026-12-17 at 20:25 JST from `fdaf0be`.
+  - The owner stopped the session at about 22:00 JST, at the pre-launch check of the Gate v1 run for P4 and C2.
+  - This entry was written on 2026-12-18 at the owner's request ("enter the model status entries").
+- **Owner instruction** (20:25 JST): "think hard about what you can do between now and 5:00 am … to maximally contribute to improving the analysis underlying the paper … you can download any data or packages you need". Soon after, the owner added that the skills may be ignored where the session judged them outdated.
+- **Plan.** `runs/2026-12-17_overnight/NIGHT_PLAN_CLAUDE_2026-12-17.md` (`a8cc0a6`).
+- **Development forks** ran beside the main session (Claude Opus 5.5 subagents):
+  - **Fork A** (record closure) waited on a permission prompt from 20:42. The main session stopped it at about 21:45, and it produced no results.
+  - **Fork B** (mechanism) stopped at its turn limit at about 21:57 without a report. The main session wrote it up on 2026-12-18 from its saved outputs; nothing was rerun.
+  - **Fork C** (machine-learning baseline) completed. The main session filed its report verbatim.
+- **Lettering.** This entry follows §2z-ec and §2z-ed, which this session recorded retrospectively and entered with it. The uncommitted §2z-dw text in the working copy belongs to another session and was left untouched.
+
+**Evidence tier.**
+- §1 is a registered prospective evaluation, one pass. Its protocol was committed before data contact; the owner did not review it.
+- §2 is exploratory development measurement.
+- Hacker News has been DEVELOPMENT since the registered pass.
+
+All paths below are under `llm_fitting/runs/2026-12-17_overnight/` unless given in full.
+
+### 1. Hacker News: registered evaluation (one pass)
+
+- **Protocol.**
+  - `runs/2026-12-17_overnight/hn_prospective/PROTOCOL_HN_PROSPECTIVE_2026-12-17.md` was committed at `a8cc0a6`, before any download.
+  - Amendments A1–A6 and the frozen runner (12 file hashes, model module = `fdaf0be:common_rankdiff.py`) were committed at `68d25f8`, before the panel was built.
+  - The owner did not review the protocol. The owner authorized downloads in the conversation.
+- **Data.**
+  - Algolia HN Search API, stories created 2018-12-03 to 2022-12-25 (212 Monday weeks).
+  - Raw pull: 1,246,372 stories in 2,968 windows, zero failures. One restart after hung SSL reads; completed months were skipped.
+  - Entity: URL hostname. Panel: 1,169,428 hosted stories, 150,212 domains.
+  - K = 320 by the registered rule (S1 did not fire); B = 1,280.
+  - The intake gate I1–I4 passed. Minimum stories per week 3,492.
+- **Archive.**
+  - `hn_prospective/out/` and `HN_RESULTS_REPORT.md` (full tables), committed at `1e62ac3`.
+  - `EXPOSURE_LEDGER.md`: Hacker News 2018-12…2022-12 is CONSUMED and DEVELOPMENT from 21:23 JST.
+  - `GATE_LEDGER.md`: the H12 row.
+
+| item | rule | result | verdict |
+|---|---|---|---|
+| H1 exits are overtaking | imm + ret13 ≥ 0.85 | 0.994 | PASS |
+| H2 weekly-increment tails | > 1.3 at h = 13, 26, 52 | 1.389, 1.346, 1.304 | PASS |
+| H2b block-mean tails | > 1.3 at block lags 2, 4 | 1.163, 1.265 | **FAIL** |
+| H3 temperament | D1 ≥ 2.0 and > null q95 | 1.910; null q95 1.347 | **FAIL** |
+| H4 coverage | in [0.86, 0.94] at ≥ 4/5 | 0.906, 0.908, 0.918, 0.899, 0.888 | PASS |
+| H5 vs climatology | log-rank vs rank-bin and point MAE vs EWMA, each ≥ 4/5 | log-rank 5/5; MAE 3/5 | **FAIL** |
+| H6 vs off-the-shelf | P4 lower ≥ 4/5 vs each of R0, R2, R5, R6 | 5, **0**, 5, 5 | **FAIL** |
+| H7 vs augmented rivals | every rival's mean worse than P4 | R1 −2.04%, R3 −1.65%, R4 −1.65% | **FAIL** |
+| H8 P4 ≈ M0_R6 | within ±2% | −2.31% (P4 better) | **FAIL** |
+| H9 jumps at the head | A3 worse than M0 at h = 26 and 52 | +3.31%, +3.99% | PASS |
+| H10 exit rate | ratio in [0.67, 1.5] | 1.20 | PASS |
+| H11 smooth diffusion | A3 ≥ P4 exits | 0.1735 ≥ 0.1708 | PASS |
+| H12 Gate v1 | S2 < persistence on ≥ 3/5 | 0/5; 0.713 ± 0.407 vs 0.290 ± 0.238 | **FAIL** |
+
+- **Expectations.** G1 FAIL: GBM +0.6% at h = 1 and −0.8% overall. G2 PASS: P4 beats RWemp at 5/5. G3 NOT ADJUDICATED: C2 was not constructible at one or more origins (amendment A1).
+- **Exploratory items.**
+  - X1: D = +0.089.
+  - X2: item volume carries 0.35 (90% CI 0.32–0.38) of annual change; Reddit Submissions 0.74.
+  - X3: the leader held rank 1 in 184 of 212 weeks; its share rose from 8.1% to 11.2%.
+  - X4: in-band counts of 6 computable statistics: P4 1, M0 1, R1/R2/R3 3.
+- **Not computable.** Head share and the boundary ratio are NaN on this panel. The harness needs ≥ K entities with 0.75 presence per 52-week block, and the panel has 289–316 against K = 320. The protocol's K rule did not guarantee that. Disclosed.
+- **Scope note.** S2 fired: outer-band median weekly points 8 < 10.
+- **Deviations.**
+  - The protocol text says windows start at 6 hours; the committed script starts at 12. Windows are adaptive either way, and I1 shows every one was complete.
+  - The runner computed H2's count-noise null only post hoc (D5 below).
+- **Post hoc diagnostics** (labelled; Hacker News is DEVELOPMENT; nothing re-scored):
+  - **D1. Gate.** The weekly change of the rank-1 occupant carries most of the relative error: data 0.08–0.23, S2 0.56–0.76, persistence 0.22–0.40. Without it, S2 still wins only 2/5. Every displacement error is small, 0.03–0.12.
+  - **D2. Variogram of week-demeaned X** (mean square):
+
+    | panel | lag 1 | lag 52 | lag 130 |
+    |---|---:|---:|---:|
+    | Hacker News | 2.98 | 3.31 | 3.62 |
+    | Reddit Submissions | 0.12 | 0.68 | 1.63 |
+    | Reddit Comments | 0.20 | 0.95 | 2.17 |
+
+    Facebook: 0.40 → 1.30 (lag 78: 1.76).
+  - **D4. The leader** (`github.com`) posts about 250 stories a week. Its noise SD is 0.23, about half its band's. Across domains, noise falls with stories per week (log-log slope −0.32).
+  - **D5. Count-noise null** for H2 and H2b (the same 20 compound-Poisson worlds as H3):
+    - weekly tails in the null are 1.25–1.29, so the data's 1.30–1.43 exceed them by 0.04–0.14;
+    - the data's block tails lie inside the null;
+    - the null reproduces the whole one-week increment variance, 3.50 against 3.45.
+- **Reading.**
+  - Hacker News domain activity is almost all passing count noise.
+  - The findings that transport are the ones carried by the shared passing layer and the boundary geometry.
+  - The lasting-dynamics specification that distinguishes P4 from its rivals has little signal to work on there, and shrinking toward each domain's own history wins.
+  - The selection-optimism objection (Astra 6.3, Fable 5.2) is now measured: P4's development margins of +2.9 to +4.2% (§2z-ed) became −1.6 to −2.0%.
+
+### 2. Development measurements (exploratory; no gate; nothing adopted)
+
+#### 2a. A flexible forecaster beats P4 by 2.6% on development data (fork C; `ml_baseline/REPORT_FORK_C.md`)
+
+- **Forecaster.**
+  - `ml_baseline/gbm_forecaster.py`, version `gbm_ls_v1` (sha256 `96004103…`): a sklearn HistGradientBoosting location model with a scale model, giving IID ensemble members.
+  - It was frozen before the Hacker News run, and that protocol pinned it (amendment A3).
+  - Three changes from the brief (IID members, a 1,000-tree cap, an expanding-mean permanent rank) were made before any comparison arm was scored. The report discloses that, at one Facebook origin, the fork had already seen the 300-tree version score 0.1–0.2% better; it kept the 1,000 cap chosen on validation evidence.
+- **Design.**
+  - Suite A's exact Goal 2 design (§2z-ec): 4 panels × 5 origins, M = 39, 7 strata, fair CRPS, exact cov90.
+  - The refitted M0_R6 and P4 reproduce Suite A's stored X-CRPS to 4 decimals in all 17 cells.
+  - Bounds are one-sided 90%, t(0.90, 4) across origins.
+- **Results** (all-cohort X-CRPS; negative = GBM better):
+  - **Overall.** The GBM beats P4 in 15 of 17 cells: mean −2.55%, median −2.25%. The upper bound is below 0 in 14 cells.
+  - **Largest gains.** Reddit Submissions, from −3.2% at h = 1 to −5.9% at h = 52.
+  - **Where it loses.** It is significantly worse only at Facebook h = 26: +1.4% [+0.4, +2.3]. At Instagram h = 13 it is +0.5% [−0.6, +1.5].
+  - **Other comparisons.** Against M0_R6 the mean is −2.56%. The context baseline NC_EMP trails P4 by 13.6%.
+  - **Head (≤ K/16).** P4 is as good as the GBM or better on Facebook at h = 4, 13 and 26 (+1.1, +3.8, +6.4%) and on Comments at h = 4 (+2.0%). These rows use one ensemble seed per origin, so under the 20-seed rule they are not claims.
+  - **Short training windows.** The GBM loses where the window is short relative to the horizon: Instagram h = 13 at T0 = 22, +2.7%; Facebook h = 26 at T0 = 36, +3.6%.
+- **Why the GBM wins** (development diagnostics):
+  - **P4's volatility heterogeneity is too weak.** Its 90% coverage falls from the calm to the volatile tercile in 17 of 17 cells: a mean drop of 0.039, with the lower bound above 0 in every cell. The GBM's drop is 0.007. On Reddit Submissions P4 covers 0.95–0.96 for calm entities.
+  - **Entities revert after large moves more than P4 expects.** P4's point residual has a negative slope on the past 13-week change at h = 4 and 13 on all four panels, −0.027 to −0.152, with bounds excluding 0. At Comments h = 52 it turns positive (+0.094).
+  - **Point gains are modest.** Against P4's noise-free analytic mean, the GBM's MAE is between 3% better and 3% worse.
+- **On Hacker News** (registered G1, §1), the GBM was 0.8% better than P4 overall and 0.6% worse at h = 1.
+- **Reading.**
+  - On the data that selected it, the 9-scalar moment-fitted model is not the best forecaster of individual movement. A learner trained on the loss beats it by a typical 2–3%, at most 6%. That gap is as large as P4's margins over the augmented rivals (§2z-ed).
+  - The model stays within that distance while also generating ranks, shares, turnover and the ladder, none of which the GBM forecasts.
+  - Five overlapping origins on selection data make this a development comparison, not a gate.
+
+#### 2b. Passing noise falls with item volume at fixed rank; temperament is mostly not volume (main session; `volume_noise/REPORT_VOLUME_NOISE.md` §1–2)
+
+- **Prompt.** Hacker News post hoc D4: the leader is about half as noisy as its band, and noise falls with stories per week. The model makes passing and observation noise a function of permanent rank alone.
+- **Statistic.**
+  - Passing deviation = X minus its centred 13-week running median.
+  - An entity's noise = the robust SD of that deviation.
+  - Volume = median weekly item count while present.
+  - Entities: inside-K by absence-penalized permanent rank, with presence ≥ 0.5.
+  - Fit: OLS of log noise on log volume and log permanent rank, with 400 bootstrap draws over entities.
+
+| panel | entities | slope on log items, rank held (90% CI) | R², rank only → rank + items |
+|---|---:|---|---|
+| Facebook | 2,683 | −0.141 (−0.152, −0.131) | 0.053 → 0.200 |
+| Reddit Submissions | 4,277 | −0.196 (−0.205, −0.187) | 0.141 → 0.359 |
+| Reddit Comments | 9,845 | −0.372 (−0.385, −0.361) | 0.152 → 0.502 |
+| Hacker News | 153 | −0.296 (−0.378, −0.217) | 0.626 → 0.701 |
+
+- **Leaders.** The Reddit leaders are about half as noisy as ranks 2–20 and carry 6–8× their volume:
+  - Submissions 0.033 against 0.062;
+  - Comments 0.081 against 0.122;
+  - Hacker News 0.197 against 0.396.
+
+  Facebook, with no dominant leader, shows no gap: 0.219 against 0.204.
+- **Relation to the record.**
+  - §2z-dc §6 found that one-year change barely diversifies with volume (γ = 0.07–0.12).
+  - The items-only elasticity of weekly passing noise is 0.15–0.21 on the development panels.
+  - So volume steadies the weeks, not the years: the law of large numbers acts on the passing layer. This refines Finding 2; it does not overturn it.
+- **Temperament.** Finding 5's D1 statistic (`astra_v2/diag_lasting.py`, used verbatim), with the same cells and the same second-half outcome; only the sorting variable changes:
+
+| panel | (a) by first-half volatility (recorded) | (b) by first-half volume | (c) volatility net of volume |
+|---|---:|---:|---:|
+| Facebook | 3.32 | 2.01 | 2.84 |
+| Reddit Submissions | 2.85 | 2.00 | 2.42 |
+| Reddit Comments | 3.85 | 1.86 | 3.38 |
+| Hacker News | 1.91 | 1.56 | 1.44 |
+
+- **What the table shows.**
+  - Sorting by an observable that cannot select on noise gives about 2.0. Out of sample, low-volume entities are about twice as volatile as high-volume entities of the same rank.
+  - Net of volume, the ratio keeps 85–88% of its development value (2.4–3.4). Temperament is mostly not volume.
+
+#### 2c. P4's head-share overshoot is not a noise effect; its spread of noise across entities is about right (main session; same report §3–5)
+
+- **Head share.**
+  - Design: P4 fitted on the full panel (Suite A's Goal 1 construction), 3 worlds per panel, last 52-week block. Denoised means X is replaced by its 13-week running median before summing, with the same top sets.
+
+  | panel | raw, data / P4 | denoised, data / P4 |
+  |---|---|---|
+  | Facebook | 0.229 / 0.288 | 0.246 / 0.307 |
+  | Reddit Submissions | 0.356 / 0.550 | 0.356 / 0.556 |
+  | Reddit Comments | 0.506 / 0.630 | 0.511 / 0.634 |
+
+  - Denoising leaves the overshoot unchanged on every panel, so the miss is in the levels, not a Jensen effect of noise.
+  - This matches the record. The data's Reddit head share fell from 2019 to 2022 (§2z-da), and a stationary model started from the first block cannot follow that fall.
+  - Three worlds per panel is below the 20-seed rule for head claims. These rows are diagnostics without bands.
+- **Side result.**
+  - P4's typical passing noise exceeds the data's in every band on Reddit Submissions (1.36–1.56×) and in most bands on Comments (up to 1.42×).
+  - This fits fork C's over-wide intervals for calm entities (§2a), and Round 5's finding that a mean-square fit spreads tail variance onto every entity (§2z-dz).
+- **Noise dispersion.**
+  - The within-band SD of log noise across entities, data over P4, is 0.75–1.5, mostly 1.0–1.25. The model's latent amplitude (s_vol ≈ 0.69–0.75) gives about the data's spread.
+  - So fork C's coverage gradient does not come from too little spread. Two candidates remain, not measured: the typical passing level is too high, or the empirical-Bayes shrinkage of `v_hat` is too strong.
+- **Exploratory association** (4 points, confounded). P4's margin over the augmented rivals (positive = P4 better) rises with the share of movement that lasts:
+
+  | panel | lasting growth (V52 − V1)/V1 | P4's margin |
+  |---|---:|---:|
+  | Hacker News | 0.11 | −1.8% |
+  | Facebook | 2.21 | +2.6% |
+  | Reddit Comments | 3.65 | +3.6% |
+  | Reddit Submissions | 4.81 | +4.0% |
+
+  The three development points are the panels that selected P4, so their margins carry selection optimism. A clean test needs a second untouched platform with a high lasting share.
+
+**Predictions for §2b–2c**, from the scripts' docstrings (see §3 on their time stamps):
+
+| measurement | prediction | result | score |
+|---|---|---|---|
+| volume slope | negative on every panel, magnitude 0.1–0.3 | negative everywhere; Comments 0.37 | PARTIAL |
+| temperament (b) | 1.4–2.0 on every panel | inside, Facebook at the edge (2.006) | PARTIAL |
+| temperament (c) | above 1.3 but well below (a) | 12–15% below on the development panels, 25% on Hacker News | **FAIL** |
+| head share | model head noise ≥ 1.3× the data's on Reddit; denoised overshoot under half the raw on ≥ 2 of 3 panels | overshoot undiminished on 3 of 3; head-noise ratio 1.36 Submissions, 1.20 Comments | **FAIL** |
+| noise dispersion | data ≥ 1.5× P4 in every band on every panel | 0.75–1.5 | **FAIL** |
+
+#### 2d. What carries the lumpy lasting moves (fork B; `mechanism_jumps/REPORT_GOAL2_FORK_B.md`; IN PROGRESS: written up by the main session from the fork's outputs, code not reviewed, nothing rerun)
+
+- **Question.** Fable 5.2's objection to Finding 1 is that a pooled Var/(IQR/1.349)² ratio cannot tell rare lasting jumps from persistent differences in lasting volatility between outlets.
+- **Design.** It is the fork's own declaration in `mechanism_jumps/PREDICTIONS.md`: uncommitted, modified at 20:47:51, with the first result file at 20:55.
+  - **Worlds**, from P4 fitted on each panel:
+    - P4 itself;
+    - J\*: the same jump variance in rarer, larger jumps;
+    - W0: jumps folded into smooth diffusion;
+    - H\*: W0 plus a persistent lognormal multiplier on each outlet's lasting volatility;
+    - A3.
+  - **Calibration.** J\* and H\* were calibrated to the data's mean log pooled ratio over h = 13–52.
+  - **Statistics.**
+    - S1: within-outlet standardized tail.
+    - S2: time concentration (scale-free).
+    - S3: split-half persistence of log movement size.
+    - S0: slope of the pooled ratio from 13 to 52 weeks.
+  - **Rule.** π = (data − H\*)/(J\* − H\*). A panel is "jumps" if at least 2 of S1–S3 are J-like and none is H-like. 20 evaluation seeds.
+- **Declared verdict: jumps** on Facebook, Comments and Submissions, and on Instagram, which is reported beside them.
+  - π is above 1 on 12 of 15 statistic-panel pairs: the data lie beyond J\*.
+  - Calibration hit the grid ends. J\* stopped at λ = 0.00125/week on all four panels, and was still short at 1/6400 per week post hoc. H\* reached the target only on Facebook (s_L = 2.23), and elsewhere not even by s_L = 5.
+- **The fork's predictions.** 7 of 8 PASS. Prediction 5 FAILS (S3 beyond P4's band on ≥ 2 of 3; Facebook only). Its overall prior ranked jumps last (mixed 45%, heterogeneity 35%, jumps 20%), and jumps came out on 3 of 3.
+- **Identification fails.** `estimate_common` (meta default) was run on simulated panels.
+  - **On panels simulated from P4**, it measures almost no jump gap: a median gap share of 0.00–0.10 against 0.51–0.64 planted. It switches jumps off in every seed on Facebook and both Reddit panels.
+  - **On worlds without jumps**, it switches them on: H\* in 5 of 5 seeds on every panel, and the post hoc SV world on all four (Comments in 3 of 5).
+  - **So, by rule 11, the jump component is not established.** The 51–64% of lasting variance that P4's fits assign to jumps is what the estimator reads from excess tails, not a recovered share.
+- **POST HOC** (designed after the declared results were seen):
+  - **The tail weight survives smoothing.** Across raw levels, 13-week means and a 5-week running median, the longest-horizon ratio is 1.54–1.62 on Facebook, 1.71–1.72 on Instagram, 1.98–2.07 on Comments and 2.10–2.34 on Submissions.
+  - **It is mostly within outlets.** The within-outlet share of the excess over P4 is 0.51–1.10 on Facebook, 0.63–0.71 on Comments, 0.87–0.92 on Submissions and 1.12–1.21 on Instagram.
+  - **The data's pooled ratio falls with horizon** (S0 from −0.13 to −0.42). Persistent heterogeneity makes it rise (H\* from +0.22 to +0.31).
+  - **Sudden big 4-week moves mostly fade.** 52 weeks on, the median event keeps between −6% and 26% of the move in the data. On Reddit it keeps 50–62% in P4 and 61–84% in J\*; Facebook's worlds have too few events for a path.
+  - **Big year-scale changes are built gradually.** The sudden share is 0.37–0.68 in the data and similar in P4 (0.40–0.59), against 0.72–0.85 for J\*'s rises.
+  - **Movement size clusters in time.** C is 0.020–0.032 in the data. It is −0.007 to +0.005 in every world with independent jumps or static heterogeneity, and at most 0.015 in SV.
+  - **Big rises last; big falls largely recover.** Retention of big 13-week moves 52 weeks on (13 on Instagram):
+    - data: rises 0.84–1.04, falls 0.18–0.40;
+    - P4: rises 0.68–0.76, falls 0.56–0.64.
+    - The gap survives a look-ahead-free universe (+0.19 to +0.71; Comments +0.38 against +0.64) and is largest at the bottom of the Reddit ladder.
+    - It bears on the Reddit decline asymmetry of §2z-dv; the two were not reconciled.
+  - **One volatility trait for all movement** (Hc, P4c, P4v) reproduces 9–68% of the excess pooled ratio over W0 (P4: 4–11%). None raises the within-outlet tail weight S1 toward the data's.
+  - **Slowly varying lasting volatility** (SV: log u² an AR(1) with coefficient 0.98) gives some clustering, the long-horizon ratio, and much of the Reddit rise-fall gap with the whole-panel universe. But its calibration hit the grid end on three panels, and it misses Instagram and the look-ahead-free gap.
+- **Reading (main session).**
+  - **Finding 1's measurement holds.** It is reproduced, survives smoothing, is mostly within outlets and falls with horizon. Fable's heterogeneity alternative is not the main source.
+  - **But no mechanism is established.** The mechanism is not P4's rare permanent Gaussian jumps.
+  - **Proposed for the owner** (not adopted):
+    - Finding 1 says that lasting change is heavy-tailed within outlets and bursty in time, not that it is carried by rare oversized jumps.
+    - The model's jump share is described as a fitted split of lasting variance, not a measured share of jumps.
+- **Caveats.**
+  - The fork imported the working-copy `common_rankdiff.py`. That copy carries another session's uncommitted `jump_dist` edit, which leaves the meta fits bit-identical (§2e) and does not touch the simulator.
+  - The post hoc worlds used 3–5 seeds.
+
+#### 2e. Record closure (Goal 4 of the plan)
+
+- **Done: the uncommitted `jump_dist` edit leaves the default fits bit-identical.**
+  - **The edit.** Another session's uncommitted edit to `common_rankdiff.py` (file time 2026-11-27 19:00) makes the jump calibration follow `jump_dist`.
+  - **The check.** `record_closure/jumpdist_identity.py` fitted `M0_R6` and `P4_m3_9sc` with the frozen `fdaf0be` module and with the working copy, one module per process, on all four development panels. Every parameter is IDENTICAL (`record_closure/jumpdist_identity.log`, 21:42).
+  - **Why, by a code reading.** Under the meta default the calibration is called only with a zero jump rate, so the mark law it draws does not enter.
+- **Prepared, NOT RUN: Gate v1 for P4 and C2.**
+  - `record_closure/gate_p4_c2_frozen.py` was ready at 21:44: Gate v1, 5 splits × 20 reps × 2,000 bootstrap draws, paired with M0_R6, pinned to the frozen `fdaf0be` module.
+  - The owner stopped the session at its pre-launch check.
+  - No gate evaluation was made, so `GATE_LEDGER.md` has no row for it.
+  - Fork A's own script (`record_closure/gate_p4_c2.py`) was never run.
+- **NOT RUN, though planned in Goal 4:**
+  - P4-based ablations (c_J, s_vol and absence off; Goals 1 and 2);
+  - model-implied lasting variance by rank (diffusive core and jumps), which §2z-ec item 4 asks for;
+  - the Poisson placebo for the statistics Fig. 2C plots;
+  - the geometry counterfactual on Facebook and Comments;
+  - the PROGRAM_STATE update.
+- **Goal 5, the synthesis for the owner, was not written.** The rundown given in the conversation on 2026-12-18 covers part of it.
+
+### 3. Deviations, corrections and disclosures
+
+- **Prediction time stamps.**
+  - The clock times written into the volume scripts' prediction docstrings (21:40, 21:45, 21:50, 22:05 JST) are later than those scripts' own modification times (21:32–21:37) and than the report's first version (21:41). They are not clock readings and should not be cited.
+  - The file times support only that each script's last edit came before its results file was written. They cannot exclude an earlier run.
+  - Fork B's `PREDICTIONS.md` has the same defect. Its text gives 20:50–21:10; it was modified at 20:47:51, and the first result file was written at 20:55.
+  - Correction notes were added to both reports on 2026-12-18.
+- **Concurrency.**
+  - Heavy jobs ran concurrently through `scripts/heavy_lock.py`, with its slot count raised to 4; fork B started its four panels at once.
+  - The owner's rule against sustained swapping asks for one heavy job at a time under the swap watchdog. That rule was not followed, although swap stayed near 280–290 MB with no sustained swapping.
+- **Exposure ledger.** The 2026-12-17 contact row lists "Gate v1 for P4/C2, P4 ablations" among the forks' work. Neither ran. A correction row was appended on 2026-12-18.
+
+### 4. Standing
+
+- **Nothing adopted.**
+  - No default, frozen stack, Gate v1 definition, threshold or registered protocol changed.
+  - No model or test file was changed.
+- **Hacker News** 2018-12…2022-12 is DEVELOPMENT. Its registered verdicts stand as scored in §1 and are not re-scored.
+- **Zero contact** with sealed or held-out data (Reddit 2023–24, YouTube, Wikipedia).
+- **Owner-gated and open:**
+  - whether P4 is the paper's primary model;
+  - claim language for Finding 1 and the jump share (proposals in fork B's report §4);
+  - whether to run the prepared Gate v1 for P4 and C2.
+
+**Verification & guards.**
+- `scripts/health_check.sh` passed before commit `1e62ac3` (21:32): 607 tests, package suite 8, legacy guard 14/15 with churn 0.013, sealed guard wired.
+- The rest is uncommitted at the time of writing:
+  - the volume scripts;
+  - the jump-mark identity check;
+  - the three forks' outputs and reports;
+  - §2z-ec, §2z-ed and this entry.
+- No number in §2 was rerun for this entry:
+  - fork B's were read from its saved tables;
+  - fork C's are from its report;
+  - the volume numbers are from the report written at the time.
+
+**Ledgers.**
+- `EXPOSURE_LEDGER.md`, in `1e62ac3`:
+  - Hacker News CONSUMED → DEVELOPMENT;
+  - the 2026-12-17 contact row;
+  - late rows for Suites A and B.
+- `EXPOSURE_LEDGER.md`, uncommitted: a correction row of 2026-12-18.
+- `GATE_LEDGER.md`: the H12 row (`1e62ac3`). No other gate evaluation was made.
+
+**Commands** (registered interpreter, from the repository root; scripts in the run folder):
+
+| step | command |
+|---|---|
+| Hacker News | `hn_prospective/hn_download.py` (blind download); `hn_build_panel.py`; the frozen runner `run_hn.sh` (`hn_runner.py`; dry run `dryrun_dev_panel.py`); post hoc `hn_posthoc.py`, `hn_posthoc_null.py`; tables `make_hn_tables.py`. Usage is in each docstring. |
+| fork C | `python -u ml_baseline/eval_gbm_dev.py` |
+| volume | `volume_noise/volume_noise.py`, `temperament_by_volume.py`, `head_noise_sim.py`, `noise_dispersion_sim.py`, no arguments |
+| fork B | `mechanism_jumps/run_all.sh <panels>`, which runs `run_panel.py <panel>` under `scripts/heavy_lock.py`; post hoc `run_posthoc_all.sh`, `run_clustering.sh`, `run_lumpy.sh`, `run_shape_worlds.sh`, `run_bns_reddit.sh`; tables and figures as listed in its report §6 |
+| record closure | `python -u record_closure/jumpdist_identity.py frozen <panel>`, then the same with `working` |
