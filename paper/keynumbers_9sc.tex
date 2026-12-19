@@ -1,0 +1,274 @@
+%% ============================================================================
+%% keynumbers_9sc.tex — Shared single-source-of-truth numeric registry
+%% Imported by BOTH paper/pnas_template_9sc.tex and paper/pnas_si_template_9sc.tex
+%% Date: 2026-11-28 (verified against MODEL_STATUS §§2z-cm..2z-eb, SUBSTANTIVE_INSIGHTS,
+%%       ROUND10A_REPORT, PARSIMONY_ABLATION_REPORT, parsimony_{g1,g2,combo}_results.json)
+%%
+%% STATUS TAGS (G1/G2 hygiene):
+%%   \KNrec{val}  : Recorded in llm_fitting/MODEL_STATUS.md
+%%   \KNrpt{val}  : Round 10A/10B report-sourced (pending MODEL_STATUS §2z-ec/ed);
+%%                  prints a subtle gray dagger in \skeltrue mode, clean value in \skelfalse
+%%   \KNpend{tag} : Unmeasured (e.g., direct P4/C2 Gate v1, G3 P4-base ablations);
+%%                  prints red [pending: tag] in \skeltrue mode, em-dash in \skelfalse
+%%
+%% FUTURE-PLATFORM SLOTS (reserved, commented until authorized held-out runs):
+%%   Panel codes: FB, IG, RC, RS (Development); YT, WP, RBRC, RBRS (Reserved Held-Out)
+%% ============================================================================
+
+\newcommand{\KNrec}[1]{#1}
+\newcommand{\KNrpt}[1]{#1\ifskel\textsuperscript{\textcolor{skelgray}{\dag}}\fi}
+\newcommand{\KNpend}[1]{\ifskel\textcolor{red!65!black}{\textbf{[pending: #1]}}\else---\fi}
+
+%% ---- Keyed lookup helper (safe for panel/arm keys with digits/underscores) --
+\makeatletter
+\newcommand{\DefKN}[4]{% #1=panel/scope, #2=arm, #3=estimand, #4=value
+  \@namedef{kn@#1@#2@#3}{#4}%
+}
+\newcommand{\KN}[3]{%
+  \@ifundefined{kn@#1@#2@#3}{%
+    \ifskel\textcolor{red!70!black}{\textbf{[KN?: #1/#2/#3]}}%
+    \else\PackageError{keynumbers_9sc}{Missing key #1/#2/#3}{Define in keynumbers_9sc.tex}\fi
+  }{\@nameuse{kn@#1@#2@#3}}%
+}
+\makeatother
+
+%% ============================================================================
+%% 1. PANEL REGISTRY (DEVELOPMENT ONLY; SEALED PLATFORMS RESERVED)
+%% ============================================================================
+\newcommand{\NDevPanels}{4}                % tier=dev | 4 weekly panels, 3 platforms
+\newcommand{\NDevCells}{17}                % tier=dev | 17 panel x horizon cells
+\newcommand{\NAuditCells}{119}             % tier=dev | 17 cells x 7 overlapping strata
+\newcommand{\NEnsMembers}{39}              % tier=dev | M=39 exact [x_(2), x_(38)] = 36/40 = 0.900
+\newcommand{\NGOneSeeds}{20}               % tier=dev | 20 paired Goal 1 seeds
+\newcommand{\NOrigins}{5}                  % tier=dev | 5 prefix-trained rolling origins
+
+\newcommand{\TFB}{\KNrec{86}}              % source=MS §2z-g | Era A complete weeks
+\newcommand{\KFB}{\KNrec{3{,}500}}         % source=MS §2z-g | top-K Facebook Pages
+\newcommand{\TIG}{\KNrec{52}}              % source=MS §2z-c | 2023 weeks (§2z-c apparatus)
+\newcommand{\KIG}{\KNrec{10{,}000}}        % source=MS §2z-c | top-K Instagram accounts
+\newcommand{\TRC}{\KNrec{213}}             % source=MS §2z-q | Reddit Comments weeks
+\newcommand{\KRC}{\KNrec{12{,}500}}        % source=MS §2z-q | top-K Reddit Comments
+\newcommand{\TRS}{\KNrec{212}}             % source=MS §2z-ad| Reddit Submissions weeks
+\newcommand{\KRS}{\KNrec{5{,}000}}         % source=MS §2z-ad| top-K Reddit Submissions
+
+%% Reserved future held-out stubs (do NOT populate until authorized unsealing):
+% \newcommand{\TYT}{\KNpend{YT}}    \newcommand{\KYT}{\KNpend{YT}}
+% \newcommand{\TWP}{\KNpend{WP}}    \newcommand{\KWP}{\KNpend{WP}}
+% \newcommand{\TRBRC}{\KNpend{RBRC}}\newcommand{\KRBRC}{\KNpend{RBRC}}
+% \newcommand{\TRBRS}{\KNpend{RBRS}}\newcommand{\KRBRS}{\KNpend{RBRS}}
+
+%% ============================================================================
+%% 2. EMPIRICAL SIGNATURES (OBSERVED ON DEVELOPMENT PANELS)
+%% ============================================================================
+%% Weekly exit rates & departure composition (SUBST §At a Glance; PARS §4)
+\newcommand{\DepEmpFB}{\KNrec{0.0331}}     % 3.31% weekly top-K exit
+\newcommand{\DepEmpIG}{\KNrec{0.1382}}     % 13.82% weekly top-K exit
+\newcommand{\DepEmpRC}{\KNrec{0.0159}}     % 1.59% weekly top-K exit
+\newcommand{\DepEmpRS}{\KNrec{0.0123}}     % 1.23% (PARS §4 / g1 JSON; 1.20% in Track A §2z-dz)
+
+\newcommand{\ExitImmFB}{\KNrec{95.7\%}}    \newcommand{\ExitRetFB}{\KNrec{3.7\%}}
+\newcommand{\ExitImmIG}{\KNrec{76.2\%}}    \newcommand{\ExitRetIG}{\KNrec{21.8\%}}
+\newcommand{\ExitImmRC}{\KNrec{98.9\%}}    \newcommand{\ExitRetRC}{\KNrec{0.6\%}}
+\newcommand{\ExitImmRS}{\KNrec{99.2\%}}    \newcommand{\ExitRetRS}{\KNrec{0.7\%}}
+
+%% Rank-1 weekly occupant churn & block turnover by depth (SUBST §2; SYN §4.2)
+\newcommand{\ROneEmpFB}{\KNrec{0.518}}     % 51.8% of weeks #1 changes
+\newcommand{\ROneEmpIG}{\KNrec{0.392}}
+\newcommand{\ROneEmpRC}{\KNrec{0.028}}
+\newcommand{\ROneEmpRS}{\KNrec{0.057}}
+
+\newcommand{\TurnHeadFB}{\KNrec{31.5\%}}   \newcommand{\TurnBodyFB}{\KNrec{20.5\%}} % K/64 vs K/2 (26w)
+\newcommand{\TurnHeadRC}{\KNrec{20.9\%}}   \newcommand{\TurnBodyRC}{\KNrec{15.4\%}} % K/64 vs K/2 (52w)
+\newcommand{\TurnHeadRS}{\KNrec{17.9\%}}   \newcommand{\TurnBodyRS}{\KNrec{15.3\%}} % K/64 vs K/2 (52w)
+\newcommand{\TurnHeadIG}{\KNrec{26.3\%}}   \newcommand{\TurnBodyIG}{\KNrec{28.7\%}} % K/64 vs K/2 (13w)
+
+%% Crossing balance & rivals (SUBST §1; MS §2z-dg A9, §2z-dc)
+\newcommand{\CrossRatioJoint}{\KNrec{0.94}}
+\newcommand{\CrossRatioCI}{\KNrec{[0.86, 1.04]}}
+\newcommand{\CrossRankJump}{\KNrec{1.56}}
+\newcommand{\CrossFixedLadder}{\KNrec{1.05}}
+
+%% Heavy-tailed lasting change: Var / (IQR/1.349)^2 (SUBST §1; MS §2z-dz; Fork B REPORT_GOAL2_FORK_B.md)
+\newcommand{\TailFiftyTwoFB}{\KNrec{1.58}}
+\newcommand{\TailTwentySixIG}{\KNrec{1.71}} % IG max empirical tail horizon is 26w (distinct from 13w G2 max)
+\newcommand{\TailFiftyTwoRC}{\KNrec{1.98}}
+\newcommand{\TailFiftyTwoRS}{\KNrec{2.34}}
+\newcommand{\TailSmoothSim}{\KNrec{1.11--1.13}}
+\newcommand{\TrackAShortfall}{\KNrec{29--68\%}}
+\newcommand{\TailSmoothedRange}{\KNrpt{1.54--2.10}}   % 13w-mean smoothed longest-horizon pooled ratio (4 panels)
+\newcommand{\WithinTailShare}{\KNrpt{63--92\%}}       % within-outlet share of 13w excess over P4 (FB/Reddit)
+\newcommand{\WithinSOneRange}{\KNrpt{1.58--2.84}}     % S1(13) empirical on FB/Reddit (vs. 1.06-1.16 in H*)
+\newcommand{\ClusterCRange}{\KNrpt{0.020--0.032}}     % temporal movement-size clustering C at h=4 (4 panels)
+\newcommand{\PFourTailCapture}{\KNrpt{4--11\%}}       % P4 share of 52w excess pooled ratio over W0 (1.16-1.18)
+
+%% Diversification & ladder geometry (SUBST §2; MS §2z-dc §6, §2z-dk)
+\newcommand{\GammaNRC}{\KNrec{0.065}}      \newcommand{\GammaNRCCI}{\KNrec{[0.046, 0.088]}}
+\newcommand{\GammaERC}{\KNrec{0.042}}      \newcommand{\GammaERCCI}{\KNrec{[0.015, 0.069]}}
+\newcommand{\GammaNRS}{\KNrec{0.078}}      \newcommand{\GammaNRSCI}{\KNrec{[0.033, 0.138]}}
+\newcommand{\GammaERS}{\KNrec{0.120}}      \newcommand{\GammaERSCI}{\KNrec{[0.085, 0.179]}}
+\newcommand{\GammaNFB}{\KNrec{0.187}}      \newcommand{\GammaEFB}{\KNrec{0.072}}
+\newcommand{\BetaRecovRC}{\KNrec{0.13}}    % recovery-checked lasting beta on Comments (MS §2z-dq)
+\newcommand{\GeomEffectRS}{\KNrec{+0.061}} \newcommand{\GeomEffectCI}{\KNrec{[0.031, 0.091]}}
+
+%% Persistent volatility heterogeneity within long-run rank tiers (SUBST §5; MS §2z-dy)
+\newcommand{\VolRatioFB}{\KNrec{\ensuremath{3.32\times}}}
+\newcommand{\VolRatioIG}{\KNrec{\ensuremath{3.33\times}}}
+\newcommand{\VolRatioRC}{\KNrec{\ensuremath{3.85\times}}}
+\newcommand{\VolRatioRS}{\KNrec{\ensuremath{2.85\times}}}
+\newcommand{\VolRatioRange}{\KNrec{\ensuremath{2.85\text{--}3.85\times}}}
+\newcommand{\VolRatioNetVol}{\KNrpt{\ensuremath{2.42\text{--}3.38\times}}} % D1 net of posting volume (FB/RC/RS; REPORT_VOLUME_NOISE.md)
+\newcommand{\VolRatioSurvive}{\KNrpt{85--88\%}}                           % share of D1 surviving volume control
+\newcommand{\VolNoiseSlopeRange}{\KNrpt{\ensuremath{-0.14\text{ to }-0.37}}} % partial slope of log weekly noise on log items at fixed rank
+\newcommand{\SplitHalfRange}{\KNrec{0.62--0.68}}
+\newcommand{\PlaceboRange}{\KNrec{0.00--0.04}}     % estimated s_vol in Poisson count-noise placebo (vs. empirical 0.69-0.76, MS §2z-dy) — NOT a correlation r!
+\newcommand{\EmpSvolRange}{\KNrec{0.69--0.76}}     % empirical s_vol (log-variance SD, MS §2z-dy)
+\newcommand{\MissCorrThirteen}{\KNrec{0.25--0.32}}
+\newcommand{\MissCorrFiftyTwo}{\KNrec{0.24--0.26}}
+
+%% ============================================================================
+%% 3. PARSIMONY & MECHANISM ABLATION CLIFF (SUITE A; ROUND 10B, REPORT-SOURCED)
+%% ============================================================================
+\newcommand{\ScalarsParent}{\KNrec{12}}
+\newcommand{\ScalarsReduced}{\KNrpt{9}}
+\newcommand{\ScalarsLegacy}{\KNrec{\ensuremath{\sim 500}}}
+
+%% Mean ΔX-CRPS across 17 panel x horizon `all` cells (PARS §3; verified JSON)
+\newcommand{\MeanDeltaPThree}{\KNrpt{+0.12\%}}
+\newcommand{\MeanDeltaPFour}{\KNrpt{-0.01\%}}
+\newcommand{\MeanDeltaCOne}{\KNrpt{-0.18\%}}
+\newcommand{\MeanDeltaCTwo}{\KNrpt{-0.19\%}}
+\newcommand{\MeanDeltaPFive}{\KNrpt{-0.03\%}}
+\newcommand{\MeanDeltaPSix}{\KNrpt{-0.01\%}}
+\newcommand{\MeanDeltaAOne}{\KNrpt{-0.10\%}}
+\newcommand{\MeanDeltaATwo}{\KNrpt{+3.26\%}}
+\newcommand{\MeanDeltaAThree}{\KNrpt{+0.20\%}}
+
+%% Exact worst point-loss cell vs. worst paired UB90 cell (verified JSON!)
+\newcommand{\PFourMaxPt}{\KNrpt{+0.89\%}}       % RC h26 outer (own UB90 = +1.09%)
+\newcommand{\PFourMaxPtOwnUB}{\KNrpt{+1.09\%}}
+\newcommand{\PFourMaxUB}{\KNrpt{+2.13\%}}       % RS h26 outer (point = +0.45%)
+\newcommand{\PFourMaxUBPt}{\KNrpt{+0.45\%}}
+\newcommand{\PFourMaxVolPt}{\KNrpt{+0.84\%}}    % UB90 = +1.81%
+\newcommand{\PFourMaxDCov}{\KNrpt{0.014}}       % RC h4 head: 0.9065 -> 0.8924 (-1.4 pp)
+
+\newcommand{\CTwoMaxPt}{\KNrpt{+1.54\%}}        % RS h1 head (own UB90 = +2.11%)
+\newcommand{\CTwoMaxUB}{\KNrpt{+2.36\%}}        % FB h26 head (point = +1.15%)
+\newcommand{\CTwoMaxDCov}{\KNrpt{0.019}}        % FB h13 head: 0.8942 -> 0.8749 (-1.9 pp)
+
+\newcommand{\PFiveMaxRankPt}{\KNrpt{+2.57\%}}   % RC h52 outer
+\newcommand{\PFiveMaxPt}{\KNrpt{+3.21\%}}       % RC h52 vol_high (UB90 = +3.54%)
+\newcommand{\PFiveMaxUB}{\KNrpt{+3.54\%}}
+\newcommand{\PFiveMaxDCov}{\KNrpt{0.041}}       % IG h13 outer: 0.8895 -> 0.8488
+
+\newcommand{\PSixMaxPt}{\KNrpt{+3.23\%}}        % RC h52 vol_high (UB90 = +3.68%)
+\newcommand{\PSixMaxUB}{\KNrpt{+3.68\%}}
+\newcommand{\PSixMaxDCov}{\KNrpt{0.038}}        % IG h1 outer: 0.8886 -> 0.8503
+
+\newcommand{\ATwoMaxRankPt}{\KNrpt{+7.85\%}}    % RS h1 mid
+\newcommand{\ATwoMaxVolPt}{\KNrpt{+19.43\%}}    % RS h1 vol_low (UB90 = +22.62%)
+\newcommand{\ATwoMaxVolUB}{\KNrpt{+22.62\%}}
+\newcommand{\ATwoMaxVolRC}{\KNrpt{+11.06\%}}    % RC h1 vol_low
+\newcommand{\ATwoQuietCov}{\KNrpt{0.985}}
+\newcommand{\ATwoMaxDCov}{\KNrpt{0.075}}        % RC h1 vol_high: 0.8852 -> 0.8105
+
+\newcommand{\AThreeMaxPt}{\KNrpt{+6.81\%}}      % RC h52 head (UB90 = +11.71%)
+\newcommand{\AThreeMaxUB}{\KNrpt{+11.71\%}}
+\newcommand{\AThreeHeadCov}{\KNrpt{0.854}}      % M0 = 0.9217 -> A3 = 0.8542 (-6.8 pp)
+\newcommand{\AThreeMaxDCov}{\KNrpt{0.068}}
+
+%% Explicit longest-horizon cell deltas (G4: never labeled as panel averages!)
+\newcommand{\PFourFBhTwentySix}{\KNrpt{-0.37\%}}
+\newcommand{\PFourIGhThirteen}{\KNrpt{-0.83\%}}
+\newcommand{\PFourRChFiftyTwo}{\KNrpt{+0.45\%}}
+\newcommand{\PFourRShFiftyTwo}{\KNrpt{-0.11\%}}
+\newcommand{\PFourRShFiftyTwoHead}{\KNrpt{-3.83\%}}
+\newcommand{\CTwoIGhThirteen}{\KNrpt{-1.10\%}}
+\newcommand{\CTwoRChFiftyTwo}{\KNrpt{-0.88\%}}
+\newcommand{\CTwoRShFiftyTwo}{\KNrpt{-1.06\%}}
+\newcommand{\CTwoRShFiftyTwoHead}{\KNrpt{-5.14\%}}
+
+%% Goal 1 key structural diagnostics across ablation arms (20-seed medians; PARS §4)
+\newcommand{\PFourBndRange}{\KNrpt{0.996--1.024}}
+\newcommand{\PFourROneIG}{\KNrpt{0.775}}        % vs M0 0.618, EMP 0.392
+\newcommand{\MZeroROneIG}{\KNrec{0.618}}
+\newcommand{\AThreeROneIG}{\KNrpt{0.814}}
+\newcommand{\PFourDepRC}{\KNrpt{0.0127}}        \newcommand{\PFourDepRS}{\KNrpt{0.0126}}
+\newcommand{\COneDepRC}{\KNrpt{0.0071}}         \newcommand{\COneDepRS}{\KNrpt{0.0093}}
+\newcommand{\CTwoDepRC}{\KNrpt{0.0074}}         \newcommand{\CTwoDepRS}{\KNrpt{0.0099}}
+\newcommand{\PFiveROneRC}{\KNrpt{0.179}}        \newcommand{\PFiveROneRS}{\KNrpt{0.254}}
+\newcommand{\PFiveDepRC}{\KNrpt{0.0069}}        \newcommand{\PFiveDepRS}{\KNrpt{0.0050}}
+\newcommand{\PFiveDepIG}{\KNrpt{0.0796}}        \newcommand{\PSixDepIG}{\KNrpt{0.0594}}
+\newcommand{\PFourRetIG}{\KNrpt{26.5\%}}        % P4 IG returning share (26.49%)
+\newcommand{\PFiveRetIG}{\KNrpt{34.5\%}}        % P5 IG returning share (34.47%; direct P6 base!)
+\newcommand{\PSixRetIG}{\KNrpt{0.0\%}}
+
+%% ============================================================================
+%% 4. EXTERNAL BENCHMARKS (M0_R6 PARENT ONLY; P4/C2 GATE v1 PENDING G2)
+%% ============================================================================
+\newcommand{\GateHistFB}{\KNrec{0.147}}  \newcommand{\GateHistIG}{\KNrec{0.869}}
+\newcommand{\GateHistRC}{\KNrec{0.158}}  \newcommand{\GateHistRS}{\KNrec{0.165}}
+\newcommand{\GateModAFB}{\KNrec{0.103}}  \newcommand{\GateModAIG}{\KNrec{0.257}}
+\newcommand{\GateModARC}{\KNrec{0.123}}  \newcommand{\GateModARS}{\KNrec{0.188}}
+\newcommand{\GateMZeroFB}{\KNrec{0.089}} \newcommand{\GateMZeroIG}{\KNrec{0.306}}
+\newcommand{\GateMZeroRC}{\KNrec{0.113}} \newcommand{\GateMZeroRS}{\KNrec{0.178}}
+\newcommand{\GateSThreeFB}{\KNrec{0.091}}\newcommand{\GateSThreeIG}{\KNrec{0.304}}
+\newcommand{\GateSThreeRC}{\KNrec{0.124}}\newcommand{\GateSThreeRS}{\KNrec{0.198}}
+\newcommand{\GateNoiseSE}{\KNrpt{0.010--0.020}} % Round 10A Screen S1
+
+\DefKN{all}{P4}{gate}{\KNpend{G2}}
+\DefKN{all}{C2}{gate}{\KNpend{G2}}
+\DefKN{all}{M0}{gate}{\GateMZeroFB/\GateMZeroIG/\GateMZeroRC/\GateMZeroRS}
+
+%% Black-box ML empirical ceiling (Fork C; REPORT_FORK_C.md, 17 all-cohort cells vs. P4)
+\newcommand{\GBMMeanDelta}{\KNrpt{-2.55\%}}      % mean X-CRPS vs P4 across 17 cells (median -2.25%)
+\newcommand{\GBMMedianDelta}{\KNrpt{-2.25\%}}
+\newcommand{\GBMWinCells}{\KNrpt{15/17}}
+\newcommand{\GBMBestCell}{\KNrpt{-5.9\%}}        % RS h=52
+\newcommand{\GBMWorstCell}{\KNrpt{+1.4\%}}       % FB h=26 ([+0.4, +2.3]; P4 wins 4/5 origins)
+\newcommand{\NCEMPDelta}{\KNrpt{+13.6\%}}        % empirical random walk vs P4 (17-cell mean)
+\newcommand{\PFourCovTilt}{\KNrpt{3.9}}          % P4 calm-to-volatile cov90 drop (pp)
+\newcommand{\GBMCovTilt}{\KNrpt{0.7}}            % GBM calm-to-volatile cov90 drop (pp)
+
+%% ============================================================================
+%% 5. PLATFORM REGIMES, ASYMMETRY D, N/E ATTRIBUTION & CONCENTRATION
+%% ============================================================================
+%% Standardized 50-cluster co-movement 90% CIs for Reddit D (SUBST §3; SYN §5)
+\newcommand{\AsymDFB}{\KNrec{+0.031}}      \newcommand{\AsymDFBCI}{\KNrec{[-0.01, +0.08]}}
+\newcommand{\AsymDIG}{\KNrec{-0.087}}      \newcommand{\AsymDIGCI}{\KNrec{[-0.12, -0.05]}}
+\newcommand{\AsymDRC}{\KNrec{+0.132}}      \newcommand{\AsymDRCCI}{\KNrec{[+0.08, +0.19]}}
+\newcommand{\AsymDRS}{\KNrec{+0.222}}      \newcommand{\AsymDRSCI}{\KNrec{[+0.15, +0.28]}}
+
+%% Production structure (N vs E lasting-variance shares & Screen S3A/B)
+\newcommand{\NVarFB}{\KNrec{27.3\%}}       \newcommand{\EVarFB}{\KNrec{73.7\%}}
+\newcommand{\NVarIG}{\KNrec{21.8\%}}       \newcommand{\EVarIG}{\KNrec{62.6\%}}
+\newcommand{\NVarRC}{\KNrec{76.6\%}}       \newcommand{\EVarRC}{\KNrec{5.0\%}}
+\newcommand{\NVarRS}{\KNrec{64.6\%}}       \newcommand{\EVarRS}{\KNrec{26.5\%}}
+
+\newcommand{\DNShareRC}{\KNrpt{72\%}}      \newcommand{\DNValRC}{\KNrpt{+0.095}}
+\newcommand{\DNShareRS}{\KNrpt{64\%}}      \newcommand{\DNValRS}{\KNrpt{+0.143}}
+\newcommand{\RetainRC}{\KNrpt{+0.080}}     \newcommand{\RetainRS}{\KNrpt{+0.073}}
+\newcommand{\RetainShufRD}{\KNrpt{+0.023}}
+\newcommand{\RetainFB}{\KNrpt{+0.008}}     \newcommand{\RetainShufFB}{\KNrpt{+0.031}}
+\newcommand{\RetainIG}{\KNrpt{+0.021}}     \newcommand{\RetainShufIG}{\KNrpt{+0.033}}
+
+%% Common-S3 asymmetry comparator (SYN §4.2-4.3)
+\newcommand{\SThreeDRC}{\KNrec{+0.149}}    \newcommand{\SThreeDRS}{\KNrec{+0.163}}
+\newcommand{\SThreeDIG}{\KNrec{+0.082}}    % opposite sign of empirical -0.087
+\newcommand{\SThreeRhoRC}{\KNrec{+0.104}}  \newcommand{\EmpRhoRC}{\KNrec{+0.145}}
+\newcommand{\SThreeRhoRS}{\KNrec{+0.088}}  \newcommand{\EmpRhoRS}{\KNrec{+0.155}}
+\newcommand{\SThreeLev}{\KNrec{0.89}}      \newcommand{\EmpLevRD}{\KNrec{1.11--1.13}}
+\newcommand{\ShareCorrSTwo}{\KNrec{-0.44}} \newcommand{\ShareCorrSThree}{\KNrec{+0.81}}
+
+%% Rank != Concentration (SUBST §4; MS §2z-dj/dk)
+\newcommand{\AskTenure}{\KNrec{209/213}}   \newcommand{\AskShareDrop}{\KNrec{\ensuremath{11.3\%\to 4.9\%}}}
+\newcommand{\MemesTenure}{\KNrec{196/212}} \newcommand{\MemesShareDrop}{\KNrec{\ensuremath{7.0\%\to 1.8\%}}}
+\newcommand{\FBHeadShares}{\KNrec{\ensuremath{23.9\%\to 22.2\%\to 22.9\%}}}
+\newcommand{\RSHeadShareDrop}{\KNrec{\ensuremath{50.2\%\to 34.0\%}}}
+\newcommand{\RSHeadBand}{\KNrec{[49.0\%, 64.2\%]}}
+\newcommand{\RSNewcomerRep}{\KNrec{36\%}}  \newcommand{\RCNewcomerRep}{\KNrec{46\%}}
+\newcommand{\RCHeadShareDrop}{\KNrec{\ensuremath{61.0\%\to 49.7\%}}}
+\newcommand{\RSItemShareDrop}{\KNrec{\ensuremath{22.4\%\to 8.7\%}}}
+\newcommand{\RSRelKarmaRise}{\KNrec{\ensuremath{2.25\times\to 3.92\times}}}
+
+%% Closer variogram vs forecasting lesson (R9-E; MS §2z-eb)
+\newcommand{\RNineELosses}{\KNrec{14/17}}

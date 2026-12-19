@@ -1,0 +1,571 @@
+%% ============================================================================
+%% pnas_template_9sc.tex — PNAS Research Report Template & \skel Outline (v2)
+%% Substantive-First Architecture: Five Core Findings About Digital Attention,
+%% Anchored by the 9-Parameter Model vs. Competing Literature Theories
+%% Date: 2026-11-28 (v2 rebalance after owner feedback: lighter, substantive-first,
+%%       competing-models Table 1 in Main Text, internal ablation plumbing in SI)
+%%
+%% STRICT ANTI-AI-PROSE GUARANTEE:
+%%   This file contains ZERO AI-authored body prose (including Abstract and
+%%   Significance Statement). Every planned paragraph is a toggleable, terse
+%%   outline scaffold (\begin{skel}...\end{skel} in body; \skelitems{...} inside
+%%   \begin{abstract} and \significancestatement{} to avoid the pnas-new.cls
+%%   \abstract#1\end#2 delimiter trap).
+%%   Switch \skeltrue -> \skelfalse when writing human-authored prose.
+%%
+%% COMPILE:
+%%   cd paper && pdflatex pnas_template_9sc && bibtex pnas_template_9sc \
+%%            && pdflatex pnas_template_9sc && pdflatex pnas_template_9sc
+%% ============================================================================
+%%
+%% OPEN DECISIONS REGISTER (Owner-Only Gates)
+%% ----------------------------------------------------------------------------
+%% D1. TITLE & HEADINGS: Choose among the 5 phenomenon-first titles below and
+%%     approve the 5 Results headings.
+%% D2. HEADLINE MODEL vs. HELD-OUT PRIMARY: Template centers conceptually on the
+%%     9-parameter reduced model while attributing direct Gate v1 and baseline
+%%     wins cleanly to the 12-parameter parent (all 14-arm details in SI §S4).
+%%     Owner decides whether prospective held-out runs keep 12-sc primary + 9-sc
+%%     comparator (recommended) or promote 9-sc to primary.
+%% D3. PRE-DRAFTING RECORD CLOSURES (G1-G6, details in SI §S4 & Synthesis Memo):
+%%     Round 10A/10B numbers carry a gray dagger (†) in \skeltrue mode until
+%%     MODEL_STATUS §§2z-ec/ed are appended; direct Gate v1 on 9-sc & direct-from-9
+%%     ablations are optional reversible runs before final submission.
+%% D4. CLASSIFICATION, TIMING & DISCLOSURES: Confirm Social Sciences (primary) +
+%%     Applied Mathematics (secondary); development-first vs. post-unsealing
+%%     submission; final AI roster, CrowdTangle Page-ID policy, and Hindman (2018)
+%%     ch. 5 exact page range.
+%%
+%% ============================================================================
+%% WORD BUDGET TARGETS (Human-Authored Manuscript: Spacious 7-8 pp, ~4,000 w)
+%% ----------------------------------------------------------------------------
+%%   Significance Statement ...... 100-115 words (PNAS limit 50-120; broad reader)
+%%   Abstract .................... 195-215 words (PNAS limit 250; <=4 anchors)
+%%   Unheaded Introduction ....... 440 words (4 short paragraphs, ending "Here we...")
+%%   Results (5 subsections) ..... 2,140 words (R1 400, R2 420, R3 480, R4 440, R5 400)
+%%   Discussion (5 paragraphs) ... 620 words (substantive takeaways -> outlook)
+%%   Materials & Methods ......... 580 words (6 crisp subsections in small type)
+%%   Total Body + Methods ........ ~4,000 words (+ ~450 w captions; ~48 refs)
+%%   Main Displays ............... 4 double-column figures + 1 Competing-Models Table
+%%                                 + 3 clean display equation groups
+%%   Readability Rule ............ Max 3-4 printed numbers per paragraph; zero
+%%                                 internal arm codes or audit jargon in body text.
+%% ============================================================================
+
+\documentclass[9pt,twocolumn,twoside]{pnas-new}
+\templatetype{pnasresearcharticle}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{multirow}
+\usepackage{array}
+
+%% ---- First-page sidebar fix preserved verbatim from paper/pnas_draft.tex ----
+\additionalelement{}
+\makeatletter
+\newcommand{\FirstPageBreak}{%
+  {\parfillskip=0pt\par}%
+  \vfill\eject
+  \setlength{\columnwidth}{0.29\textwidth}\setlength{\linewidth}{0.29\textwidth}\setlength{\hsize}{0.29\textwidth}%
+  \noindent\begin{minipage}[t]{150pt}\sffamily
+    \mdfdefinestyle{pnassigstyle}{backgroundcolor=pnasblueback,linecolor=pnasblueback,fontcolor=pnasbluetext,innertopmargin=9.3pt,innerrightmargin=11.4pt,innerbottommargin=12pt,innerleftmargin=11.4pt,linewidth=0pt,userdefinedwidth=150pt}%
+    \begin{mdframed}[style=pnassigstyle]%
+      {\sffamily\bfseries\fontsize{10}{12}\selectfont\textcolor{pantone}{Significance}\par}\vskip6pt
+      \raggedright\fontsize{8.5}{12}\selectfont\textcolor{black}{\@significancestatement}
+    \end{mdframed}%
+  \end{minipage}\par
+  \vfill
+  \noindent\begin{minipage}[b]{150pt}\sffamily\scriptsize
+    \if!\AB@affillist!\else Author affiliations: \AB@affillist\par\vskip11.7pt
+    \hrule width 150pt height.5pt\par\vskip13.5pt\fi
+    \@ifundefined{@authorcontributions}{}{\@authorcontributions\par}\vskip3pt
+    \@ifundefined{@authordeclaration}{}{\@authordeclaration\par}\vskip3pt
+    \@ifundefined{@correspondingauthor}{}{\@correspondingauthor\par}
+  \end{minipage}\par
+  \vskip2pt
+  \eject
+  \normalcolwidth
+  \noindent\ignorespaces}
+\makeatother
+
+\renewcommand{\dbltopfraction}{0.85}
+\renewcommand{\dblfloatpagefraction}{0.8}
+\setcounter{dbltopnumber}{2}
+
+%% ---- Submission vs. Final version toggle (Hindman 2018 ch. 5 through-line) --
+\newif\iffinal\finalfalse
+
+%% ============================================================================
+%% TOGGLEABLE \skel DRAFTING SCAFFOLD (Borrowed from YouTube manuscript main.tex;
+%% hardened for pnas-new.cls v1.47 \abstract#1\end#2 & sidebar compatibility)
+%% ============================================================================
+\newif\ifskel\skeltrue % Switch to \skelfalse for clean human-authored prose
+\definecolor{skelgray}{gray}{0.42}
+
+\makeatletter
+\newcommand{\skel@open}{%
+  \par\smallskip\begingroup\sffamily\footnotesize\color{skelgray}%
+  \begin{itemize}[nosep,leftmargin=1.25em,label=\textcolor{skelgray}{\textbullet}]}
+\newcommand{\skel@close}{\end{itemize}\endgroup\par\smallskip}
+\NewDocumentEnvironment{skel}{+b}{\ifskel\skel@open #1 \skel@close\fi}{}
+\NewDocumentCommand{\skelitems}{+m}{%
+  \ifskel\begingroup\sffamily\scriptsize\color{skelgray}\raggedright
+  \begin{itemize}[nosep,leftmargin=1.1em,label=\textcolor{skelgray}{\textbullet}]
+    #1
+  \end{itemize}\endgroup\fi}
+\makeatother
+
+\newcommand{\WT}[1]{\ifskel{\par\noindent\sffamily\scriptsize\color{skelgray}[Section target: #1 words]\par}\fi}
+\newcommand{\Obs}{\textbf{[Observed]}}
+\newcommand{\Mod}{\textbf{[Model]}}
+\newcommand{\Dev}{\textbf{[Dev.]}}
+\newcommand{\TODO}[1]{\ifskel\textcolor{red!65!black}{\textbf{[TODO: #1]}}\fi}
+\newcommand{\addbib}[1]{\ifskel\texttt{[ADD BIB: #1]}\fi}
+\newcommand{\blank}{\rule[-0.2ex]{2.5em}{0.4pt}}
+
+%% ---- Shared single-source-of-truth numeric registry -------------------------
+\input{keynumbers_9sc}
+
+%% ============================================================================
+%% CANDIDATE TITLES (Owner Decision D1 — Phenomenon-First; NO "How..." titles)
+%%   1 [PRIMARY REC]: Stable hierarchies, churning leaders, and the stochastic
+%%                    dynamics of online attention
+%%   2 [MECHANISMS]:  Rare swings, individual volatility, and asymmetric decline
+%%                    govern online attention hierarchies
+%%   3 [UNIFYING]:    One stochastic process links durable hierarchies to
+%%                    individual churn in online attention
+%%   4 [PUNCHY]:      Turnover, volatility, and asymmetric decline in digital
+%%                    attention hierarchies
+%%   5 [PREDICTION]:  Turnover, individual volatility, and the limits of
+%%                    prediction in online attention
+%% ============================================================================
+\title{Stable hierarchies, churning leaders, and the stochastic dynamics of online attention}
+
+\articletype{Social Sciences (primary); Applied Mathematics (secondary) [owner to confirm]}
+\author[a,1]{Author One}
+\affil[a]{Affiliation placeholder}
+\leadauthor{One}
+\authorcontributions{Author contributions placeholder.}
+\authordeclaration{The author declares no competing interest.}
+\correspondingauthor{\textsuperscript{1}Corresponding author placeholder.}
+
+%% ---- Front-matter scaffolds (defined outside delimiters for pnas-new.cls) ---
+\newcommand{\SigStatementSkel}{%
+  \skelitems{%
+    \item \textbf{JOB (100--115 w):} Stakes-first pitch for a general scientist: why stable concentration above + fast churn below reshapes debates over online monopolies and entrenchment.
+    \item \textbf{ARC:} Online attention stays steeply concentrated, yet leaders turn over constantly (Facebook's \#1 page changes half of all weeks) and holding \#1 does not protect an outlet's share $\to$ across Facebook, Instagram, and Reddit, five regularities emerge (heavy-tailed swings, weak size protection, lasting outlet volatility, Reddit's sticky declines, and rank detaching from share) $\to$ one nine-parameter random-growth process captures both macro turnover and individual uncertainty where existing models fail, and reveals genuine platform departures.
+    \item \textbf{CAVEATS:} Recorded public activity (interactions/karma), not raw views; no causal bridge from persistence to share loss; no ``first'' or ``universal''.
+  }%
+}
+
+\newcommand{\AbstractSkel}{%
+  \skelitems{%
+    \item \textbf{JOB (195--215 w):} Crisp, phenomenon-led abstract: paradox $\to$ four weekly panels $\to$ core substantive discoveries $\to$ 9-parameter model vs.\ competing theories $\to$ sharp platform departures.
+    \item \textbf{ARC:} \Obs{} Across four weekly panels of Facebook Pages, Instagram accounts, and Reddit communities, aggregate rank--size curves barely move while 15--35\% of top rosters turn over each block via overtaking (\ExitImmFB--\ExitImmRS{} still active below cutoff); long-run changes are heavy-tailed within individual outlets (\TailFiftyTwoFB--\TailFiftyTwoRS$\times$ Gaussian at 1~yr), size does not diversify volatility on Reddit ($\gamma \approx 0.04\text{--}0.12$ vs.\ 0.50), and individual volatility is a lasting trait (\VolRatioRange{} next-half variance spread). \Mod{} One nine-parameter moment-estimated stochastic model reproduces both collective turnover and calibrated individual forecasts where neutral copying, rank jumps, firm scaling, and smooth diffusion all fail. \Obs{} Against this baseline, Reddit declines persist roughly three times as strongly as gains---principally via posting volume---and top communities lose half their share even while holding rank~1.
+    \item \textbf{CAVEATS:} Rolling-origin development evaluations (untouched platforms reserved); note Instagram's opposite-sign asymmetry (\AsymDIG) briefly or avoid over-claiming a feed/community law.
+  }%
+}
+
+\significancestatement{\SigStatementSkel}
+\keywords{online attention $|$ rank dynamics $|$ random growth $|$ volatility heterogeneity $|$ digital platforms}
+
+\begin{abstract}
+\AbstractSkel
+\end{abstract}
+
+\dates{This manuscript template was compiled on \today}
+
+\begin{document}
+\maketitle
+\thispagestyle{firststyle}
+\ifthenelse{\boolean{shortarticle}}{\ifthenelse{\boolean{singlecolumn}}{\abscontentformatted}{\abscontent}}{}
+\Firstpage
+
+%% ============================================================================
+%% UNHEADED INTRODUCTION (~440 words; 4 short paragraphs)
+%% ============================================================================
+\WT{440 (4 crisp paragraphs; no section heading)}
+
+% Intro P1 (~115 w) — The Opening Paradox & Stakes
+\begin{skel}
+  \item \textbf{JOB (Intro \P1, $\sim$115 w):} Hook the reader immediately with the two-speed paradox and why it matters for debates over digital monopolies and entrenched winners.
+  \item \textbf{POINTS:} \Obs{} Zoom out on Facebook, Instagram, or Reddit and attention looks frozen along a steep rank--size curve; zoom in and the calm vanishes---Facebook's \#1 page changes in half of all weeks (\ROneEmpFB), 15--35\% of top rosters turn over each half-year or year, and Reddit's \texttt{r/AskReddit} held \#1 for four years while its share of recorded karma fell by more than half (\AskShareDrop).
+  \item \textbf{CITES \& CAVEAT:} \cite{hindman2009,webster2012,yang2020,hagar2022,batty2006,duranton2007}; define ``activity'' immediately as recorded public interactions/karma within the top $K$ (not total views); note stable curves over churning members are known in cities and firms \cite{batty2006,duranton2007,iniguez2022}.
+\end{skel}
+
+% Intro P2 (~115 w) — Why Competing Theories Miss Half the Picture
+\begin{skel}
+  \item \textbf{JOB (Intro \P2, $\sim$115 w):} Show the scientific gap cleanly: existing models explain either macro curves OR micro trajectories, never both, and make conflicting predictions about leaders.
+  \item \textbf{POINTS:} Neutral cultural copying \cite{bentley2007,acerbi2014} and academic rank models \addbib{sun2023} predict lock-in at the top; firm-scaling models assume scale buys stability \cite{stanley1996,gabaix1999}; rank-jump models ignore traffic levels \cite{iniguez2022}; micro popularity models forecast items without sustaining a hierarchy \cite{wu2007,gleeson2014}; meanwhile, recent theory asks when inequality reflects intrinsic traits versus stochastic luck \addbib{gelastopoulos2025}.
+  \item \textbf{CITES:} \cite{gibrat1931,fernholz2002,gomez2023,gllm2016,mallmin2026}; \addbib{sun2023,gelastopoulos2025,mallmin2024,peng2022}.
+\end{skel}
+
+%% NOTE: Retune \FirstPageBreak placement after replacing \skel with human prose
+\FirstPageBreak
+
+% Intro P3 (~95 w) — Lineage + Benchmark Question
+\begin{skel}
+  \item \textbf{JOB (Intro \P3, $\sim$95 w):} Anchor neutral lineage in \cite{hindman2018} ch.~5 (single-anonymous PNAS policy, zero priority claims) and pose the paper's two crisp questions.
+  \item \textbf{POINTS:} Earlier web-traffic work proposed that random churn sustains online concentration (ref.~\cite{hindman2018}, ch.~5); \iffinal [FINAL ONLY: first-person continuation correcting size-dependence reading] \fi here we ask: (1) what empirical rules govern how digital attention moves across platforms, and can one minimal stochastic process reproduce both collective turnover and individual forecasts where competing theories fail; (2) where do real platforms systematically break with random growth?
+  \item \textbf{CITES:} \cite{hindman2018,martin2016}; \addbib{juul2021,sireci2023}.
+\end{skel}
+
+% Intro P4 (~115 w) — Preview of the Five Findings + Unifying Model
+\begin{skel}
+  \item \textbf{JOB (Intro \P4, $\sim$115 w):} Crisp ``Here we...'' roadmap previewing the four weekly development panels and the five substantive findings unified by the nine-parameter model.
+  \item \textbf{POINTS:} \Dev{} Studying four weekly panels on Facebook Pages, Instagram (query-censored), Reddit Comments, and Reddit Submissions, we find: (i) overtaking churn driven by heavy-tailed lasting swings; (ii) weak scale protection + flat-head spacing + persistent individual volatility; (iii) a nine-parameter model matching both scales where every classic rival fails; (iv) Reddit's volume-driven decline asymmetry vs.\ Meta's reach-driven shifts; and (v) rank detaching from concentration alongside a clear limit on directional forecasting.
+  \item \textbf{CITES \& CAVEAT:} \cite{crowdtangle,baumgartner2020}; note development-panel scope (untouched platforms reserved for prospective tests).
+\end{skel}
+
+%% ============================================================================
+%% RESULTS (~2,140 words; 5 substantive subsections)
+%% ============================================================================
+\section*{Results}
+
+%% ---- RESULTS 1: FINDING 1 --------------------------------------------------
+\subsection*{Most outlets move quietly, yet bursty oversized swings govern collective turnover}
+\WT{415 (3 paragraphs; Fig.~\ref{fig:tails_overtaking})}
+
+% R1.1 (~135 w) — Four panels + macro stability + overtaking, not death
+\begin{skel}
+  \item \textbf{JOB (R1.1, $\sim$135 w):} Introduce the four weekly panels (FB \TFB w/$K=\KFB$, IG \TIG w/$K=\KIG$ via \S2z-c censoring, Reddit Comments \TRC w/\KRC, Submissions \TRS w/\KRS) and show that turnover is overtaking, not death (Fig.~\ref{fig:tails_overtaking}A--B).
+  \item \textbf{POINTS:} \Obs{} Blockwise rank--size curves hold steady while 15--35\% of top sets turn over; nearly every outlet leaving the top $K$ remains active below the cutoff next week (FB \ExitImmFB, Reddit \ExitImmRC--\ExitImmRS; IG \ExitImmIG{} immediate + \ExitRetIG{} returning within 13w). \Mod{} Crossing gains average \CrossRatioJoint{} \CrossRatioCI{} of continuous random-growth predictions, ruling out random rank jumps (\CrossRankJump).
+  \item \textbf{CITES \& CAVEAT:} \cite{fernholz2002,iniguez2022,crowdtangle,baumgartner2020}; define ``long-run rank'' once (avoiding current-rank noise selection); note crossing balance is near-automatic for continuous level diffusion (fixed-curve diffusion gives \CrossFixedLadder).
+\end{skel}
+
+% R1.2 (~150 w) — Heavy-tailed lasting change within outlets (ruling out calm-vs-wild pooling)
+\begin{skel}
+  \item \textbf{JOB (R1.2, $\sim$150 w):} Reveal the sharp departure from textbook smooth diffusion: long-run attention change is lumpy \emph{within} individual outlets across all four platforms, not merely a mixture of steady and erratic outlets (Fig.~\ref{fig:tails_overtaking}C).
+  \item \textbf{POINTS:} \Obs{} Even 26--52 weeks out, total-to-IQR-implied variance ratios remain \TailFiftyTwoFB--\TailFiftyTwoRS$\times$ Gaussian (FB \TailFiftyTwoFB, Comments \TailFiftyTwoRC, Submissions \TailFiftyTwoRS; IG 26w \TailTwentySixIG; surviving 13w-mean smoothing at \TailSmoothedRange), whereas smooth-diffusion simulations decay to \TailSmoothSim. Typical outlets move 15--40\% less than a Gaussian walk with the same variance, punctuated by major breakouts (\texttt{r/shitposting} \#4,787$\to$\#2, \texttt{r/antiwork}). Crucially, scaling each outlet by its own leave-out volatility rules out static calm-vs-wild outlet pooling: \WithinTailShare{} of excess 13w tail weight over \texttt{P4} occurs within outlets ($S_1 = \WithinSOneRange$ on FB/Reddit vs.\ $1.06\text{--}1.16$ under static between-outlet heterogeneity), the pooled ratio \emph{falls} from 13 to 52w ($-0.13$ to $-0.42$ log units, whereas static heterogeneity forces it to \emph{rise} $+0.22$ to $+0.31$), and movement sizes cluster modestly across 12w gaps ($C = \ClusterCRange$ vs.\ $\approx 0$ under i.i.d.\ shocks or static heterogeneity; SI~\S S5).
+  \item \textbf{CITES \& CAVEAT:} \cite{ratkiewicz2010,eisler2008,guvenen2021}; evidence sits at 13--52w (lag-1 ratios mix transient spikes); state clearly here (and in R3/Discussion) that within-outlet burstiness is an empirical fact distinct from whether discrete 1-week jumps are recovered.
+\end{skel}
+
+% R1.3 (~130 w) — Core-vs-tail tension (individual forecasts vs. collective exits)
+\begin{skel}
+  \item \textbf{JOB (R1.3, $\sim$130 w):} Deliver the core practical tension: matching typical movement alone starves turnover, while folding all lasting variance into smooth diffusion breaks head forecasts (Fig.~\ref{fig:tails_overtaking}D).
+  \item \textbf{POINTS:} \Mod{} Calibrating strictly to typical (IQR) movement improves typical-outlet fit yet starves simulated weekly top-$K$ exits by \TrackAShortfall{} across every platform (FB $-32\%$, IG $-29\%$, Comments $-65\%$, Submissions $-68\%$); conversely, folding the heavy-tail allowance into smooth diffusion ($c_J=0$) overpredicts FB/Reddit exits and degrades 52w Comments head forecasts by \AThreeMaxPt{} (coverage $-6.8$ pp). Reconciling both scales requires pairing a calm diffusive core with a reduced-form heavy-tail variance allowance ($c_J$).
+  \item \textbf{CAVEAT:} Typical-movement refit also changed short-run noise, so \TrackAShortfall{} is a calibration shortfall rather than a causal jump share (\texttt{SUBST} Refused Claim~2). $\to$ Next: does being big buffer outlets against these swings?
+\end{skel}
+
+%% ---- FIGURE 1 (DREAM HYBRID MASTER, 17.8 cm) -------------------------------
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_paradox_overtaking_tails.pdf}
+\caption{\textbf{Macro-stability coexists with overtaking churn driven by heavy-tailed lasting swings.}
+(\textit{A}) Left: consecutive blockwise rank--size curves overlaid on a shared multiplicative scale relative to rank $K$ (light = earliest, dark = latest; \#1 draws $\approx 160{,}000\times$ rank $K$ on Reddit Comments). Right: 19 real Reddit Submissions 4-week median rank paths across 2019--2022, including \texttt{r/memes} holding \#1, \texttt{r/shitposting} rising from \#4,951 (4-week median; \#4,787 raw 2019 annual rank) to \#2, and a 2019--20 top-15 community sliding to \#93.
+(\textit{B}) Status of established outlets the week after leaving the top $K$ (active below $K$ next week, absent and returning within 13 weeks, or other) alongside proportional weekly exit-rate bars.
+(\textit{C}) Pooled tail weight $\mathrm{Var}(\Delta_h X)/(\mathrm{IQR}(\Delta_h X)/1.349)^2$ across horizons $h = 1\text{--}52$ weeks ($\log_2$ scale; Gaussian $= 1$; 52 weeks on Facebook/Reddit at \TailFiftyTwoFB--\TailFiftyTwoRS$\times$, 26 weeks on Instagram$^*$ at \TailTwentySixIG$\times$), compared with smooth-diffusion simulation endpoints (hollow markers, \TailSmoothSim{} at week 52; $1.40$ on Instagram$^*$ at week 26).
+(\textit{D}) Simulated-to-observed weekly exit ratio ($\log_2$ scale) comparing typical-movement calibration (\texttt{Track~A}, $\times$, 6-seed mean and 5th--95th percentile band) against the nine-parameter model ($\bullet$, 20-seed mean and 90\% band; $0.74\times$ on Instagram$^*$). Instagram$^*$ is query-censored (negative control) and analyzed solely via the \S2z-c censoring apparatus; flat bands show Monte Carlo spreads across simulation seeds, not sampling intervals.}
+\label{fig:tails_overtaking}
+\end{figure*}
+
+%% ---- RESULTS 2: FINDINGS 2 & 5a --------------------------------------------
+\subsection*{Being big does not protect online leaders, and individual volatility is a lasting trait}
+\WT{420 (3 paragraphs; Fig.~\ref{fig:size_volatility})}
+
+% R2.1 (~145 w) — The Portfolio Test ("Size Does Not Protect")
+\begin{skel}
+  \item \textbf{JOB (R2.1, $\sim$145 w):} Test the economic portfolio intuition directly: unlike firms, large online communities do not diversify away proportional volatility (Fig.~\ref{fig:size_volatility}A).
+  \item \textbf{POINTS:} \Obs{} Independent posts would shrink proportional volatility as $\text{items}^{-0.50}$ (and imperfectly diversified firms scale near $0.15\text{--}0.20$); across a 25- to 140-fold range of posting volume on Reddit, neither item counts ($\gamma_N = \GammaNRC\text{--}\GammaNRS$) nor engagement per item ($\gamma_E = \GammaERC\text{--}\GammaERS$) diversify---entire communities fluctuate as correlated units. Volume steadies the \emph{weeks}, not the \emph{years}: holding rank fixed, weekly passing noise does decline with item volume (log--log slopes \VolNoiseSlopeRange, explaining 2.5--4$\times$ more cross-outlet noise than rank alone and making high-volume Reddit \#1 leaders roughly half as noisy week-to-week as ranks 2--20; SI~\S S2), yet year-scale lasting shifts barely diversify.
+  \item \textbf{CITES \& CAVEAT:} \cite{stanley1996,amaral1997,riccaboni2008,sutton2007}; do NOT plot firm exponents on the raw-$\gamma$ axis or claim $\beta=0$ is a universal law (Comments recovery-checked lasting $\beta \approx \BetaRecovRC$, Facebook spans only $3\times$ post volume; SI~\S S2).
+\end{skel}
+
+% R2.2 (~130 w) — Flat-head spacing makes the top turn over fastest (inverting Sun et al. 2023)
+\begin{skel}
+  \item \textbf{JOB (R2.2, $\sim$130 w):} Show how weak scale protection combines with flatter curve spacing near the top to make leaders turn over \emph{faster} than the body (Fig.~\ref{fig:size_volatility}B).
+  \item \textbf{POINTS:} \Obs{} On Facebook (\TurnHeadFB{} vs.\ \TurnBodyFB) and Reddit Comments (\TurnHeadRC{} vs.\ \TurnBodyRC), the top $K/64$ turns over faster than the body ($K/2$)---the opposite of top-tier lock-in in academic careers \addbib{sun2023}. \Mod{} A paired counterfactual on Submissions swapping in the observed rank--size spacing raises head-minus-body turnover by \GeomEffectRS{} (\GeomEffectCI{} 5th--95th percentile across 20 paired seeds), whereas size-dependent volatility shifts top-10 turnover by only $0.01\text{--}0.03$.
+  \item \textbf{CITES \& CAVEAT:} \cite{bentley2007,acerbi2014}; \addbib{sun2023}; scope the observed gradient to FB and Comments (Submissions is flat below top 10; top-10 swaps rest on 7--9 events).
+\end{skel}
+
+% R2.3 (~145 w) — Persistent Individual Volatility Temperament (Finding 5a)
+\begin{skel}
+  \item \textbf{JOB (R2.3, $\sim$145 w):} Establish the second universal cross-platform regularity: every page or community carries a persistent volatility temperament within its rank tier (Fig.~\ref{fig:size_volatility}C).
+  \item \textbf{POINTS:} \Obs{} Splitting each long-run-rank tier into thirds by first-half volatility predicts \VolRatioRange{} higher weekly variance in the second half across all four platforms (split-half $r =$ \SplitHalfRange); two controls rule out artifacts---a Poisson count-noise placebo with true $s_{\mathrm{vol}}=0$ yields estimated $\hat{s}_{\mathrm{vol}} =$ \PlaceboRange{} vs.\ empirical \EmpSvolRange{}, and stripping out item posting volume leaves \VolRatioSurvive{} of the out-of-sample variance ratio intact (\VolRatioNetVol{} on Facebook and Reddit; SI~\S S2). Past volatility correlates \MissCorrThirteen{} with 13-week forecast-miss size and still \MissCorrFiftyTwo{} a full year later.
+  \item \textbf{CITES \& CAVEAT:} \cite{guvenen2009,hryshko2012}; \addbib{gelastopoulos2025} (heterogeneity here lives strongly in \emph{volatility}, mainly short-run swings, not fixed growth rates). $\to$ Next: assemble these exact regularities into one minimal model and pit it against competing theories.
+\end{skel}
+
+%% ---- FIGURE 2 (DREAM HYBRID MASTER, 17.8 cm) -------------------------------
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_scale_volatility_model.pdf}
+\caption{\textbf{Scale provides little diversification, flat-head spacing accelerates leader turnover, and outlet volatility is persistent.}
+(\textit{A}) Portfolio test of volatility scaling with item counts ($\gamma_N$, filled) and engagement per item ($\gamma_E$, hollow) with capped frequentist 90\% CIs against independent items ($0.50$) and zero diversification ($0.00$); Reddit Comments' $140\times$ size range makes communities only $1.4\times$ calmer rather than $12\times$. Facebook$^\dagger$ spans only a $3\times$ quarterly post-count range and is shown muted.
+(\textit{B}) Head ($K/64$, filled) versus body ($K/2$, hollow) block replacement in four equal-18-pp-height facets within each panel's own block period (26w Facebook, 13w Instagram$^*$, 52w Reddit), overlaid on flat 9-parameter 20-seed 90\% Monte Carlo bands; bottom strip shows the paired Submissions ladder-spacing counterfactual (\GeomEffectRS{}, \GeomEffectCI{} 5th--95th percentile across 20 paired seeds).
+(\textit{C}) Within-tier volatility temperament: next-half weekly variance ratios ($\log_2$ scale) between volatile and quiet thirds (\VolRatioRange{}, left) alongside split-half volatility correlation ($r = \SplitHalfRange$, filled dots) and 13-week forecast-miss correlation ($r = \MissCorrThirteen$, hollow diamonds); a separate Poisson count-noise placebo (true $s_{\mathrm{vol}}=0$) yields estimated $\hat{s}_{\mathrm{vol}} = \PlaceboRange{}$ vs.\ empirical \EmpSvolRange{}.
+(\textit{D}) Shared-vertical-scale decomposition of one illustrative 104-week simulated outlet into the five modules and nine estimated scalars of Eq.~\eqref{eq:weekly} ($2 + 2 + 2 + 1 + 2 = 9$; crimson curtains mark temporary absence; fixed $\lambda_J = 0.02$/wk). Instagram$^*$ uses the \S2z-c censoring apparatus.}
+\label{fig:size_volatility}
+\end{figure*}
+
+%% ---- RESULTS 3: THE 9-PARAMETER MODEL vs. COMPETING THEORIES ---------------
+\subsection*{One nine-parameter stochastic model succeeds where competing theories fail}
+\WT{480 (4 paragraphs; Fig.~\ref{fig:size_volatility}D; Fig.~\ref{fig:competing_models}; Table~\ref{tab:competing}; Eqs.~\ref{eq:weekly}--\ref{eq:balance})}
+
+% R3.1 (~135 w) — Plain-English Model + Eqs. (1)-(2) (Zero Inside Baseball)
+\begin{skel}
+  \item \textbf{JOB (R3.1, $\sim$135 w):} Translate the regularities of Results~1--2 into one compact stochastic process (Eq.~\ref{eq:weekly}) linked to the observed rank--size curve by the crossing balance (Eq.~\ref{eq:balance}), stressing declared-moment estimation with zero score tuning.
+  \item \textbf{POINTS:} \Mod{} Five modules need nine estimated scalars per platform (8 when the jump switch \texttt{JUMP\_MIN\_SHARE=0.20} is inactive): a scale-invariant diffusive lasting core ($\sigma_L$, $\beta=0$) plus a reduced-form heavy-tail lasting-variance allowance ($c_J$, implemented as fixed-rate $\lambda_J=0.02$/wk shifts inheriting slope $b_T$ so total lasting variance still attenuates moderately toward the head), short-run waves and weekly bursts sharing one rank-noise slope ($\phi, a_\xi, a_{\mathrm{obs}}, b_T$), persistent outlet volatility ($s_{\mathrm{vol}}$), and rank-dependent temporary absence ($a_{\mathrm{abs}}, b_{\mathrm{abs}}$); every scalar comes from a declared training moment, and the identical equations generate both 20-seed collective hierarchies and calibrated individual forecasts via a standard permanent--transitory Kalman filter.
+  \item \textbf{CITES \& CAVEAT:} \cite{fernholz2002,banner2005,fernholzfernholz2020}; \addbib{george2023,kawakatsu2021}; state plainly that the initial rank--size curve is an observed input (conditional maintenance, never genesis) and list fixed conventions / empirical refinements transparently in Methods \& SI~\S S3.
+\end{skel}
+
+\begin{equation}
+\begin{gathered}
+\begin{aligned}
+  L_{i,t+1} &= L_{it} + g(z_{it}) + \sigma_L \eta^{L}_{it} \\
+            &\quad + B_{it}\sqrt{c_J}\,q(z_{it})Z^{J}_{it}, \quad B_{it}\!\sim\!\mathrm{Bern}(\lambda_J),\\
+  \xi_{i,t+1} &= \phi\,\xi_{it} + \sqrt{(1-\phi^2)V_\xi(z_{i,t+1})v_i}\,\eta^{\xi}_{i,t+1},\\
+  X_{i,t+1} &= L_{i,t+1} + \xi_{i,t+1} \\
+            &\quad + \sigma_{\mathrm{obs}}(z_{i,t+1})\sqrt{v_i}\,\eta^{\varepsilon}_{i,t+1},
+\end{aligned}\\[4pt]
+\begin{aligned}
+  \tfrac{1}{2}\log V_\xi(z) &= a_\xi + b_T(z-z_K),\\
+  \log\sigma_{\mathrm{obs}}^{\mathrm{ex}}(z) &= a_{\mathrm{obs}} + b_T(z-z_K),\\
+  \mathrm{logit}\,\Pr(O_{it}=0\mid z) &= a_{\mathrm{abs}} + b_{\mathrm{abs}}(z-z_K).
+\end{aligned}
+\end{gathered}
+\label{eq:weekly}
+\end{equation}
+
+\begin{equation}
+\begin{aligned}
+  \sigma_{\mathrm{lasting}}^2(k) &= \sigma_L^2 + \lambda_J c_J q(z_k)^2,\\
+  s_k &= \frac{\sigma_{\mathrm{lasting}}^2(k)}{2 S_k},\qquad
+  g_{\mathrm{Atlas}}(k) = -\frac{d}{dk}\bigl(k\,s_k\bigr).
+\end{aligned}
+\label{eq:balance}
+\end{equation}
+
+% R3.2 (~125 w) — Head-to-Head vs. Classic Literature Rivals (Table 1 Panel A)
+\begin{skel}
+  \item \textbf{JOB (R3.2, $\sim$125 w):} Show decisively why \emph{no existing competing model} reproduces these joint facts across Facebook Pages, Reddit Comments, and Reddit Submissions (Table~\ref{tab:competing}, Panel~A; Fig.~\ref{fig:competing_models}A--B, D).
+  \item \textbf{POINTS:} \Mod{} First, a single-timescale walk on a common driftless Gibrat backbone faces an inescapable dilemma (Fig.~\ref{fig:competing_models}A): calibrating to weekly variance blows up year-ahead error ($+123\%$ to $+183\%$), while calibrating to lasting $\sigma_L$ collapses 1-week intervals ($0.33\text{--}0.59$ coverage); adding a permanent--transitory passing layer resolves both. Second, across all 14 panel--horizon cells on native log-rank forecasts (Fig.~\ref{fig:competing_models}B), off-the-shelf neutral copying ($+29.4\%$, freezes rank 1), I\~niguez rank flux ($+160.7\%$, 5--6$\times$ departure rate), and fixed-home AR(1) ($+16.0\%$) fail decisively, while rivals augmented with our passing layer (firm $\beta=0.20$, smooth Atlas, Gibrat: $+3.0\%$ to $+3.7\%$; SI neutral copying + layer: $+2.7\%$) still lose on aggregate rank forecasts and under-cover volatile strata (Fig.~\ref{fig:competing_models}D)---with the honest local exception that firm-like $\beta=0.20$ beats the 9-scalar core on 52-week Comments outer ($-2.9\%$) and high-volatility ($-5.6\%$) strata.
+  \item \textbf{CITES \& CAVEAT:} \cite{bentley2007,acerbi2014,iniguez2022,stanley1996,gabaix1999,gllm2016}; note Instagram is excluded from the 3-panel rival benchmark due to query censoring (SI~\S S8), symmetric heterogeneous growth was rejected separately on Reddit, and item-level copying models \cite{wu2007,gleeson2014} are conceptual precedents.
+\end{skel}
+
+% R3.3 (~115 w) — Why Nine Parameters Is the Minimal Complete Set (Plain English!)
+\begin{skel}
+  \item \textbf{JOB (R3.3, $\sim$115 w):} Summarize the systematic simplification test cleanly without audit jargon (Table~\ref{tab:competing}, Panel~B; Fig.~\ref{fig:competing_models}C): nine parameters match a 12-parameter parent and a legacy $\sim$500-parameter benchmark, while simplifying further breaks real behavior.
+  \item \textbf{POINTS:} \Mod{}/\Dev{} Dropping three extra degrees of freedom from the 12-parameter parent leaves average all-cohort forecast error unchanged (\MeanDeltaPFour{} across 17 all-cohort cells; $-0.11\%$ across \NAuditCells{} overlapping strata; worst point \PFourMaxPt, max descriptive UB90 \PFourMaxUB, max $|\Delta c_{90}|$ \PFourMaxDCov) and preserves the strongest demonstrated joint trade-off across structure and forecasts (with explicit misses: 8/24 Suite~B structure cells in-band, Submissions top-10 $0.133$ vs.\ $0.300$, Instagram rank-1 churn \PFourROneIG{} vs.\ \ROneEmpIG); removing \emph{any} core module degrades either structure or stratified forecasts---no volatility trait (from 12) inflates quiet-outlet error up to \ATwoMaxVolPt{} (83/119 cells $>+2\%$), no heavy-tail allowance ($c_J=0$, from 12) worsens Comments 52w head error \AThreeMaxPt{} (head coverage $-6.8$ pp, though it does not starve exits), removing the shared rank-noise slope (9$\to$8) triggers a Reddit structural breakdown (rank-1 churn 3--6$\times$ too high, departures halved, 4/119 cells $>+2\%$), and removing absence (8$\to$6) erases Instagram's returning exits.
+  \item \textbf{CAVEAT:} State cleanly that single-mechanism volatility and $c_J$ removals were measured from the 12-parameter parent, overlapping origins ($n=5$) make paired UB90 bounds descriptive, and minimality holds within the tested nested simplifications. Explicitly disclose the Fork~B recovery audit: \texttt{P4}'s fixed-rate jump term captures only \PFourTailCapture{} of the 52w excess tail ratio ($1.16\text{--}1.18$ vs.\ $1.58\text{--}2.34$) and fails discrete-jump recovery ($0\text{--}10\%$ measured vs.\ $51\text{--}64\%$ planted on FB/Reddit; triggered by jump-free heterogeneity and slowly varying volatility), establishing $c_J$ as a reduced-form variance split rather than a recovered one-week jump process (SI~\S S4--\S S5).
+\end{skel}
+
+% R3.4 (~120 w) — Gaussian-innovation + analytical-drift twin & black-box ML ceiling
+\begin{skel}
+  \item \textbf{JOB (R3.4, $\sim$120 w):} Pre-empt the two sharpest modeling objections in one memorable paragraph: (1) does forecast skill come from empirical lookup tables rather than the stochastic equations, and (2) how much predictable individual signal does a nine-parameter model leave on the table relative to a flexible black-box learner? (Fig.~\ref{fig:competing_models}C--D; Table~\ref{tab:competing}, Panel~B).
+  \item \textbf{POINTS:} \Mod{} First, stripping out both empirical simulation refinements (the 4,096-point shock quantile pool and 6-step drift polish) yields a Gaussian-innovation, analytical-Atlas-drift twin (Fig.~\ref{fig:competing_models}C, ``Analytical twin''; retaining Bernoulli jumps on the observed ladder) that preserves full individual forecast accuracy (\MeanDeltaCTwo{} across 17 all-cohort cells; worst point \CTwoMaxPt, max UB \CTwoMaxUB), while the drift polish specifically sustains multi-year Reddit macro departures (\PFourDepRC{} vs.\ \CTwoDepRC, observed \DepEmpRC). Second, bracketing from above with a flexible non-generative gradient-boosted location--scale forest ($\sim 10^4$ leaves \emph{per horizon}, 18 engineered features, trained directly on forecasting loss; Table~\ref{tab:competing}, Panel~B) shows that thousands of times more parameters improve average \texttt{X}-CRPS by only \GBMMeanDelta{} (median \GBMMedianDelta; range \GBMBestCell{} to \GBMWorstCell, losing to the nine-scalar core at Facebook 26w and whenever training histories are short)---against \NCEMPDelta{} already gained over an empirical random walk---while generating zero macro-structure. Across all 98 stratum--horizon cells of the three-panel benchmark (Fig.~\ref{fig:competing_models}D), the nine-parameter core holds the tightest calibration ($[0.868, 0.963]$, 4/98 cells slightly above $0.95$; matched by the 12-parameter parent).
+  \item \textbf{CITES:} \cite{banner2005,palpitman2008}. $\to$ Next: use this homogeneous benchmark to isolate where real platforms break with random growth.
+\end{skel}
+
+%% ---- FIGURE 3 (DREAM HYBRID MASTER, 17.8 cm) -------------------------------
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_twotimescale_rivals_ablation.pdf}
+\caption{\textbf{One nine-parameter stochastic process succeeds where competing theories and simpler models fail.}
+(\textit{A}) Two-timescale dilemma on a common driftless Gibrat backbone across Facebook Pages, Reddit Comments, and Reddit Submissions (three-panel December benchmark, Instagram excluded due to query censoring; 5 rolling origins $\times$ 39 draws): top plots X-CRPS ratio ($\log_2$) vs.\ the nine-parameter model ($0\%$); bottom plots observed 90\% interval coverage directly beneath each horizon. Calibrating a 1-state walk to weekly variance blows up 26--52-week error ($+123\%$ to $+183\%$); calibrating to lasting $\sigma_L$ collapses 1-week coverage ($0.33\text{--}0.59$); adding our passing layer resolves both.
+(\textit{B}) Mean native log-rank CRPS difference vs.\ the nine-parameter model ($\log_2$ scale, 14 panel $\times$ horizon cells) for off-the-shelf classic models (filled) and rivals augmented with our passing layer (hollow).
+(\textit{C}) Four-panel ablation suite (119 stratum cells vs.\ 12-parameter parent; log scale around the $+2\%$ point rule) showing worst-stratum point estimates, one-sided 90\% upper bounds, and the specific structural or calibration consequence of omitting each module (\textit{SI Appendix}, Tables~S4--S5).
+(\textit{D}) Deterministic non-overlapping beeswarm of observed 90\% interval coverage (linear scale) across all 98 stratum $\times$ horizon cells of the three-panel benchmark, colored by platform, with medians, 10th--90th percentile spines, top-rail $[\min, \max]$ ranges, and callouts to the worst failing strata. The three-panel rival benchmark (A, B, D) and four-panel ablation suite (C) use distinct estimator conventions and are never placed on a shared axis.}
+\label{fig:competing_models}
+\end{figure*}
+
+%% ---- TABLE 1 (COMPETING MODELS x EMPIRICAL FACTS — ALIGNED TO SUITE B + SUITE A!) ----
+\begin{table*}[t]
+\centering
+\caption{\textbf{How off-the-shelf classic models, augmented comparators, and nested simplifications perform across collective structure and individual forecasts.}}
+\label{tab:competing}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l c l l l l@{}}
+\toprule
+\textbf{Model / Theory} & \textbf{Scalars} & \textbf{Structure (Goal 1)} & \textbf{Native logR / X CRPS} & \textbf{90\% Cov.\ (98 cells)} & \textbf{Primary failure mode / trade-off} \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Panel A: Audited three-panel classic benchmark (December 2026; FB, Comments, Submissions; IG excluded; 20 seeds, 14 all-cohort / 98 stratum cells; SI Table~S10)}} \\
+1-state walk, weekly $\sigma$ \cite{gibrat1931} & 1 & 1/24 in-band & $+84.7\%$ X & $[0.83, 1.00]$ & Blows up 26--52w error ($+123\%$ to $+183\%$) \\
+1-state walk, lasting $\sigma_L$ \cite{gibrat1931} & 1 & 2/24; dep 10--80$\times$ low & $+18.5\%$ X & $[0.19, 0.95]$ & Collapses 1w forecasts ($+23$--$41\%$, cov $0.33$--$0.59$) \\
+I\~niguez rank flux (off-shelf) \cite{iniguez2022} & 4 & 0/24; dep 5--6$\times$ high & $+160.7\%$ logR & --- (rank-only) & Spreads flux uniformly; destroys head persistence \\
+Neutral copying (off-shelf) \cite{bentley2007,acerbi2014} & 4 & 0/24; $r_1=0.000$ & $+29.4\%$ logR & $[0.05, 0.76]$ & Freezes head ($t_{10} \le 0.08$); severe under-coverage \\
+Fixed-home AR(1) (off-shelf) & 5+$N$ & 8/24; RD dep 3.5$\times$ low & $+16.0\%$ logR & $[0.71, 0.99]$ & Collapses 52w Reddit head ($+44$--$50\%$ CRPS) \\
+Firm $\beta=0.20$ (+ passing layer) \cite{stanley1996,gabaix1999} & 6 & 8/24; flattens $k_{64}\!-\!k_4$ & $+3.7\%$ logR & $[0.74, 0.98]$ & Over-disperses FB/RS outer; \emph{beats P4 on RC 52w outer/vh} \\
+Gibrat / Smooth Atlas (+ layer) \cite{fernholz2002} & 6 & 10/24 / 7/24; RD dep 2--4.5$\times$ low & $+3.0\%$ logR & $[0.72, 0.98]$ & Under-covers high-vol; loses all 14 all-cohort X cells \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Panel B: Non-generative forecasting bounds \& nested simplifications (4-panel Suite~A; 17 all-cohort / 119 stratum cells vs.\ 12-scalar parent; SI Tables~S4--S7)}} \\
+Climatology / EWMA / Emp.\ RW & 0--1 & None (not generative) & Trails 17/17 (\NCEMPDelta{} X) & --- & Cannot generate collective hierarchy or turnover \\
+\textit{Black-box ML ceiling (GBM)} & $\sim 10^4$/h & None (not generative) & \GBMMeanDelta{} X (vs.\ P4) & $[0.88, 0.91]$ & Trained on loss; loses FB 26w/short $T_0$; zero macro structure \\
+No volatility trait ($s_{\mathrm{vol}}=0$; base 12) & 11 & Preserves & $+3.26\%$ ($+19.4\%$ quiet) & Quiet $\to 0.985$ & 83/119 cells $>+2\%$; smears noisy onto quiet outlets \\
+Smooth diffusion only ($c_J=0$; base 12) & 11 & Overpredicts FB/RD exits & $+0.20\%$ ($+6.8\%$ head) & Head $-6.8$ pp & Collapses 52w Comments head forecasts \& coverage \\
+Rank-homogeneous noise ($b_T=0$; 9$\to$8) & 8 & \textbf{RD $r_1$ 3--6$\times$; dep halved} & $-0.03\%$ ($+3.2\%$ max) & IG out $0.849$ & Primarily a Reddit structural breakdown (4/119 $>+2\%$) \\
+No temporary absence (8$\to$6) & 6 & \textbf{IG returns 0\%} & $-0.01\%$ ($+3.2\%$ max) & IG out $0.850$ & Erases Instagram returning exits (\PFiveRetIG$\to$\PSixRetIG) \\
+\midrule
+\textbf{This paper: 9-scalar core (\texttt{P4})} & \textbf{\ScalarsReduced} & \textbf{8/24 (RS $t_{10}$ 0.13; IG $r_1$ \PFourROneIG)} & \textbf{Ref.\ / \MeanDeltaPFour{} (17 all)} & \textbf{$[0.87, 0.96]$} & \textbf{Best joint trade-off tested; stationary (misses $D$/head drop)} \\
+\quad \textit{Gaussian + analytical-drift twin (\texttt{C2})} & \ScalarsReduced & Lower RC dep (\CTwoDepRC) & \MeanDeltaCTwo{} (17 all; max \CTwoMaxPt) & Matches parent & Removes shock pool \& drift polish; loses RC departures \\
+\quad \textit{12-scalar parent (recorded)} & \ScalarsParent & IG $r_1$ \MZeroROneIG & 17/17 rank; Gate~v1 & Matches P4 & Matches $\sim$500-param Model~A; trails RS persistence on Gate~v1 \\
+\quad \textit{+ Asymmetry comparator (opt-in)} & 14--15 & Overshoots top-10/bnd & RS 52w share $r=\ShareCorrSThree$ & Calibrated & Recovers Reddit hook ($D$ \SThreeDRC/\SThreeDRS); wrong IG sign \\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{3pt}\noindent\sffamily\scriptsize
+\textit{Notes:} Panel~A summarizes the December 2026 three-panel rival benchmark (20 paired seeds; 5 overlapping origins $\times M=\NEnsMembers$ conditional on cached rosters and full-era FB Spec-B floor; Instagram excluded due to query censoring; SI Table~S10; SI also tests neutral copying + passing layer at $+2.7\%$ logR, still failing 21/24 Goal~1 cells, and October symmetric heterogeneous growth rejected on fit with wrong-sign $D<0$). Panel~B summarizes four-panel Suite~A (\NOrigins{} overlapping origins $\times M=\NEnsMembers$ across 17 all-cohort / \NAuditCells{} overlapping stratum cells; 20 seeds). \texttt{P4} passes the pre-specified $+2.0\%$ point rule (worst point \PFourMaxPt, max descriptive UB90 \PFourMaxUB; fails strict UB promotion bar); direct \texttt{Gate v1} and external baseline wins were scored on the 12-scalar parent. All generative models take the observed starting rank--size curve as input.
+\end{table*}
+
+%% ---- RESULTS 4: FINDING 3 --------------------------------------------------
+\subsection*{On Reddit, declines persist while big gains fade, splitting platforms by who produces content}
+\WT{440 (3 paragraphs; Fig.~\ref{fig:departures}A--B; Eq.~\ref{eq:asym_decomp})}
+
+% R4.1 (~150 w) — The Reddit asymmetry hook vs. matched-date FB & opposite-sign IG
+\begin{skel}
+  \item \textbf{JOB (R4.1, $\sim$150 w):} Show the cleanest substantive break from homogeneous random growth: Reddit's asymmetric decile hook, contrasted cleanly with matched-date Facebook and opposite-sign Instagram (Fig.~\ref{fig:departures}A).
+  \item \textbf{POINTS:} \Obs{}/\Mod{} Sorting Reddit communities into deciles by one-year growth and tracking the next year reveals a sharp hook---the worst fallers keep sliding while the biggest risers cool off (Comments $D=\AsymDRC$ \AsymDRCCI, Submissions \AsymDRS{} \AsymDRSCI, positive at all 6 origins; excess fall persistence is $3.3\times$ excess rise persistence on Comments and $6.9\times$ on Submissions against \texttt{Common-S2}, $\approx 3\times$ against the earlier \S2z-ds null). Over identical 86-week dates, Facebook shows zero persistent drift and extra reversion ($z\approx -5$), whereas Instagram reverses sign (\AsymDIG: large gains stick more than expected).
+  \item \textbf{CITES \& CAVEAT:} \cite{gllm2016,carhart1997,kairam2012}; state Instagram's opposite sign and 52-week drift non-identification openly (refusing a universal ``feed vs.\ community'' law); 2020 and July 2021 excluded separately on Reddit (joint exclusion reserved for untouched 2023--24 data).
+\end{skel}
+
+\begin{equation}
+\begin{aligned}
+  y &= y_N + y_E,\\
+  \mathcal{D}(u) &= \frac{\overline{u}_{\,x \le Q_{0.1}(x)}}{\overline{x}_{\,x \le Q_{0.1}(x)}}
+                  - \frac{\overline{u}_{\,x \ge Q_{0.9}(x)}}{\overline{x}_{\,x \ge Q_{0.9}(x)}},\\
+  D &= p_{\mathrm{fall}} - p_{\mathrm{rise}} = \mathcal{D}(y) = \underbrace{\mathcal{D}(y_N)}_{D_N} + \underbrace{\mathcal{D}(y_E)}_{D_E}.
+\end{aligned}
+\label{eq:asym_decomp}
+\end{equation}
+
+% R4.2 (~155 w) — Production structure (N vs E) + incremental volume retention
+\begin{skel}
+  \item \textbf{JOB (R4.2, $\sim$155 w):} Reveal the mirror-image channel split tied to who creates content, backed by exact additive attribution (Eq.~\ref{eq:asym_decomp}) and a direct retention test (Fig.~\ref{fig:departures}B).
+  \item \textbf{POINTS:} \Obs{} Splitting log activity into posting volume ($N$) and activity per post ($E$) exposes a stark divide: on single-producer Meta pages, \EVarIG--\EVarFB{} of lasting variance flows through engagement per post, whereas on multi-contributor Reddit communities, \NVarRS--\NVarRC{} of lasting variance and \DNShareRS--\DNShareRC{} of decline asymmetry sit in posting volume. Directly testing retention: holding total 4-week gain, size, volatility, and rank constant, volume-driven gains retain significantly better over the next four weeks on both Reddit panels ($r=\RetainRC, \RetainRS$ vs.\ shuffle \RetainShufRD), with exact null on Facebook (\RetainFB) and Instagram (\RetainIG).
+  \item \textbf{CITES \& CAVEAT:} \cite{teblunthuis2022,teblunthuis2025,cunha2019}; \addbib{peng2022}; frame single- vs.\ multi-producer structure as a sharp hypothesis (confounded here with Meta vs.\ Reddit) best tested on Facebook Groups vs.\ Pages and YouTube.
+\end{skel}
+
+% R4.3 (~135 w) — Intuitive explanation (momentum + viral surges, no death-spiral state)
+\begin{skel}
+  \item \textbf{JOB (R4.3, $\sim$135 w):} Give the intuitive mechanistic account without overselling it: big gains mix lasting momentum with temporary viral spikes, whereas big drops reflect mostly lasting momentum.
+  \item \textbf{POINTS:} \Mod{} A sign-preserving time-permutation null accounts for 100\% of Reddit's excess decline runs without invoking a hidden decline state (SI~\S S6; though no permutation test excludes every conceivable latent-state process); instead, adding finite-horizon ($\sim$1-year) community drift plus fading positive surges---fitted without ever seeing $D$---reproduces 70--110\% of Reddit's asymmetry (\SThreeDRC, \SThreeDRS) and its decile hook, though it still under-predicts post-decline volatility leverage (\SThreeLev{} vs.\ \EmpLevRD) and gets Instagram's sign wrong (\SThreeDIG).
+  \item \textbf{CITES:} \cite{guvenen2014}. $\to$ Next: the second major break with stationarity sits at rank~1 itself.
+\end{skel}
+
+%% ---- FIGURE 4 (DREAM HYBRID MASTER, 17.8 cm) -------------------------------
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_departures_and_concentration.pdf}
+\caption{\textbf{Platform departures from random growth: asymmetric decline, content-production channels, and rank detaching from concentration.}
+(\textit{A}) Next-window percentage change (log change expressed as percent) by prior-window change decile within permanent-rank strata across four aligned facets (26-week Facebook, 16-week Instagram$^*$, 52-week Reddit) versus each panel's 20-seed homogeneous \texttt{S2} 90\% band (shaded region highlights Reddit declines persisting below the null; dashed curve shows out-of-moment drift + fading surges \texttt{S3}); asymmetry $D$ and 90\% cluster CIs appear beneath each panel.
+(\textit{B}) Production-channel decomposition of $\log \text{activity} = \log N + \log E$: signed lasting-variance shares of posting volume $N$, engagement per item $E$, and hatched $2\mathrm{Cov}(N,E)$ (Facebook's $-1\%$ hangs left of zero); exact additive asymmetry split $D = D_N + D_E$ (Eq.~\ref{eq:asym_decomp}; $71\%$ and $64\%$ in volume on Reddit); and 4-week volume-driven retention partial $r$ against matched 95th-percentile shuffle nulls.
+(\textit{C}) Annual top-$K$ karma shares of \texttt{r/AskReddit} ($11.5\% \to 4.9\%$) and \texttt{r/memes} ($7.3\% \to 10.7\% \to 7.5\% \to 2.0\%$) directly above their weekly \#1 occupancy barcodes (209/213 and 198/212 top-$K$ weeks; 196/212 full-universe), juxtaposed with Facebook's stable top-54 share (\FBHeadShares{}) across 26-week halves despite \TurnHeadFB{} half-year replacement.
+(\textit{D}) Left: separated blockwise top-$K/64$ head shares on Reddit Comments ($61.4\% \to 50.6\%$) and Submissions ($51.1\% \to 35.6\%$) falling beneath all 20 matched stationary trajectories. Right: exact $\log_2$ multiplicative waterfall of the 2019--2022 annual Submissions top-78 identity (post share $22.4\% \to 8.7\%$, $\times 0.39$; relative karma per post $2.25\times \to 3.92\times$, $\times 1.74$; resulting karma share $50.2\% \to 34.0\%$, $\times 0.68$). Instagram$^*$ uses the \S2z-c censoring apparatus; panels C and D use distinct estimators on separate axes.}
+\label{fig:departures}
+\end{figure*}
+
+%% ---- RESULTS 5: FINDINGS 4 & 5b --------------------------------------------
+\subsection*{Holding \#1 does not mean holding your share, and uncertainty is more predictable than direction}
+\WT{400 (3 paragraphs; Fig.~\ref{fig:departures}C--D)}
+
+% R5.1 (~140 w) — Model-free proof that rank tenure != concentration
+\begin{skel}
+  \item \textbf{JOB (R5.1, $\sim$140 w):} Deliver the memorable, mechanism-free discovery that ordinal leadership and attention concentration come completely apart (Fig.~\ref{fig:departures}C).
+  \item \textbf{POINTS:} \Obs{} \texttt{r/AskReddit} held \#1 in \AskTenure{} weeks (98\% of four years) while its share of top-12,500 comment karma fell \AskShareDrop; \texttt{r/memes} held \#1 in \MemesTenure{} weeks while dropping \MemesShareDrop. Facebook showed the mirror image: nearly a third of its top 54 pages turned over every half-year, yet their combined share stayed flat (\FBHeadShares).
+  \item \textbf{CITES \& CAVEAT:} \cite{hindman2009,webster2012,hagar2022}; all shares are strictly within the recorded top $K$.
+\end{skel}
+
+% R5.2 (~140 w) — Secular deconcentration diagnosed via re-selection & volume/karma identity
+\begin{skel}
+  \item \textbf{JOB (R5.2, $\sim$140 w):} Use the stationary benchmark to prove Reddit's head contraction was genuinely non-stationary, and pinpoint its exact arithmetic source (Fig.~\ref{fig:departures}D).
+  \item \textbf{POINTS:} \Obs{}/\Mod{} In any stationary system newcomers replace $\sim$100\% of incumbents' loss, keeping each year's re-selected top share steady; on Reddit Submissions (2019--2022), newcomers replaced just \RSNewcomerRep, pulling re-selected top-78 share from \RSHeadShareDrop{}---far outside the stationary band \RSHeadBand{} (Comments \RCHeadShareDrop, \RCNewcomerRep{} replacement; 13-week denoising leaves the stationary head-share gap unchanged, ruling out a Jensen noise artifact). By exact arithmetic ($\text{share} = \text{post share} \times \text{relative karma/post}$), head post share plunged \RSItemShareDrop{} even as karma per post nearly doubled (\RSRelKarmaRise).
+  \item \textbf{CITES \& CAVEAT:} \cite{gomez2023}; aggregate post counts do not separate user migration, moderation, or closures (top-10 losers = 66\% of incumbents' loss); June 2021 redesign placebo test failed (\texttt{X1 FAIL}), so stay agnostic on triggers.
+\end{skel}
+
+% R5.3 (~130 w) — Forecasting boundary & aggregate-vs-individual modeling lesson
+\begin{skel}
+  \item \textbf{JOB (R5.3, $\sim$130 w):} Close Results on the practical boundary of prediction and a crisp modeling lesson for computational social science.
+  \item \textbf{POINTS:} \Dev{} Rolling forecasts calibrate 90\% uncertainty intervals reliably across Facebook, Instagram, and Comments ($0.88\text{--}0.91$, with Submissions' $0.92\text{--}0.94$ flagging its secular head shift), yet beyond a month directional skill fades to reversion unless persistent drift is present (Submissions 52w head share-shift correlation flips from \ShareCorrSTwo{} stationary to \ShareCorrSThree{} with drift). That fade is largely an intrinsic predictability limit of online attention rather than under-parameterization: even the $\sim 10^4$-leaf-per-horizon gradient-boosted ceiling improves average error by only \GBMMeanDelta{} (primarily by flattening a \PFourCovTilt-pp calm-to-volatile coverage tilt to \GBMCovTilt~pp and capturing modest extra post-13w reversion and Reddit outer-band drift; SI~\S S8). Strikingly, adding a second short-run timescale flattens aggregate lag-1 variance residuals near zero across all four panels yet worsens \RNineELosses{} individual forecast cells under linear filtering (SI~\S S8).
+  \item \textbf{CITES:} \cite{martin2016,dietze2018,oreskes1994}. $\to$ Discussion.
+\end{skel}
+
+%% ============================================================================
+%% DISCUSSION (~620 words; 5 spacious paragraphs; closes on forward outlook)
+%% ============================================================================
+\section*{Discussion}
+\WT{620 (5 paragraphs; substantive takeaways first, outlook last)}
+
+% D1 (~130 w) — Five substantive lessons about digital attention
+\begin{skel}
+  \item \textbf{JOB (D1, $\sim$130 w):} Open in the active first person by pulling the five substantive discoveries into one coherent picture of how digital attention works.
+  \item \textbf{POINTS:} Online attention looks entrenched in macro snapshots only because overtaking churn, heavy-tailed breakouts, and rank-dependent short-run noise continually refill a steep hierarchy; individual outlets carry durable volatility temperaments while enjoying little protection from scale; and one nine-parameter random-growth process captures both levels where existing models fail---turning deviations from stationarity into measurable signals.
+  \item \textbf{CITES:} \cite{hindman2018,fernholz2002,iniguez2022,gleeson2014}.
+\end{skel}
+
+% D2 (~130 w) — Contrast with firms, academia, ecology & 2018 lineage
+\begin{skel}
+  \item \textbf{JOB (D2, $\sim$130 w):} Situate against economics, science-of-science rankings, ecology, and the 2018 precursor.
+  \item \textbf{POINTS:} Unlike firms \cite{stanley1996,gabaix2009}, large online communities do not diversify; unlike academic impact hierarchies that lock in top strata \addbib{sun2023}, flatter curve spacing makes digital leaders turn over faster; unlike symmetric heterogeneous-growth accounts \cite{gllm2016,sterk2021}, universal cross-platform heterogeneity sits in \emph{volatility} rather than fixed growth rates \addbib{gelastopoulos2025}. Cite \cite{hindman2018} ch.~5 neutrally as lineage (\texttt{\textbackslash iffinal} noting updated size-dependence reading).
+  \item \textbf{CITES:} \cite{mallmin2026}; \addbib{sun2023,gelastopoulos2025,mallmin2024}.
+\end{skel}
+
+% D3 (~120 w) — Implications for media studies & platform governance
+\begin{skel}
+  \item \textbf{JOB (D3, $\sim$120 w):} Explain why these findings change how journalists, scholars, and regulators measure platform concentration and shifts.
+  \item \textbf{POINTS:} Tracking who sits at \#1 misleads badly about concentration (\texttt{r/AskReddit} and \texttt{r/memes}); claims of algorithmic entrenchment should be tested against what homogeneous random growth produces automatically; and because the model requires only a public weekly ranked panel, it provides a practical benchmark for flagging non-stationary volume shifts without proprietary logs.
+  \item \textbf{CITES:} \cite{webster2012,yang2020,huszar2022,lorenzspreen2019}; \addbib{juul2021,sireci2023}.
+\end{skel}
+
+% D4 (~125 w) — Honest limits in plain English (not the ending paragraph)
+\begin{skel}
+  \item \textbf{JOB (D4, $\sim$125 w):} State key boundaries transparently in plain English (technical audit details stay in SI).
+  \item \textbf{POINTS:} All analyses rest on four development panels (untouched platforms reserved for prospective confirmation); the initial rank--size curve is taken as given; recorded interactions and karma measure engaged activity rather than total views; within-outlet heavy tails are established against static calm-vs-wild pooling, yet the model's fixed-rate jump term ($c_J$) is a reduced-form variance allowance (reproducing \PFourTailCapture{} of 52w excess tail weight and failing discrete-jump recovery, leaving time-clustered lasting volatility open beyond the 9-scalar core); Instagram's 52-week query-censored panel leaves drift unidentified and its negative $D$ unresolved; and single- vs.\ multi-producer structure remains a hypothesis across two platform families.
+  \item \textbf{CITES:} \cite{gaffney2018,lazer2014,lucas1976}.
+\end{skel}
+
+% D5 (~115 w) — Modular forward-outlook slot (YouTube, Wikipedia, FB Groups, Reddit 23-24)
+\begin{skel}
+  \item \textbf{JOB (D5, $\sim$115 w --- MODULAR OUTLOOK SLOT):} Close forward on three crisp, falsifiable cross-platform predictions ready to test on untouched ecosystems (easily swapped once held-out results exist).
+  \item \textbf{POINTS:} Because all nine parameters map to moments of any ranked weekly panel, three sharp tests await new ecosystems under frozen protocols: (1) whether nine parameters transport without reviving lasting size scaling; (2) whether single-producer video platforms (YouTube) and within-platform contrasts (Facebook Groups vs.\ Pages) confirm the reach-versus-volume production divide; and (3) whether event-driven encyclopedias (Wikipedia) show jump-heavy turnover with weak drift, while newer Reddit spans test whether head concentration stabilizes. \TODO{optional SI boundary-condition note: exploratory Hacker News $K=320$ stress test illustrating the count-noise-dominated regime where 90\% of annual variance is 1-week noise.}
+  \item \textbf{CITES:} \cite{dietze2018}.
+\end{skel}
+
+%% ============================================================================
+%% MATERIALS AND METHODS (~580 words; PNAS small-type block)
+%% ============================================================================
+\matmethods{%
+\WT{580 (6 concise subsections; technical derivations \& full ablation tables in SI)}
+
+\subsection*{Data panels and long-run rank}
+\begin{skel}
+  \item \textbf{JOB (M1, $\sim$110 w --- MODULAR PANEL TEMPLATE):} Define the four weekly development panels in parallel slots (unit / measure / $K$ / $T$ / $4K$ universe / instrument notes): Facebook Pages (Era~A CrowdTangle interactions, Spec-B daily floor, $T=\TFB$, $K=\KFB$), Instagram (\S2z-c query-censoring apparatus, $T=\TIG$, $K=\KIG$; raw IG excluded), Reddit Comments ($T=\TRC$, $K=\KRC$), and Reddit Submissions ($T=\TRS$, $K=\KRS$); define absence-penalized long-run rank (eliminating current-rank selection bias; full-period $4K$ candidate selection disclosed; SI~\S S1--\S S2).
+  \item \textbf{CITES:} \cite{crowdtangle,baumgartner2020,gaffney2018,brown1992}.
+\end{skel}
+
+\subsection*{Moment estimation and simulation}
+\begin{skel}
+  \item \textbf{JOB (M2, $\sim$105 w):} Map all nine parameters to declared training moments (zero score tuning): bandwise variograms across 7 inside-$K$ octaves ($\sigma_L, \phi, a_\xi, a_{\mathrm{obs}}, b_T$), variance--IQR gap ($c_J$, reduced-form heavy-tail variance allowance at fixed $\lambda_J=0.02$), split-half log-variance covariance ($s_{\mathrm{vol}}$), and active-span logit absence ($a_{\mathrm{abs}}, b_{\mathrm{abs}}$); note zero-parameter starting-curve deconvolution, 6-step drift refinement vs.\ closed-form $g_{\mathrm{Atlas}}$, and 20-seed collective simulations (SI~\S S3).
+  \item \textbf{CITES:} \cite{abowd1989,working1960}.
+\end{skel}
+
+\subsection*{Filtering, forecasting, and model comparison}
+\begin{skel}
+  \item \textbf{JOB (M3, $\sim$120 w):} Summarize prefix-trained rolling-origin evaluation (\NOrigins{} origins, 41-point volatility posterior, two-state Kalman filter, $M=\NEnsMembers$ calendar-aligned draws giving exact $[X_{(2)}, X_{(38)}]$ 90\% intervals across \NAuditCells{} panel--horizon--stratum cells), note pre-specified point-estimate and stricter upper-bound noninferiority criteria plus frozen pooled-movement \texttt{Gate v1} (scored on the 12-parameter parent; direct 9-parameter gate pending), note Suite~A vs.\ Suite~B classic-rival separation, and briefly specify the non-generative \texttt{HistGradientBoosting} location--scale predictability ceiling (18 no-lookahead features, horizon-specific forests, IID out-of-time residuals; SI~\S S4--\S S5, \S S8).
+  \item \textbf{CITES:} \addbib{gneiting2007,durbin2012}.
+\end{skel}
+
+\subsection*{Asymmetry, volume/reach attribution, and retention}
+\begin{skel}
+  \item \textbf{JOB (M4, $\sim$85 w):} Define gapped window pairs ($W=13, H=52, g=13$w Reddit; $W=4, H=26, g=4$w FB/IG), 50-cluster co-movement 90\% CIs, exact additive $D=D_N+D_E$ ($N=\log(1+\text{items})$, $E=X-N$ on shared total-change deciles/denominators), disjoint-block 4-week volume-retention partial $r$ vs.\ within-calendar shuffles, and sign-preserving permutation nulls (SI~\S S6).
+  \item \textbf{CITES:} \cite{gourieroux1993}.
+\end{skel}
+
+\subsection*{Audit ledgers, computational assistance, and authorship}
+\begin{skel}
+  \item \textbf{JOB (M5, $\sim$85 w --- MANDATORY PNAS AI DISCLOSURE):} State append-only exposure/gate logging and sealed-folder guard; name AI coding/review assistants (\TODO{reconcile exact versions from logs: Claude Opus 5.5, Fable 5.1/5.2, Codex gpt-6-astra / Astra 6.2, GPT-6 Pro, Gemini Neon}); state all figures are rendered deterministically by \texttt{matplotlib} code from deposited outputs with zero generative AI imagery; affirm sole human authorship of prose, verification, and accountability (\texttt{MEMO\_PNAS\_POLICY \S 3}).
+  \item \textbf{CITES:} \addbib{blau2024}.
+\end{skel}
+
+\subsection*{Data, materials, and software availability}
+\begin{skel}
+  \item \textbf{JOB (M6, $\sim$80 w):} Deposit model/ablation/figure code and aggregate outputs at \TODO{public repo URL + Zenodo DOI}; state Pushshift non-redistribution (community names allowed) and CrowdTangle non-redistribution (aggregates and permitted Page IDs only, \TODO{confirm Page-ID status}; SI~\S S9).
+  \item \textbf{CITES:} \cite{baumgartner2020,crowdtangle}.
+\end{skel}
+}
+\showmatmethods{}
+
+\acknow{\skelitems{%
+  \item \textbf{JOB:} Funding, institutional support, and \texttt{\textbackslash iffinal} acknowledgment of B.~Rogers's co-authorship of \cite{hindman2018} ch.~5 (\texttt{pnas\_draft.tex:265}).%
+}}
+\showacknow{}
+
+\bibliography{references}
+
+\end{document}

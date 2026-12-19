@@ -1,0 +1,223 @@
+%% ============================================================================
+%% pnas_si_template_9sc.tex — Companion SI Appendix Outline for pnas_template_9sc.tex
+%% Core Paper Spine: 9-Scalar Reduced Common Rank-Diffusion Model (P4_m3_9sc)
+%% Date: 2026-11-28 (3-Model Research Council Consensus: 9 referee-navigable sections)
+%%
+%% Shares paper/keynumbers_9sc.tex and the identical \skeltrue / \skelfalse toggle
+%% with paper/pnas_template_9sc.tex so Main Text and SI numbers never drift.
+%%
+%% COMPILE:
+%%   cd paper && pdflatex pnas_si_template_9sc && bibtex pnas_si_template_9sc \
+%%            && pdflatex pnas_si_template_9sc && pdflatex pnas_si_template_9sc
+%% ============================================================================
+
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,longtable,multirow,xcolor,enumitem,hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{jabbrv}
+\providecommand{\JournalTitle}[1]{#1}
+
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+%% ---- Identical toggleable \skel scaffold ------------------------------------
+\newif\ifskel\skeltrue % Switch to \skelfalse for clean human prose build
+\definecolor{skelgray}{gray}{0.42}
+\makeatletter
+\newcommand{\skel@open}{%
+  \par\smallskip\begingroup\sffamily\footnotesize\color{skelgray}%
+  \begin{itemize}[nosep,leftmargin=1.4em,label=\textcolor{skelgray}{\textbullet}]}
+\newcommand{\skel@close}{\end{itemize}\endgroup\par\smallskip}
+\NewDocumentEnvironment{skel}{+b}{\ifskel\skel@open #1 \skel@close\fi}{}
+\makeatother
+
+\newcommand{\Obs}{\textbf{[Observed]}}
+\newcommand{\Mod}{\textbf{[Model-based]}}
+\newcommand{\Abl}{\textbf{[Ablation]}}
+\newcommand{\Dev}{\textbf{[Development]}}
+\newcommand{\TODO}[1]{\ifskel\textcolor{red!65!black}{\textbf{[TODO: #1]}}\fi}
+\newcommand{\addbib}[1]{\ifskel\texttt{[ADD BIB: #1]}\fi}
+
+%% ---- Shared single-source-of-truth numeric registry -------------------------
+\input{keynumbers_9sc}
+
+\title{Supplementary Information Appendix for\\
+``Stable hierarchies, churning leaders, and the stochastic dynamics of online attention''}
+\author{Author One (placeholder)}
+\date{Template Draft, \today}
+
+\begin{document}
+\emergencystretch=1.5em
+\maketitle
+\tableofcontents
+
+%% ============================================================================
+%% MAIN TEXT vs. SI APPENDIX ROUTING TABLE
+%% ============================================================================
+\section*{Main Text vs.\ SI Appendix Placement Map}
+\addcontentsline{toc}{section}{Main Text vs.\ SI Appendix Placement Map}
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.26\textwidth} p{0.24\textwidth} p{0.44\textwidth}@{}}
+\toprule
+\textbf{Topic} & \textbf{Main Text Role} & \textbf{SI Appendix Destination \& Key Exhibits} \\
+\midrule
+Panels, instruments, capture audits, IG \S2z-c & M1; Fig.~1A--B & \textbf{\S\ref{si:panels}} $\cdot$ Table~S1 (Panel \& Evidence-Tier Registry); Fig.~S1 (capture-boundary audit \& IG censoring validation) \\
+Long-run rank, crossing balance, turnover, $\beta$ recovery & R1.1, R2.1--2.2; Fig.~2A--B & \textbf{\S\ref{si:kinematics}} $\cdot$ Exact turnover integral, raw vs.\ structure-function $\beta$ recovery, spacing counterfactual; Fig.~S2 \\
+Complete model spec, parameter ledger \& fitted atlas & R3.1; Eqs.~1--2; Fig.~2D & \textbf{\S\ref{si:model}} $\cdot$ Full Eqs.~S1--S5, Table~S2 (Free/Fixed/Input/Refinement Ledger + Mechanism Map), Table~S3 (Fitted 9-Scalar Atlas), Fig.~S3 (recovery \& oracle) \\
+Full 14-arm ablation audit (Suite A) & R3.3--3.4; Fig.~3C; Table~1B & \textbf{\S\ref{si:ablation}} $\cdot$ Table~S4 (all 14+ arms Goal~2 stratified audit with exact split max-pt/UB90 cells \& both rules), Table~S5 (20-seed Goal~1 medians \& bands), Fig.~S4 (per-panel heatmaps) \\
+External baselines (\texttt{Gate v1}, 17-cell scorecard, OOP) & R3.2--3.3, R5.3; Fig.~3D & \textbf{\S\ref{si:external}} $\cdot$ Table~S6 (9-round \texttt{Gate v1} trajectory + S1 noise floor), Table~S7 (full 17-cell Goal~2 scorecard), Fig.~S5 (2019--20$\to$2021--22 OOP transfer) \\
+Asymmetry $D$, exact $N/E$ split, retention, \texttt{Common-S3} & R4; Eq.~3; Fig.~4A--B & \textbf{\S\ref{si:asymmetry}} $\cdot$ Table~S8 (both CI conventions, 6 origins, matched-date FB, Screen~S3A/B, negative-$R_h$ test, \texttt{Common-S3}), Fig.~S6 \\
+Rank tenure, re-selected shares, share accounting & R5.1--5.2; Fig.~4C--D & \textbf{\S\ref{si:concentration}} $\cdot$ Table~S9 (re-selected vs.\ fixed cohorts, Gomez accounting, June 2021 \texttt{X1 FAIL}, top-10 losers), Fig.~S7 \\
+Classic rivals (Suite B) \& negative-result registry & R3.2, R5.3; Table~1A; Fig.~3B & \textbf{\S\ref{si:rivals_neg}} $\cdot$ Table~S10 (Oct.\ 2026 Suite~B Submissions atlas, separated from Suite~A), Table~S11 (Rounds 1--10A dead-end registry), Fig.~S8 (\texttt{R9-E} variogram vs.\ CRPS) \\
+Provenance, AI disclosure \& future-panel interface & M5--M6; D5 & \textbf{\S\ref{si:provenance}} $\cdot$ Table~S12 (source-to-display manifest, commit hashes, AI tool/role audit, future-platform drop-in interface; zero sealed values) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%% ============================================================================
+\section{Panels, Instruments, Capture Audits, and Instagram Censoring Apparatus}\label{si:panels}
+\begin{skel}
+  \item \textbf{JOB:} Reconstruct panel construction, CrowdTangle Era~A day-guard, Pushshift capture-delay boundary audit, and the \S2z-c Instagram censoring apparatus; house the modular Panel \& Evidence-Tier Registry (Table~S1).
+  \item \textbf{CLAIMS:} \Dev{} Four weekly development panels span 52--213 weeks across three services with explicit instrument masks and evidence-tier tags (\texttt{Development} vs.\ reserved \texttt{Held-out}); Pushshift 1~July 2021 capture-delay jump produces no unusual head-share step; planted censoring simulations confirm unbiased crossing balance under the \S2z-c apparatus.
+  \item \textbf{NUMBERS \& SOURCES:} FB top-\KFB{} = 89.7\% of Era~A tracked activity, 15 flagged days in 10 weeks; Reddit 44 monthly vs.\ 44 mid-month steps (1~July 2021 $-0.034$, 20th pct; Feb~15 $-0.27$ and May~15 $-0.23$ mid-month surge unwinds); IG planted crossing 1.015 censored vs.\ 1.014 uncensored, empirical 1.00 [0.85, 1.21] (\texttt{pnas\_si.tex \S 1}; \texttt{MS \S 2z-c, \S 2z-cb, \S 2z-dq}).
+  \item \textbf{CITES:} \cite{crowdtangle,baumgartner2020,gaffney2018,veselovsky2023}.
+  \item \textbf{CAVEATS:} Raw Instagram is a negative control only; Facebook uses \texttt{fb\_ranked\_weekly\_cutdown.parquet} or Era~A slice exclusively; future platform rows (\texttt{Reddit 2023--24 Comments}, \texttt{Reddit 2023--24 Submissions}, \texttt{YouTube}, \texttt{Wikipedia}) remain commented placeholders until authorized unsealing.
+  \item \textbf{EXHIBITS:} \textbf{Table~S1} (Modular Panel \& Evidence-Tier Registry); \textbf{Fig.~S1} (Pushshift boundary audit \& IG censoring validation).
+\end{skel}
+
+%% ============================================================================
+\section{Long-Run Rank, Crossing Balance, Turnover Kinematics, and Size-Scaling Recovery}\label{si:kinematics}
+\begin{skel}
+  \item \textbf{JOB:} Define absence-penalized long-run rank $\bar{r}_i(T_0)$, present the exact turnover integral $f_k = v_k + (1-v_k)\mathbb{E}[1-e^{-D^+/S_k}]$, document raw vs.\ structure-function $\beta$ recovery, and detail the Submissions curve-spacing counterfactual.
+  \item \textbf{CLAIMS:} \Obs{}/\Mod{} Current-rank conditioning inflates estimated volatility $\sim 3\times$ via selection on passing noise; exact turnover kinematics fit all 48 cells (ratios 0.82--1.18, median 0.98) after the registered linear approximation failed; raw size exponents cannot separate digital platforms from economic firms (calibration slope 0.16), whereas structure-function recovery is nearly unbiased on Comments (\BetaRecovRC) and underpowered on Submissions; swapping in observed curve spacing shifts head-minus-body turnover by \GeomEffectRS{} \GeomEffectCI{} and shifts cultural-evolution turnover exponent $b$ by 0.11--0.13.
+  \item \textbf{NUMBERS \& SOURCES:} \texttt{pnas\_si.tex \S 2--\S 5}; \texttt{MS \S 2z-dc, \S 2z-dg A1, \S 2z-dj R7, \S 2z-dk R9, \S 2z-dq R16-D}.
+  \item \textbf{CITES:} \cite{working1960,brown1992,stanley1996,riccaboni2008,bentley2007,acerbi2014,evans2011}.
+  \item \textbf{CAVEATS:} Distinguish full-period candidate universes, prefix forecast strata, and evolving latent-level rank $z_{it}$ in simulation; note 1-vs-2-year lock-in ratios (1.3--1.7$\times$) and quantile funnels (1.2--1.6$\times$ across 64-fold rank span).
+  \item \textbf{EXHIBITS:} \textbf{Fig.~S2} (48-cell turnover reconstruction, size-exponent recovery, lock-in funnels, and spacing counterfactual).
+\end{skel}
+
+%% ============================================================================
+\section{Complete Mathematical Specification, Parameter Ledger, and Fitted Atlas}\label{si:model}
+\begin{skel}
+  \item \textbf{JOB:} Give self-contained equations (Eqs.~S1--S10) for \texttt{M0\_R6} (12~sc), \texttt{P4\_m3\_9sc} (9~sc), \texttt{C2\_9sc\_pure\_param} (9~sc pure), and \texttt{Common-S3} (14--15~sc), exact code-matched $v_i$ draw and clipping operators, moment estimators, 41-point volatility posterior, two-state Kalman filter, complete Parameter Ledger + Mechanism Map (Table~S2), and the full Fitted 9-Scalar Parameter Atlas (Table~S3).
+  \item \textbf{CLAIMS:} \Mod{} Every scalar is mapped to a declared training moment with explicit fixed conventions ($\lambda_J=0.02$/wk, rank-$K$ cap on $q(z)$, 15\% diffusive floor, 0.20 jump-gap trigger) and empirical objects (initial curve, daily floor $f_B$, 4,096-point shock pool, 6-step 7-knot drift polish); exact Gaussian oracle confirms $M=\NEnsMembers$ $[X_{(2)}, X_{(38)}]$ coverage $0.8985$ and PIT SD $0.2895$ (theoretical $0.2887$).
+  \item \textbf{NUMBERS \& SOURCES:} \texttt{SYN \S 2.1--2.4}; \texttt{common\_rankdiff.py:1480--1500} ($v_i = \exp(-\frac{1}{2}s_{\mathrm{vol}}^2 + s_{\mathrm{vol}}\,\mathrm{clip}(Z,-2.5,2.5))$); \texttt{parsimony\_g1\_results.json} (\texttt{P4} params below).
+  \item \textbf{CITES:} \cite{fernholz2002,banner2005,abowd1989,gourieroux1993}; \addbib{durbin2012}.
+  \item \textbf{CAVEATS:} Note Instagram $\hat{\sigma}_L = 0.0200$ hits the estimator lower bound; mark direct planted-recovery study for \texttt{P4} as \KNpend{P4-recovery} (citing parent \texttt{M0\_R6} ADEMP recovery until run).
+  \item \textbf{EXHIBITS:} \textbf{Table~S2} (Free/Fixed/Input/Refinement Ledger + Mechanism$\leftrightarrow$Fact$\leftrightarrow$Ablation Map); \textbf{Table~S3} (Fitted 9-Scalar Parameter Atlas across all 4 panels, modular rows below); \textbf{Fig.~S3} (variogram fits, recovery controls, Gaussian oracle).
+\end{skel}
+
+%% Exact SI Equations Shell (Eqs. S1-S5)
+\begin{align}
+  \bar{r}_i(T_0) &= \frac{1}{T_0}\sum_{t<T_0}\!\bigl[O_{it}R_{it} + (1-O_{it})(N_t+1)\bigr],
+  \qquad z(k) = \log\operatorname{clip}_{[10^{-6},1]}\!\left(\frac{k-\tfrac{1}{2}}{4K}\right), \label{eq:si_prank}\\
+  q(z) &= \sqrt{1+2b_T^+}\,\exp\!\bigl(b_T^+\operatorname{clip}_{[-8,0]}(z-z_K)\bigr),\qquad
+  \sigma_{\mathrm{obs}}^2(z) = f_B(z)^2 + \exp\!\bigl(2\operatorname{clip}_{[-8,3]}(a_{\mathrm{obs}}+b_T d)\bigr), \label{eq:si_profiles}\\
+  v_i &= \exp\!\bigl(-\tfrac{1}{2}s_{\mathrm{vol}}^2 + s_{\mathrm{vol}}\operatorname{clip}_{[-2.5,2.5]}(Z_i)\bigr),\qquad Z_i\sim\mathcal{N}(0,1), \label{eq:si_vi}\\
+  D_b(h) &= 2\sigma_{\mathrm{obs},b}^2 + 2V_{\xi,b}(1-\phi^h) + h\,s_{L,b}^2,\qquad
+  c_J = \frac{\sum_b w_b [s_{L,\mathrm{var},b}^2 - s_{L,\mathrm{rob},b}^2]_+}{\lambda_J \sum_b w_b q(z_b)^2}, \label{eq:si_moments}\\
+  I_{0.90} &= \bigl[X_{(2)},\, X_{(38)}\bigr] \quad (M=\NEnsMembers,\; (38-2)/(39+1)=0.900). \label{eq:si_interval}
+\end{align}
+
+%% Verified Table S3 Shell (Moved from Main Text per Stage 2 Consensus)
+\begin{table}[h]
+\centering
+\caption{\textbf{Fitted nine-scalar parameters (\texttt{P4\_m3\_9sc}, report-sourced from \texttt{parsimony\_g1\_results.json}\ifskel\textsuperscript{\textcolor{skelgray}{\dag}}\fi).} Future held-out panels append cleanly as rows.}
+\label{tab:si_atlas}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l r r r r r r r r r@{}}
+\toprule
+\textbf{Panel} & \textbf{Tier} & $\sigma_L$ & $\sqrt{c_J}$ & $\phi$ & $a_\xi$ & $a_{\mathrm{obs}}$ & $b_T$ & $s_{\mathrm{vol}}$ & $a_{\mathrm{abs}}$ & $b_{\mathrm{abs}}$ \\
+\midrule
+Facebook Pages (Era~A, Spec-B) & Dev. & 0.0775 & 0.592 & 0.84 & $-0.731$ & $-0.885$ & $+0.100$ & 0.745 & $-4.590$ & $+1.428$ \\
+Instagram (\S2z-c apparatus) & Dev. & 0.0200$^\ast$ & 0.500 & 0.93 & $-0.412$ & $-0.264$ & $+0.085$ & 0.759 & $-2.489$ & $+0.764$ \\
+Reddit Comments & Dev. & 0.0467 & 0.442 & 0.93 & $-0.756$ & $-1.207$ & $+0.091$ & 0.692 & $-4.238$ & $+2.505$ \\
+Reddit Submissions & Dev. & 0.0586 & 0.423 & 0.93 & $-0.943$ & $-1.286$ & $+0.197$ & 0.718 & $-6.307$ & $+1.402$ \\
+%% Reserved future rows (uncomment only after authorized held-out evaluations):
+% Reddit 2023--24 Comments & Held-out & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+% Reddit 2023--24 Submissions & Held-out & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+% YouTube Channels & Held-out & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+% Wikipedia Pageviews & Held-out & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{2pt}\noindent\footnotesize
+$^\ast$Hits the estimator lower bound $\sigma_L = 0.020$. Fixed conventions: $\beta=0$, $\lambda_{\mathrm{exit}}=0$, $b_\xi=b_{\mathrm{obs}}=b_T$, $\lambda_J=0.02$/wk (capped at rank $K$).
+\end{table}
+
+%% ============================================================================
+\section{Complete 14-Arm Parsimony and Mechanism Ablation Atlas (Suite A)}\label{si:ablation}
+\begin{skel}
+  \item \textbf{JOB:} Archive the complete 14-arm (plus G3) Goal~2 stratified audit across all \NAuditCells{} cells (Table~S4), full 20-seed Goal~1 medians and 5th--95th bands including verified \texttt{C1}/\texttt{C2} bands (Table~S5), and legible per-panel stratified heatmaps (Fig.~S4).
+  \item \textbf{CLAIMS:} \Abl{} Every nested arm (\texttt{M0}, \texttt{P1--P6}), single-mechanism arm (\texttt{A1--A3}), non-parametric ablation (\texttt{A5--A6}), and closed-form combination (\texttt{C1--C2}) is reported with exact parentage, separate max-point and max-UB90 cells, coverage exits, and both point-estimate and strict-UB verdicts.
+  \item \textbf{NUMBERS \& SOURCES:} Mean $\Delta$ order (\texttt{M0/P1/P2/P3/P4/P5/P6/A1/A2/A3/A5/A6/C1/C2}): $0.00$, $-0.08$, $+0.19$, $+0.12$, $-0.01$, $-0.03$, $-0.01$, $-0.10$, $+3.26$, $+0.20$, $+0.04$, $-0.26$, $-0.18$, $-0.19\%$ (\texttt{PARS \S 3--4}; \texttt{parsimony\_\{g1,g2,combo\}\_results.json}).
+  \item \textbf{CITES:} \addbib{gneiting2007}.
+  \item \textbf{CAVEATS:} Split the 14$\times$119 heatmap into 4 legible panel facets (Fig.~S4) rather than cramming 119 columns into one main-text figure; preserve \texttt{P4} coverage exits (\texttt{RS h26 all} $0.9402$, \texttt{head} $0.9449$) and \texttt{C2} win count (60/119 cells lower point estimate).
+  \item \textbf{EXHIBITS:} \textbf{Table~S4} (14-arm Goal~2 audit); \textbf{Table~S5} (14-arm Goal~1 20-seed medians + \texttt{[q05, q95]} bands); \textbf{Fig.~S4} (per-panel stratified heatmaps).
+\end{skel}
+
+%% ============================================================================
+\section{External Benchmarks: Nine-Round Gate v1, 17-Cell Scorecard, and Out-of-Period Transfer}\label{si:external}
+\begin{skel}
+  \item \textbf{JOB:} Document the full 9-round frozen \texttt{Gate v1} trajectory versus legacy Model~A and historical mobility (persistence), Round 10A Screen~S1's paired gate noise floor (\GateNoiseSE), the full 17-cell \texttt{M0\_R6} Goal~2 scorecard (\texttt{X CRPS}, \texttt{Kalman MAE} vs.\ \texttt{EWMA}/\texttt{no\_change}, \texttt{cov90}, \texttt{PIT SD}, \texttt{logR CRPS}, \texttt{fBrier HD}, \texttt{Share HD}), and 2019--20$\to$2021--22 Reddit out-of-period transfer.
+  \item \textbf{CLAIMS:} \Dev{} \texttt{M0\_R6} matches legacy Model~A within gate noise on FB/RC/RS (trailing on IG \GateMZeroIG{} vs.\ \GateModAIG), trails historical mobility on RS (\GateMZeroRS{} vs.\ \GateHistRS), and sweeps \texttt{rank\_bin} 17/17 on \texttt{logR CRPS} and fair head Brier; five overlapping development origins cannot resolve $0.01$ gate shifts (null-promotion prob.\ $0.0001\text{--}0.0002$).
+  \item \textbf{NUMBERS \& SOURCES:} \texttt{SYN \S 4.1--4.3}; \texttt{R10A \S 2 S1}; \texttt{GATE\_LEDGER.md}.
+  \item \textbf{CITES:} \cite{dietze2018,oreskes1994}.
+  \item \textbf{CAVEATS:} Keep \texttt{P4}/\texttt{C2} \texttt{Gate v1} cells explicitly labeled \KNpend{G2}; distinguish gate median-consistency from endpoint predictive coverage (\texttt{MS \S 1}).
+  \item \textbf{EXHIBITS:} \textbf{Table~S6} (9-round \texttt{Gate v1} ledger); \textbf{Table~S7} (full 17-cell \texttt{M0\_R6} scorecard); \textbf{Fig.~S5} (2019--20$\to$2021--22 OOP transfer).
+\end{skel}
+
+%% ============================================================================
+\section{Directional Persistence, Exact Volume/Reach Attribution, and Asymmetry Comparator}\label{si:asymmetry}
+\begin{skel}
+  \item \textbf{JOB:} Present all robustness checks on Reddit asymmetry $D$, both bootstrap CI conventions, exact Screen~S3A/S3B attribution and retention tables (plus the failed 3-parameter white-noise volume observation model), permutation-null run checks, and the full \texttt{Common-S3} specification and fit.
+  \item \textbf{CLAIMS:} \Obs{}/\Mod{} Reddit $D$ is positive across all 6 origins, survives 50-cluster bootstraps, collapse exclusions, and separate 2020 and July 2021 exclusions; matched-date 86w Reddit preserves $+0.06\text{--}+0.15$ excess persistence while Facebook shows $z\approx -5$ reversion; \texttt{Common-S3} uses marginal $\kappa_3, \kappa_5$ surges + $\text{hl}_d=52$w persistent drift (never seeing $D$) to recover 70--110\% of Reddit $D$ while exposing leverage (\SThreeLev{} vs.\ \EmpLevRD) and Instagram sign (\SThreeDIG{} vs.\ \AsymDIG) deficits.
+  \item \textbf{NUMBERS \& SOURCES:} Co-movement CI RC \AsymDRCCI{} vs.\ entity-cluster $[+0.11, +0.16]$; Screen~S3B negative residual variance $R_h$ on Reddit ($-0.0045\to -0.0444$, $-0.0124\to -0.0971$) and $3.72\times$ lag growth on FB; permutation runs RC 1.328 vs.\ 1.360, RS 1.258 vs.\ 1.299 (\texttt{R10A \S 2 S3}; \texttt{SYN \S 2.2, \S 5}; \texttt{MS \S 2z-dy, \S 2z-ea}).
+  \item \textbf{CITES:} \cite{gllm2016,guvenen2014,gourieroux1993,kairam2012,teblunthuis2018}.
+  \item \textbf{CAVEATS:} Document FB $m_{12}$ windowing difference between Screen~S3 ($+0.108$) and Goal~1 \texttt{emp} ($+0.0978$); state Instagram's null-relative gain persistence ($+0.113$ excess vs.\ $+0.030$ on falls).
+  \item \textbf{EXHIBITS:} \textbf{Table~S8} (Asymmetry robustness, Screen~S3A/B, and \texttt{Common-S3} scorecard); \textbf{Fig.~S6} (6-origin $D$, matched-date 86w FB vs.\ Reddit, rank-stratified $\sigma_d$, and IG null-relative split).
+\end{skel}
+
+%% ============================================================================
+\section{Rank Tenure, Re-Selected Concentration, and Share Accounting}\label{si:concentration}
+\begin{skel}
+  \item \textbf{JOB:} Document annual fixed vs.\ re-selected head share trajectories, newcomer replacement accounting, exact arithmetic post-share $\times$ relative-karma identity, Gomez within-vs-displacement tables, June 2021 \texttt{X1 FAIL} placebo event study, and named top-10 share losers / breakout newcomers.
+  \item \textbf{CLAIMS:} \Obs{} Fixed-cohort share falls automatically under stationarity (RS 2019 head fell to 25.0\%), whereas annually re-selected head share compressed \RSHeadShareDrop{} on Submissions (newcomers replacing \RSNewcomerRep) and \RCHeadShareDrop{} on Comments (\RCNewcomerRep) purely via posting volume; June 2021 head decline is indistinguishable from mid-2022 placebos (\texttt{X1 FAIL}).
+  \item \textbf{NUMBERS \& SOURCES:} \texttt{SUBST \S 4}; \texttt{MS \S 2z-da, \S 2z-di, \S 2z-dj, \S 2z-dk}; \texttt{out\_head\_named.txt} (31 newcomers including \texttt{r/shitposting} \#4,787$\to$\#2, \texttt{r/antiwork}; top-10 losers = 66\% of incumbents' summed loss).
+  \item \textbf{CITES:} \cite{gomez2023,hindman2009,webster2012,hagar2022}.
+  \item \textbf{CAVEATS:} Verify exact generating arm/seed provenance of \RSHeadBand{} before final rendering (G6); distinguish $K/64$ arithmetic head from $K/16$ forecast head.
+  \item \textbf{EXHIBITS:} \textbf{Table~S9} (Re-selected vs.\ fixed shares, newcomer replacement, and arithmetic decomposition); \textbf{Fig.~S7} (annual trajectories, Gomez decomposition, and June 2021 placebo test).
+\end{skel}
+
+%% ============================================================================
+\section{Classic Literature Rivals (Suite B) and Negative-Result Registry (Rounds 1--10A)}\label{si:rivals_neg}
+\begin{skel}
+  \item \textbf{JOB:} Keep the October 2026 Submissions-only classic rival atlas (Suite~B) cleanly separated from Suite~A (Table~S10), and archive the complete 15-item Negative-Result \& Dead-End Registry from Rounds 1--10A (Table~S11) plus the \texttt{R9-E} multi-timescale variogram vs.\ CRPS diagnostic (Fig.~S8).
+  \item \textbf{CLAIMS:} \Mod{} Neutral copying freezes top-10 turnover ($0.04$ [0.00, 0.10]), random rank jumps overshoot crossing balance (\CrossRankJump), and symmetric heterogeneous growth produces wrong-sign asymmetry ($D = -0.04$ to $-0.10$); \Dev{} every Round 7--10A extension---\texttt{gamma\_L}, strict Spec-B, Markov decline switch, \texttt{Track A}, $\lambda_J$ profiling, Astra R7 minorant, Opus R8 D11 collinearity, \texttt{R9-A..E} (including two-exponential \texttt{R9-E} losing \RNineELosses{} CRPS cells), and Round 10A Screens S2 (\texttt{P2} surface), S4 (\texttt{H1 SSML/SML}), S5/S5B (jump filter)---failed pre-specified criteria.
+  \item \textbf{NUMBERS \& SOURCES:} \texttt{SUBST \S Suite B}; \texttt{SYN \S 6}; \texttt{R10A \S 2}; \texttt{MS \S 2z-dn..2z-eb}.
+  \item \textbf{CITES:} \cite{bentley2007,acerbi2014,iniguez2022,stanley1996,gleeson2014,wu2007,ratkiewicz2010}.
+  \item \textbf{CAVEATS:} Suite~B uses October 2026 Reddit Submissions cohorts and estimators---never merge onto Suite~A axes; item-level copying models cited as conceptual precedents only.
+  \item \textbf{EXHIBITS:} \textbf{Table~S10} (Suite~B Classic Rival Atlas); \textbf{Table~S11} (Complete Rounds 1--10A Negative-Result Registry); \textbf{Fig.~S8} (\texttt{R9-E} lag residuals vs.\ CRPS trade-off).
+\end{skel}
+
+%% ============================================================================
+\section{Provenance, Reproducibility, AI Disclosure, and Future-Panel Interface}\label{si:provenance}
+\begin{skel}
+  \item \textbf{JOB:} Provide a complete display-to-source provenance manifest, exact code revisions, deterministic plotting recipes, full AI tool/version/role audit, license terms, and the technical drop-in schema for future panels (Table~S12).
+  \item \textbf{CLAIMS:} \Dev{} Every main and SI display maps to a committed script, saved artifact, evidence tier, and \texttt{MODEL\_STATUS} section (flagging Round 10A/10B entries pending \S2z-ec/ed); future prospective evaluations (Reddit 2023--24 Comments/Submissions, YouTube, Wikipedia) plug into \texttt{keynumbers\_9sc.tex}, Table~S1, Table~S3, and a separate \texttt{Held-out} column group in Table~1 only after owner authorization and protocol adoption.
+  \item \textbf{NUMBERS \& SOURCES:} Commit \texttt{fdaf0be} (\texttt{common\_rankdiff.py}); Round 10A/10B scripts dated 2026-11-27; \texttt{MEMO\_PNAS\_POLICY \S 3}; \texttt{EXPOSURE\_LEDGER.md}; \texttt{SEALED\_PATHS.json}.
+  \item \textbf{CITES:} \cite{crowdtangle,baumgartner2020,hindman2018}; \addbib{blau2024}.
+  \item \textbf{CAVEATS:} Zero sealed values included; prospective protocol remains a draft until owner adoption; reconcile final AI model roster, Zenodo DOI, and CrowdTangle Page-ID permissions before submission.
+  \item \textbf{EXHIBITS:} \textbf{Table~S12} (Display-to-Source Provenance, AI-Role Audit, and Future-Panel Interface).
+\end{skel}
+
+\bibliographystyle{pnas-new}
+\bibliography{references}
+
+\end{document}
