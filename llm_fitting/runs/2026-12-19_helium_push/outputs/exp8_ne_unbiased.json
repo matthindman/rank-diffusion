@@ -1,0 +1,89 @@
+{
+  "facebook_a": {
+    "total_X": {
+      "s_stat": 0.7067,
+      "s_dyn": 0.5453,
+      "rho_h": 0.9669,
+      "half_life_w": 20.62,
+      "dyn_share": 0.3732,
+      "fit_r2": 0.9745,
+      "mse_reduction_pct": 97.45
+    },
+    "items_N": {
+      "s_stat": 1.1258,
+      "s_dyn": 0.4926,
+      "rho_h": 0.9669,
+      "half_life_w": 20.62,
+      "dyn_share": 0.1607,
+      "fit_r2": 0.8959,
+      "mse_reduction_pct": 89.59
+    },
+    "reach_E": {
+      "s_stat": 0.6607,
+      "s_dyn": 0.5869,
+      "rho_h": 0.972,
+      "half_life_w": 24.37,
+      "dyn_share": 0.441,
+      "fit_r2": 0.9888,
+      "mse_reduction_pct": 98.88
+    }
+  },
+  "reddit_comments_ext": {
+    "total_X": {
+      "s_stat": 0.7022,
+      "s_dyn": 0.3774,
+      "rho_h": 0.987,
+      "half_life_w": 52.93,
+      "dyn_share": 0.2241,
+      "fit_r2": 0.9111,
+      "mse_reduction_pct": 91.11
+    },
+    "items_N": {
+      "s_stat": 0.7451,
+      "s_dyn": 0.3158,
+      "rho_h": 0.972,
+      "half_life_w": 24.37,
+      "dyn_share": 0.1523,
+      "fit_r2": 0.8694,
+      "mse_reduction_pct": 86.94
+    },
+    "reach_E": {
+      "s_stat": 0.8408,
+      "s_dyn": 0.5404,
+      "rho_h": 0.992,
+      "half_life_w": 86.3,
+      "dyn_share": 0.2923,
+      "fit_r2": 0.9727,
+      "mse_reduction_pct": 97.27
+    }
+  },
+  "reddit_submissions_long": {
+    "total_X": {
+      "s_stat": 0.6986,
+      "s_dyn": 0.4047,
+      "rho_h": 0.977,
+      "half_life_w": 29.75,
+      "dyn_share": 0.2512,
+      "fit_r2": 0.9502,
+      "mse_reduction_pct": 95.02
+    },
+    "items_N": {
+      "s_stat": 0.8699,
+      "s_dyn": 0.3348,
+      "rho_h": 0.9419,
+      "half_life_w": 11.58,
+      "dyn_share": 0.129,
+      "fit_r2": 0.6582,
+      "mse_reduction_pct": 65.82
+    },
+    "reach_E": {
+      "s_stat": 0.641,
+      "s_dyn": 0.3729,
+      "rho_h": 0.987,
+      "half_life_w": 52.93,
+      "dyn_share": 0.2529,
+      "fit_r2": 0.9521,
+      "mse_reduction_pct": 95.21
+    }
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "portfolio": {
+    "facebook_a": {
+      "panel": "facebook_a",
+      "K": 3500,
+      "block": 13,
+      "blocks": [
+        1,
+        5
+      ],
+      "parts": {
+        "activity": {
+          "gamma": 0.0677,
+          "q05": -0.0471,
+          "q95": 0.2532
+        },
+        "items": {
+          "gamma": 0.1873,
+          "q05": 0.0456,
+          "q95": 0.3812
+        },
+        "per_item": {
+          "gamma": 0.0712,
+          "q05": -0.0414,
+          "q95": 0.2157
+        }
+      },
+      "strata": [
+        {
+          "lo": 0,
+          "hi": 54,
+          "n": 54,
+          "mean_items": 2400.7,
+          "sd_A": 0.8613,
+          "sd_N": 0.3465,
+          "sd_E": 0.7868
+        },
+        {
+          "lo": 54,
+          "hi": 108,
+          "n": 52,
+          "mean_items": 2102.3,
+          "sd_A": 0.8059,
+          "sd_N": 0.4071,
+          "sd_E": 0.7016
+        },
+        {
+          "lo": 108,
+          "hi": 216,
+          "n": 104,
+          "mean_items": 1864.9,
+          "sd_A": 0.9811,
+          "sd_N": 0.457,
+          "sd_E": 0.8372
+        },
+        {
+          "lo": 216,
+          "hi": 432,
+          "n": 205,
+          "mean_items": 1506.8,
+          "sd_A": 0.8916,
+          "sd_N": 0.4431,
+          "sd_E": 0.7759
+        },
+        {
+          "lo": 432,
+          "hi": 864,
+          "n": 412,
+          "mean_items": 1222.9,
+          "sd_A": 0.8749,
+          "sd_N": 0.4818,
+          "sd_E": 0.7916
+        },
+        {
+          "lo": 864,
+          "hi": 1728,
+          "n": 813,
+          "mean_items": 1142.9,
+          "sd_A": 0.9151,
+          "sd_N": 0.4641,
+          "sd_E": 0.7874
+        },
+        {
+          "lo": 1728,
+          "hi": 3456,
+          "n": 1550,
+          "mean_items": 797.7,
+          "sd_A": 0.9321,
+          "sd_N": 0.4422,
+          "sd_E": 0.8344
+        }
+      ],
+      "item_range_ratio": 3.0
+    },
+    "reddit_comments_ext": {
+      "panel": "reddit_comments_ext",
+      "K": 12500,
+      "block": 52,
+      "blocks": [
+        1,
+        2
+      ],
+      "parts": {
+        "activity": {
+          "gamma": 0.0659,
+          "q05": 0.0477,
+          "q95": 0.0877
+        },
+        "items": {
+          "gamma": 0.0582,
+          "q05": 0.0427,
+          "q95": 0.0795
+        },
+        "per_item": {
+          "gamma": 0.0385,
+          "q05": 0.0167,
+          "q95": 0.0668
+        }
+      },
+      "strata": [
+        {
+          "lo": 0,
+          "hi": 195,
+          "n": 191,
+          "mean_items": 1936812.7,
+          "sd_A": 0.441,
+          "sd_N": 0.4101,
+          "sd_E": 0.1162
+        },
+        {
+          "lo": 195,
+          "hi": 390,
+          "n": 192,
+          "mean_items": 671685.8,
+          "sd_A": 0.4658,
+          "sd_N": 0.449,
+          "sd_E": 0.1382
+        },
+        {
+          "lo": 390,
+          "hi": 780,
+          "n": 385,
+          "mean_items": 386689.4,
+          "sd_A": 0.5222,
+          "sd_N": 0.4933,
+          "sd_E": 0.1292
+        },
+        {
+          "lo": 780,
+          "hi": 1560,
+          "n": 760,
+          "mean_items": 214741.4,
+          "sd_A": 0.5357,
+          "sd_N": 0.4863,
+          "sd_E": 0.1405
+        },
+        {
+          "lo": 1560,
+          "hi": 3120,
+          "n": 1517,
+          "mean_items": 101272.7,
+          "sd_A": 0.5737,
+          "sd_N": 0.5198,
+          "sd_E": 0.1462
+        },
+        {
+          "lo": 3120,
+          "hi": 6240,
+          "n": 2997,
+          "mean_items": 43424.3,
+          "sd_A": 0.5788,
+          "sd_N": 0.5269,
+          "sd_E": 0.1446
+        },
+        {
+          "lo": 6240,
+          "hi": 12480,
+          "n": 5651,
+          "mean_items": 14751.2,
+          "sd_A": 0.5993,
+          "sd_N": 0.5515,
+          "sd_E": 0.143
+        }
+      ],
+      "item_range_ratio": 131.3
+    },
+    "reddit_submissions_long": {
+      "panel": "reddit_submissions_long",
+      "K": 5000,
+      "block": 52,
+      "blocks": [
+        1,
+        2
+      ],
+      "parts": {
+        "activity": {
+          "gamma": 0.1012,
+          "q05": 0.0606,
+          "q95": 0.1577
+        },
+        "items": {
+          "gamma": 0.0654,
+          "q05": 0.0209,
+          "q95": 0.1264
+        },
+        "per_item": {
+          "gamma": 0.1069,
+          "q05": 0.0659,
+          "q95": 0.161
+        }
+      },
+      "strata": [
+        {
+          "lo": 0,
+          "hi": 78,
+          "n": 76,
+          "mean_items": 168261.6,
+          "sd_A": 0.4271,
+          "sd_N": 0.3976,
+          "sd_E": 0.2113
+        },
+        {
+          "lo": 78,
+          "hi": 156,
+          "n": 75,
+          "mean_items": 64933.8,
+          "sd_A": 0.2817,
+          "sd_N": 0.3278,
+          "sd_E": 0.1793
+        },
+        {
+          "lo": 156,
+          "hi": 312,
+          "n": 153,
+          "mean_items": 51266.4,
+          "sd_A": 0.3534,
+          "sd_N": 0.4065,
+          "sd_E": 0.2248
+        },
+        {
+          "lo": 312,
+          "hi": 624,
+          "n": 305,
+          "mean_items": 32356.4,
+          "sd_A": 0.4247,
+          "sd_N": 0.4536,
+          "sd_E": 0.2472
+        },
+        {
+          "lo": 624,
+          "hi": 1248,
+          "n": 610,
+          "mean_items": 20786.0,
+          "sd_A": 0.4388,
+          "sd_N": 0.4288,
+          "sd_E": 0.22
+        },
+        {
+          "lo": 1248,
+          "hi": 2496,
+          "n": 1201,
+          "mean_items": 12894.2,
+          "sd_A": 0.4611,
+          "sd_N": 0.4487,
+          "sd_E": 0.2539
+        },
+        {
+          "lo": 2496,
+          "hi": 4992,
+          "n": 2293,
+          "mean_items": 7046.9,
+          "sd_A": 0.4942,
+          "sd_N": 0.4468,
+          "sd_E": 0.2854
+        }
+      ],
+      "item_range_ratio": 23.9
+    },
+    "stackoverflow_items": {
+      "panel": "stackoverflow_items",
+      "K": 2500,
+      "block": 52,
+      "blocks": [
+        1,
+        2
+      ],
+      "parts": {
+        "items": {
+          "gamma": 0.1474,
+          "q05": 0.1197,
+          "q95": 0.1874
+        }
+      },
+      "strata": [
+        {
+          "lo": 0,
+          "hi": 39,
+          "n": 39,
+          "mean_items": 40580.1,
+          "sd_A": 0.1164,
+          "sd_N": 0.1164,
+          "sd_E": 0.0
+        },
+        {
+          "lo": 39,
+          "hi": 78,
+          "n": 39,
+          "mean_items": 11740.0,
+          "sd_A": 0.1209,
+          "sd_N": 0.1209,
+          "sd_E": 0.0
+        },
+        {
+          "lo": 78,
+          "hi": 156,
+          "n": 78,
+          "mean_items": 5740.2,
+          "sd_A": 0.1598,
+          "sd_N": 0.1598,
+          "sd_E": 0.0
+        },
+        {
+          "lo": 156,
+          "hi": 312,
+          "n": 155,
+          "mean_items": 2915.1,
+          "sd_A": 0.1953,
+          "sd_N": 0.1953,
+          "sd_E": 0.0
+        },
+        {
+          "lo": 312,
+          "hi": 624,
+          "n": 311,
+          "mean_items": 1407.7,
+          "sd_A": 0.2174,
+          "sd_N": 0.2174,
+          "sd_E": 0.0
+        },
+        {
+          "lo": 624,
+          "hi": 1248,
+          "n": 611,
+          "mean_items": 669.8,
+          "sd_A": 0.2098,
+          "sd_N": 0.2098,
+          "sd_E": 0.0
+        },
+        {
+          "lo": 1248,
+          "hi": 2496,
+          "n": 1072,
+          "mean_items": 321.8,
+          "sd_A": 0.2117,
+          "sd_N": 0.2117,
+          "sd_E": 0.0
+        }
+      ],
+      "item_range_ratio": 126.1
+    }
+  },
+  "boundary": {
+    "facebook_a": {
+      "panel": "facebook_a",
+      "K": 3500,
+      "block": 13,
+      "pooled_med": null,
+      "by_k": {},
+      "raw_keys": [
+        "K",
+        "T",
+        "block",
+        "n_blocks",
+        "certified_top",
+        "ks",
+        "starts",
+        "variance",
+        "pooled"
+      ],
+      "diffs": null,
+      "single": null
+    },
+    "reddit_comments_ext": {
+      "panel": "reddit_comments_ext",
+      "K": 12500,
+      "block": 26,
+      "pooled_med": null,
+      "by_k": {},
+      "raw_keys": [
+        "K",
+        "T",
+        "block",
+        "n_blocks",
+        "certified_top",
+        "ks",
+        "starts",
+        "variance",
+        "pooled"
+      ],
+      "diffs": null,
+      "single": null
+    },
+    "reddit_submissions_long": {
+      "panel": "reddit_submissions_long",
+      "K": 5000,
+      "block": 26,
+      "pooled_med": null,
+      "by_k": {},
+      "raw_keys": [
+        "K",
+        "T",
+        "block",
+        "n_blocks",
+        "certified_top",
+        "ks",
+        "starts",
+        "variance",
+        "pooled"
+      ],
+      "diffs": null,
+      "single": null
+    },
+    "stackoverflow_items": {
+      "panel": "stackoverflow_items",
+      "K": 2500,
+      "block": 26,
+      "pooled_med": null,
+      "by_k": {},
+      "raw_keys": [
+        "K",
+        "T",
+        "block",
+        "n_blocks",
+        "certified_top",
+        "ks",
+        "starts",
+        "not_adjudicated"
+      ],
+      "diffs": null,
+      "single": null
+    },
+    "github_stars_clean": {
+      "panel": "github_stars_clean",
+      "K": 2000,
+      "block": 13,
+      "pooled_med": null,
+      "by_k": {},
+      "raw_keys": [
+        "K",
+        "T",
+        "block",
+        "n_blocks",
+        "certified_top",
+        "ks",
+        "starts",
+        "variance",
+        "pooled"
+      ],
+      "diffs": null,
+      "single": null
+    },
+    "github_activity_clean": {
+      "panel": "github_activity_clean",
+      "K": 3500,
+      "block": 13,
+      "pooled_med": null,
+      "by_k": {},
+      "raw_keys": [
+        "K",
+        "T",
+        "block",
+        "n_blocks",
+        "certified_top",
+        "ks",
+        "starts",
+        "variance",
+        "pooled"
+      ],
+      "diffs": null,
+      "single": null
+    }
+  }
+}
