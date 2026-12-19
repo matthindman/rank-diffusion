@@ -14200,7 +14200,7 @@ _Provenance: Claude Opus 5.5 (Anthropic), Claude Code, 2026-10-21/22; work start
 - **Scores:** D0, D1, D3, D4 and D5 met; D2 failed.
 - **By the registered reading,** the Facebook head shortfall of §2z-dt/§2z-du is attributed to the simulated starting state. Table 1's Facebook block now uses the matched-start arms.
 
-**R19. Reddit at Facebook's settings and dates** (RESULTS R19). Both Reddit ladders were cut to Facebook's 86 weeks from 2020-12-28 and scored by `fb_stats` unchanged, against Reddit's own homogeneous worlds.
+**R19. Reddit at Facebook's settings and dates** (RESULTS R19). Both Reddit ladders were cut to Facebook's 86 weeks from 2020-12-28 and scored by `fb_stats` unchanged, against Reddit's own homogeneous worlds. _[CALENDAR CORRECTION 2026-12-19 in §2z-ef: Facebook Era A actually begins 2020-11-02 and omits 2021-10-18, so 2020-12-28 started Reddit 8 weeks late. On identical Era A dates, Reddit's excess persistence over its own matched control strengthens to +0.087/+0.130/+0.151 (Comments) and +0.104/+0.128/+0.140 (Submissions) against Facebook's +0.009/+0.034/+0.059; archived control seeds 0–19 reproduced exactly on the old dates.]_
 - **Excess persistence over the matched control** at gaps 0/4/8 is +0.078/+0.101/+0.121 on submissions and +0.061/+0.104/+0.150 on comments, against Facebook's +0.009/+0.034/+0.060.
 - **D_FB** is +0.18 [0.12, 0.23] and +0.11 [0.07, 0.14], against Facebook's +0.05 [−0.01, +0.10].
 - **Scores:** all four expectations met.
@@ -14949,3 +14949,53 @@ All paths below are under `llm_fitting/runs/2026-12-17_overnight/` unless given 
 | volume | `volume_noise/volume_noise.py`, `temperament_by_volume.py`, `head_noise_sim.py`, `noise_dispersion_sim.py`, no arguments |
 | fork B | `mechanism_jumps/run_all.sh <panels>`, which runs `run_panel.py <panel>` under `scripts/heavy_lock.py`; post hoc `run_posthoc_all.sh`, `run_clustering.sh`, `run_lumpy.sh`, `run_shape_worlds.sh`, `run_bns_reddit.sh`; tables and figures as listed in its report §6 |
 | record closure | `python -u record_closure/jumpdist_identity.py frozen <panel>`, then the same with `working` |
+
+---
+
+## 2z-ef. 2026-12-19 — EXPLORATORY DEVELOPMENT (Astra 6.3, audited and integrated): Pure-rank arrow of time on identical rosters and Mondays, past-only cross-stream corroboration and halving risk, resolution of Fork B's selection-driven retention paradox, and calendar correction to §2z-dv R19; with `scripts/heavy_lock.py` concurrency upgrade. No model default changed; zero gate evaluations; zero sealed contact
+
+**Provenance.**
+- **Research & verification run:** OpenAI Codex (GPT-6, project label Astra 6.3), 2026-12-19, isolated branch `codex/astra-push` (base and governing skills `fdaf0be`, design `de32e3f`, methods `15f7199`, results `fb6b7a1`), imported verbatim into `llm_fitting/runs/2026-12-19_astra_push/` (97 tracked files, 1.39 MB). Planning read §§2z-ec–ee, the 2026-12-17 status reviews, `SUBSTANTIVE_INSIGHTS_DIGITAL_ATTENTION_2026-11-27.md`, `paper/pnas_template_9sc.tex`, `paper/keynumbers_9sc.tex`, and the 2026-12-17/18 overnight outputs from `eb6aacf`.
+- **Independent audit, integration, and project code fixes:** Antigravity (Gemini), 2026-12-19, starting from `eb6aacf` on `main` at the owner's instruction ("Commit and push the Astra 6.3 research and audit, and make appropriate fixes to project code. Make appropriate updates to the substance of the insights doc and all of the stage A next steps.").
+- **Evidence tier:** Exploratory development measurement on existing DEVELOPMENT panels (`facebook_a`, `reddit_comments_ext`, `reddit_submissions_long`; Instagram entered only the existing §2z-c empirical reproduction, with zero Instagram generator runs). Local predictions (`I1–I4`, `II1–II4`) were committed in `DESIGN.md` (`de32e3f`) before new computations; follow-up pure-rank time-reversal, matched halving, and calendar-correction analyses are exploratory and labelled as such.
+
+### 1. Predeclared local tests on exposed Reddit panels (`DESIGN.md` → `REPORT.md` §§2–3)
+
+- **Design:** Select Reddit rosters strictly from pre-origin full development censuses before each of five rolling origins ($n = 4{,}725\text{–}4{,}742$), compute 13-week-averaged annual moves separated by a 13-week gap, and measure subsequent movement in the *other* activity stream (comments → posts and posts → comments) of the same communities.
+- **Scored predictions (`4 PASS / 4 FAIL`):**
+  - `II1 / II2` (**PASS**): Cross-stream asymmetry $D$ is positive at all 5/5 overlapping origins in both directions: comments → posts **`+0.266 [0.205, 0.336]`**, posts → comments **`+0.299 [0.236, 0.361]`** (90% co-movement cluster bands; own-stream `D = +0.267 / +0.250`).
+  - `II3` (**FAIL**): Posting volume carries `42%` (comments → posts) and `74%` (posts → comments), failing the majority bar in both directions.
+  - `II4` (**FAIL**): Cross-stream corroboration does not consistently predict losing top-$K$ standing (nor offer meaningful incremental forecasting beyond own history, as streams correlate `~0.81`).
+  - `I1 / I2` (**FAIL**): Fork B's weekly-extreme rise-minus-fall retention gap (`.625 / .855`) replicated, and shifting the starting-week reference failed to erase it.
+  - `I3 / I4` (**PASS**): Full-era vs. past-only roster and outcome conditioning diagnostics met expectations.
+
+### 2. Exploratory follow-ups: survival-filter resolution of Fork B & cross-stream halving risk
+
+- **Resolution of Fork B's "big falls recover" paradox (`filter_only.csv`):** Holding events, scale, and outcomes fixed, conditioning on full-era top-$K$ membership discards **`65.3%`** (Comments) and **`86.9%`** (Submissions) of the squared weight of large falls. Under zero-imputed absences at missing outcomes, that survival filter flips rise-minus-fall retention from `-0.024 / +0.048` (unconditional) to **`+0.445 / +0.813`** (retained) versus `-0.418 / -0.177` (excluded), showing that Fork B's apparent rebound of large falls was heavily driven by retrospective full-era survival selection and missing-outcome handling.
+- **Matched-size cross-stream halving risk (`risk.csv`, `rebalance.csv`):** Comparing communities after matched-magnitude large drops vs. large gains across disjoint weeks and different actions (retaining ~`56–57%` of nominal karma tails), subsequent raw halving probability in the *other* stream is **`38.5%` vs. `18.0%`** (**`+20.4 pp [16.7, 23.9]`**, comment → post karma) and **`36.5%` vs. `14.0%`** (**`+22.5 pp [18.4, 25.8]`**, post → comment karma). Using pure item counts for both trigger and outcome yields **`+12.8 pp`** and **`+14.9 pp`**. Rebuilt-match 90% bands remain strictly above zero. No causal mechanism is claimed (shared communities and overlapping era).
+
+### 3. Pure-rank arrow of time on identical rosters and Mondays (`equal_clock.py`, `time_direction.py`, `equal_clock.csv`, `arrow_worlds.csv`)
+
+- **Statistic:** Within permanent rank tiers, compare the probability $LL$ that a bottom-decile 26-week rank loser lands in the losing tenth again (after a 4-week gap) minus the probability $WW$ that a top-decile winner lands in the winning tenth again: $A = LL - WW$. Reversing time swaps $LL$ and $WW$ identically ($A(\text{reverse}) = -A(\text{forward})$ asserted to `atol = 1e-10` on every call, with fractional tie-group allocation).
+- **Identical equal-clock cohort (3,111 continuously present identities × 86 identical observed Mondays, `2020-11-02` to `2022-06-27` omitting `2021-10-18`, all magnitudes discarded so every week is a permutation of `1..3,111`):**
+  - **Reddit Comments:** `15.87%` vs. `11.02%`, **`A = +4.85 pp [+2.52, +6.77]`** (positive in `11/12` starts).
+  - **Reddit Submissions:** `15.06%` vs. `11.73%`, **`A = +3.32 pp [+1.04, +5.15]`** (positive in `11/12` starts).
+  - **Facebook Pages (Era A):** `8.08%` vs. `8.91%`, **`A = −0.83 pp [−2.19, +0.67]`** (positive in `3/12` starts).
+- **Native annual Reddit panels vs. 20-seed simulations (seeds `1000–1019`, `arrow_worlds.csv`, `world_summary.csv`):** Observed pure-rank contrast is **`+5.44 pp`** (Comments) and **`+5.39 pp`** (Submissions). Nine-scalar `P4` produces medians **`+0.57 pp`** / **`+0.19 pp`** (and predicts the wrong sign for tier-relative later halving: `-4.61 / -2.95 pp` vs. observed `+9.25 / +6.12 pp`); `S3` moves partway to **`+2.69 pp`** / **`+3.17 pp`** (partly by reversing winners).
+
+### 4. Calendar correction to §2z-dv R19 and project code fixes (`calendar_check.py`, `calendar.csv`)
+
+- **Bug identified and verified:** Archived `llm_fitting/runs/2026-10-18_pnas_push/r19_fbsettings.py:34` (and `momentum_decomposition.py:176`) hardcoded `FB_START = 2020-12-28`, starting Reddit **8 weeks late** relative to Facebook Era A's actual first Monday (`2020-11-02`) and not omitting Era A's missing week (`2021-10-18`). All 40 archived historical control simulations (`seeds 0–19`) reproduced to `1e-14` on the old dates.
+- **Corrected identical-calendar comparison (`2020-11-02` to `2022-06-27`, omitting `2021-10-18`; `calendar.csv`):**
+  - **Excess persistence over matched control (gaps `0 / 4 / 8` weeks):** Reddit Comments **`+0.087 / +0.130 / +0.151`**, Reddit Submissions **`+0.104 / +0.128 / +0.140`**, Facebook Pages **`+0.009 / +0.034 / +0.059`**.
+  - **Matched-window asymmetry `D_FB`:** Comments **`+0.179 [+0.145, +0.212]`** (literal calendar `+0.165`), Submissions **`+0.147 [+0.094, +0.198]`** (literal calendar `+0.138`), Facebook **`+0.052 [+0.002, +0.106]`** (literal calendar `+0.061`). The correction strengthens Reddit's excess-persistence margin over Facebook at every gap.
+- **Code fixes applied on `main`:**
+  1. `llm_fitting/runs/2026-10-18_pnas_push/r19_fbsettings.py` and `momentum_decomposition.py` updated to Facebook Era A's true start (`2020-11-02`, omitting `2021-10-18`) with historical audit comments; `round2a_diagnostics.py` annotated with the 8-week historical offset note.
+  2. `scripts/heavy_lock.py` upgraded for this Apple M5 Pro (`18` cores, `64 GB` RAM): default `6` slots (`RANKDIFF_HEAVY_SLOTS`, overridable), dynamic per-slot BLAS thread budgeting (`max(1, ncpu // slots)` = `3` threads/slot), `8.0 GB` macOS swap backpressure, process-group `SIGTERM`/`SIGKILL` cleanup, `--status` probe, and 100% wire-compatibility with running legacy slot locks; covered by new unit suite `tests/test_heavy_lock.py` (6/6 passing).
+
+### 5. Verification, ledgers, and reproduction
+
+- **Independent SQL verification (`audit_final.log`):** DuckDB rebuild from raw development censuses matched all 20 cross-stream risk cells to `< 1e-7` and all 108 equal-roster ordinal census comparisons to `≤ 5e-10`.
+- **Ledgers:** Existing DEVELOPMENT panels only; zero new dataset exposure (`EXPOSURE_LEDGER.md` unchanged), zero Gate v1 evaluations (`GATE_LEDGER.md` unchanged; see `GATE_ROWS.md`), zero sealed data contact.
+- **Replay command:** `bash llm_fitting/runs/2026-12-19_astra_push/run.sh` (from repository root with `/Volumes/T9` mounted).
+- **Document & template sync:** Finding 3 and Discussion in `llm_fitting/SUBSTANTIVE_INSIGHTS_DIGITAL_ATTENTION_2026-11-27.md`, `paper/keynumbers_9sc.tex`, and `paper/pnas_template_9sc.tex` updated to incorporate the pure-rank arrow of time, cross-stream halving risk, Fork B selection resolution, corrected R19 calendar numbers, and the $1/h$ kurtosis-decay theoretical clarification for Finding 1's 52-week tail gap.
