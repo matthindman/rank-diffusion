@@ -1,0 +1,58 @@
+facebook_a               data    h=13 z>3.0 L=26: all=0.654 big=0.688 up=0.779 down=0.539 mid=0.649 n_up=184 n_dn=147 miss_up=0.000 miss_dn=0.007
+facebook_a               P4s300  h=13 z>3.0 L=26: all=0.602 big=0.712 up=0.739 down=0.666 mid=0.569 n_up=110 n_dn=85 miss_up=0.000 miss_dn=0.000
+facebook_a               data    h=13 z>2.5 L=26: all=0.654 big=0.667 up=0.753 down=0.528 mid=0.649 n_up=324 n_dn=265 miss_up=0.000 miss_dn=0.004
+facebook_a               P4s300  h=13 z>2.5 L=26: all=0.602 big=0.664 up=0.715 down=0.592 mid=0.569 n_up=242 n_dn=189 miss_up=0.004 miss_dn=0.000
+facebook_a               data    h=13 z>4.0 L=26: all=0.654 big=0.671 up=0.808 down=0.482 mid=0.649 n_up=66 n_dn=61 miss_up=0.000 miss_dn=0.000
+facebook_a               P4s300  h=13 z>4.0 L=26: all=0.602 big=0.820 up=0.804 down=nan mid=0.569 n_up=30 n_dn=10 miss_up=0.000 miss_dn=0.000
+facebook_a               data    h= 4 z>3.0 L=26: all=0.561 big=0.571 up=0.703 down=0.421 mid=0.552 n_up=750 n_dn=685 miss_up=0.003 miss_dn=0.003
+facebook_a               P4s300  h= 4 z>3.0 L=26: all=0.548 big=0.611 up=0.657 down=0.550 mid=0.544 n_up=319 n_dn=223 miss_up=0.006 miss_dn=0.000
+facebook_a               data    h=26 z>3.0 L=26: all=0.725 big=0.814 up=0.863 down=0.703 mid=0.717 n_up=138 n_dn=119 miss_up=0.000 miss_dn=0.000
+facebook_a               P4s300  h=26 z>3.0 L=26: all=0.657 big=0.776 up=0.828 down=0.672 mid=0.625 n_up=149 n_dn=90 miss_up=0.007 miss_dn=0.000
+instagram_hm             data    h=13 z>3.0 L=13: all=0.613 big=0.686 up=0.880 down=0.262 mid=0.584 n_up=279 n_dn=164 miss_up=0.024 miss_dn=0.052
+instagram_hm             P4s300  h=13 z>3.0 L=13: all=0.578 big=0.608 up=0.579 down=0.636 mid=0.580 n_up=151 n_dn=158 miss_up=0.050 miss_dn=0.054
+instagram_hm             data    h=13 z>2.5 L=13: all=0.613 big=0.686 up=0.867 down=0.347 mid=0.584 n_up=424 n_dn=297 miss_up=0.025 miss_dn=0.051
+instagram_hm             P4s300  h=13 z>2.5 L=13: all=0.578 big=0.592 up=0.571 down=0.616 mid=0.580 n_up=333 n_dn=293 miss_up=0.051 miss_dn=0.046
+instagram_hm             data    h=13 z>4.0 L=13: all=0.613 big=0.710 up=0.913 down=0.214 mid=0.584 n_up=126 n_dn=64 miss_up=0.008 miss_dn=0.072
+instagram_hm             P4s300  h=13 z>4.0 L=13: all=0.578 big=0.683 up=0.695 down=0.670 mid=0.580 n_up=48 n_dn=52 miss_up=0.040 miss_dn=0.055
+instagram_hm             data    h= 4 z>3.0 L=13: all=0.523 big=0.512 up=0.818 down=0.205 mid=0.526 n_up=939 n_dn=822 miss_up=0.042 miss_dn=0.046
+instagram_hm             P4s300  h= 4 z>3.0 L=13: all=0.538 big=0.555 up=0.551 down=0.560 mid=0.535 n_up=454 n_dn=398 miss_up=0.034 miss_dn=0.032
+reddit_comments_ext      data    h=13 z>3.0 L=26: all=0.696 big=0.768 up=0.924 down=0.429 mid=0.654 n_up=2834 n_dn=1557 miss_up=0.002 miss_dn=0.012
+reddit_comments_ext      data    h=13 z>3.0 L=52: all=0.783 big=0.800 up=0.984 down=0.359 mid=0.768 n_up=2605 n_dn=1355 miss_up=0.002 miss_dn=0.002
+reddit_comments_ext      P4s300  h=13 z>3.0 L=26: all=0.625 big=0.696 up=0.707 down=0.682 mid=0.616 n_up=792 n_dn=598 miss_up=0.000 miss_dn=0.016
+reddit_comments_ext      P4s300  h=13 z>3.0 L=52: all=0.596 big=0.667 up=0.666 down=0.668 mid=0.587 n_up=677 n_dn=518 miss_up=0.003 miss_dn=0.008
+reddit_comments_ext      data    h=13 z>2.5 L=26: all=0.696 big=0.749 up=0.903 down=0.465 mid=0.654 n_up=4567 n_dn=3091 miss_up=0.002 miss_dn=0.007
+reddit_comments_ext      data    h=13 z>2.5 L=52: all=0.783 big=0.791 up=0.972 down=0.425 mid=0.768 n_up=4124 n_dn=2678 miss_up=0.002 miss_dn=0.001
+reddit_comments_ext      P4s300  h=13 z>2.5 L=26: all=0.625 big=0.665 up=0.683 down=0.642 mid=0.616 n_up=2107 n_dn=1741 miss_up=0.001 miss_dn=0.012
+reddit_comments_ext      P4s300  h=13 z>2.5 L=52: all=0.596 big=0.639 up=0.655 down=0.619 mid=0.587 n_up=1817 n_dn=1482 miss_up=0.005 miss_dn=0.013
+reddit_comments_ext      data    h=13 z>4.0 L=26: all=0.696 big=0.789 up=0.962 down=0.346 mid=0.654 n_up=1250 n_dn=535 miss_up=0.002 miss_dn=0.027
+reddit_comments_ext      data    h=13 z>4.0 L=52: all=0.783 big=0.810 up=0.995 down=0.267 mid=0.768 n_up=1166 n_dn=457 miss_up=0.002 miss_dn=0.004
+reddit_comments_ext      P4s300  h=13 z>4.0 L=26: all=0.625 big=0.755 up=0.742 down=0.775 mid=0.616 n_up=119 n_dn=75 miss_up=0.000 miss_dn=0.026
+reddit_comments_ext      P4s300  h=13 z>4.0 L=52: all=0.596 big=0.756 up=0.753 down=0.759 mid=0.587 n_up=105 n_dn=68 miss_up=0.000 miss_dn=0.000
+reddit_comments_ext      data    h= 4 z>3.0 L=26: all=0.607 big=0.636 up=0.874 down=0.267 mid=0.596 n_up=7518 n_dn=5253 miss_up=0.005 miss_dn=0.014
+reddit_comments_ext      data    h= 4 z>3.0 L=52: all=0.650 big=0.668 up=0.968 down=0.175 mid=0.639 n_up=6863 n_dn=4625 miss_up=0.002 miss_dn=0.007
+reddit_comments_ext      P4s300  h= 4 z>3.0 L=26: all=0.574 big=0.609 up=0.605 down=0.613 mid=0.566 n_up=2761 n_dn=2135 miss_up=0.005 miss_dn=0.008
+reddit_comments_ext      P4s300  h= 4 z>3.0 L=52: all=0.552 big=0.601 up=0.592 down=0.613 mid=0.544 n_up=2406 n_dn=1813 miss_up=0.003 miss_dn=0.005
+reddit_comments_ext      data    h=26 z>3.0 L=26: all=0.733 big=0.815 up=0.941 down=0.486 mid=0.680 n_up=1849 n_dn=882 miss_up=0.001 miss_dn=0.010
+reddit_comments_ext      data    h=26 z>3.0 L=52: all=0.856 big=0.848 up=0.978 down=0.439 mid=0.861 n_up=1737 n_dn=775 miss_up=0.001 miss_dn=0.003
+reddit_comments_ext      P4s300  h=26 z>3.0 L=26: all=0.670 big=0.724 up=0.738 down=0.706 mid=0.653 n_up=498 n_dn=416 miss_up=0.006 miss_dn=0.012
+reddit_comments_ext      P4s300  h=26 z>3.0 L=52: all=0.634 big=0.701 up=0.733 down=0.658 mid=0.619 n_up=431 n_dn=352 miss_up=0.002 miss_dn=0.003
+reddit_submissions_long  data    h=13 z>3.0 L=26: all=0.735 big=0.707 up=0.989 down=0.190 mid=0.757 n_up=1405 n_dn=721 miss_up=0.001 miss_dn=0.007
+reddit_submissions_long  data    h=13 z>3.0 L=52: all=0.849 big=0.763 up=1.035 down=0.181 mid=0.969 n_up=1237 n_dn=589 miss_up=0.001 miss_dn=0.000
+reddit_submissions_long  P4s300  h=13 z>3.0 L=26: all=0.667 big=0.739 up=0.779 down=0.682 mid=0.649 n_up=457 n_dn=318 miss_up=0.002 miss_dn=0.000
+reddit_submissions_long  P4s300  h=13 z>3.0 L=52: all=0.647 big=0.745 up=0.813 down=0.647 mid=0.632 n_up=411 n_dn=270 miss_up=0.002 miss_dn=0.000
+reddit_submissions_long  data    h=13 z>2.5 L=26: all=0.735 big=0.711 up=0.974 down=0.248 mid=0.757 n_up=2173 n_dn=1430 miss_up=0.001 miss_dn=0.004
+reddit_submissions_long  data    h=13 z>2.5 L=52: all=0.849 big=0.776 up=1.033 down=0.256 mid=0.969 n_up=1858 n_dn=1188 miss_up=0.002 miss_dn=0.002
+reddit_submissions_long  P4s300  h=13 z>2.5 L=26: all=0.667 big=0.718 up=0.753 down=0.671 mid=0.649 n_up=1035 n_dn=799 miss_up=0.002 miss_dn=0.000
+reddit_submissions_long  P4s300  h=13 z>2.5 L=52: all=0.647 big=0.713 up=0.774 down=0.633 mid=0.632 n_up=915 n_dn=689 miss_up=0.001 miss_dn=0.001
+reddit_submissions_long  data    h=13 z>4.0 L=26: all=0.735 big=0.692 up=1.000 down=0.130 mid=0.757 n_up=741 n_dn=301 miss_up=0.001 miss_dn=0.007
+reddit_submissions_long  data    h=13 z>4.0 L=52: all=0.849 big=0.749 up=1.045 down=0.115 mid=0.969 n_up=663 n_dn=237 miss_up=0.000 miss_dn=0.000
+reddit_submissions_long  P4s300  h=13 z>4.0 L=26: all=0.667 big=0.832 up=0.820 down=0.856 mid=0.649 n_up=89 n_dn=45 miss_up=0.000 miss_dn=0.000
+reddit_submissions_long  P4s300  h=13 z>4.0 L=52: all=0.647 big=0.856 up=0.859 down=0.849 mid=0.632 n_up=83 n_dn=34 miss_up=0.000 miss_dn=0.000
+reddit_submissions_long  data    h= 4 z>3.0 L=26: all=0.643 big=0.614 up=0.994 down=0.086 mid=0.695 n_up=3792 n_dn=2506 miss_up=0.001 miss_dn=0.004
+reddit_submissions_long  data    h= 4 z>3.0 L=52: all=0.713 big=0.660 up=1.092 down=0.022 mid=0.790 n_up=3279 n_dn=2046 miss_up=0.002 miss_dn=0.003
+reddit_submissions_long  P4s300  h= 4 z>3.0 L=26: all=0.593 big=0.649 up=0.695 down=0.589 mid=0.586 n_up=1663 n_dn=1233 miss_up=0.002 miss_dn=0.001
+reddit_submissions_long  P4s300  h= 4 z>3.0 L=52: all=0.574 big=0.640 up=0.707 down=0.552 mid=0.565 n_up=1438 n_dn=1031 miss_up=0.001 miss_dn=0.002
+reddit_submissions_long  data    h=26 z>3.0 L=26: all=0.810 big=0.785 up=0.994 down=0.268 mid=0.820 n_up=838 n_dn=448 miss_up=0.001 miss_dn=0.007
+reddit_submissions_long  data    h=26 z>3.0 L=52: all=0.949 big=0.858 up=1.042 down=0.297 mid=1.047 n_up=774 n_dn=396 miss_up=0.003 miss_dn=0.000
+reddit_submissions_long  P4s300  h=26 z>3.0 L=26: all=0.723 big=0.814 up=0.867 down=0.733 mid=0.705 n_up=255 n_dn=187 miss_up=0.000 miss_dn=0.000
+reddit_submissions_long  P4s300  h=26 z>3.0 L=52: all=0.694 big=0.809 up=0.884 down=0.686 mid=0.666 n_up=230 n_dn=156 miss_up=0.004 miss_dn=0.000

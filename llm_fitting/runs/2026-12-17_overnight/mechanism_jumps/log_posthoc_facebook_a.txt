@@ -1,0 +1,25 @@
+waiting for a heavy-job slot; held by:
+  pid 92046 since 2026-12-17 20:55:54 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_submissions_long --tag RS
+  pid 92036 since 2026-12-17 20:55:24 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_comments_ext --tag RC
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 91824 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_submissions_long
+[facebook_a     9.8s] fit done; data S4 {'13|lag1': -0.3556685555915938, '13|lag2': 0.0043879223813454715, '26|lag1': -0.277203392646512, '26|lag2': -0.013857696159219272}; data S5 {'26': {'slope_all': 0.6536630816077272, 'slope_big': 0.6875868461284271, 'ratio': 1.0518979356112053, 'slope_big_up': 0.7787864720656739, 'slope_big_down': 0.5391336835372943, 'slope_mid': 0.6493819668588305, 'n_big': 331, 'n_up': 184, 'n_down': 147, 'n_all': 13781, 'miss_frac_up': 0.0, 'miss_frac_down': 0.006756756756756757}, '52': {'slope_all': 0.7091803093333712, 'slope_big': 0.6914472256887306, 'ratio': 0.9749949576838792, 'slope_big_up': 0.8420826140647635, 'slope_big_down': 0.39724256376516054, 'slope_mid': 0.7027880120665079, 'n_big': 173, 'n_up': 106, 'n_down': 67, 'n_all': 6842, 'miss_frac_up': 0.009345794392523364, 'miss_frac_down': 0.014705882352941176}}
+[facebook_a    10.8s]   cal J lam=0.000625: 0.4928 (target 0.5511)
+[facebook_a    11.8s]   cal J lam=0.000313: 0.4673 (target 0.5511)
+[facebook_a    12.9s]   cal J lam=0.000156: 0.5026 (target 0.5511)
+[facebook_a    13.9s]   cal H s_L=3.50: 0.7303 (target 0.5511)
+[facebook_a    14.9s]   cal H s_L=4.00: 0.7659 (target 0.5511)
+[facebook_a    15.8s]   cal H s_L=5.00: 0.8018 (target 0.5511)
+[facebook_a    15.8s] extended calibration: lambda**=0.000156 (unreachable_grid_end); s_L**=2.235 (ok)
+[facebook_a    27.1s]   eval P4: P0(13)=1.340 S1(13)=1.238 S3(13)=0.188 S3s(26)=nan S4(13|lag2)=-0.022 S5(52) ratio=1.151
+[facebook_a    39.2s]   eval Jstar: P0(13)=1.535 S1(13)=1.511 S3(13)=0.190 S3s(26)=nan S4(13|lag2)=-0.018 S5(52) ratio=1.331
+[facebook_a    51.3s]   eval W0: P0(13)=1.277 S1(13)=1.157 S3(13)=0.195 S3s(26)=nan S4(13|lag2)=-0.018 S5(52) ratio=1.079
+[facebook_a    62.9s]   eval Hstar: P0(13)=1.535 S1(13)=1.160 S3(13)=0.335 S3s(26)=nan S4(13|lag2)=-0.010 S5(52) ratio=1.117
+[facebook_a    75.3s]   eval A3: P0(13)=1.285 S1(13)=1.167 S3(13)=0.188 S3s(26)=nan S4(13|lag2)=-0.020 S5(52) ratio=1.026
+[facebook_a    89.6s]   eval Hc: P0(13)=1.443 S1(13)=1.154 S3(13)=0.321 S3s(26)=nan S4(13|lag2)=-0.015 S5(52) ratio=1.070
+[facebook_a   103.9s]   eval P4c: P0(13)=1.422 S1(13)=1.250 S3(13)=0.240 S3s(26)=nan S4(13|lag2)=-0.020 S5(52) ratio=1.144
+[facebook_a   116.0s]   eval P4v: P0(13)=1.489 S1(13)=1.189 S3(13)=0.305 S3s(26)=nan S4(13|lag2)=-0.019 S5(52) ratio=1.151
+[facebook_a   126.5s]   ident Hc: gap_share median=0.464 active 5/5
+[facebook_a   136.9s]   ident P4c: gap_share median=0.244 active 3/5
+[facebook_a   149.0s]   ident P4v: gap_share median=0.452 active 5/5
+[facebook_a   149.0s] saved posthoc_facebook_a.json

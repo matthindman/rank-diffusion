@@ -1,0 +1,17 @@
+[reddit_comments_ext     0.4s] data h=1: RJ pooled -0.058 median -0.072; big>4sig 0.080 (up 0.051 down 0.029); signed +0.037
+[reddit_comments_ext     0.4s] data h=4: RJ pooled -0.024 median -0.054; big>4sig 0.077 (up 0.051 down 0.026); signed +0.039
+[reddit_comments_ext     0.4s] data h=13: RJ pooled -0.004 median -0.042; big>4sig 0.045 (up 0.035 down 0.010); signed +0.049
+[reddit_comments_ext    51.8s] fit done
+[reddit_comments_ext    56.8s]   cal SV s_a=0.0: 0.1680 (target 0.7524)
+[reddit_comments_ext    62.0s]   cal SV s_a=1.0: 0.2294 (target 0.7524)
+[reddit_comments_ext    67.5s]   cal SV s_a=2.0: 0.3713 (target 0.7524)
+[reddit_comments_ext    72.9s]   cal SV s_a=3.0: 0.4758 (target 0.7524)
+[reddit_comments_ext    78.0s]   cal SV s_a=4.0: 0.4831 (target 0.7524)
+[reddit_comments_ext    78.0s] SV s_a*=4.000 (unreachable_grid_end)
+[reddit_comments_ext    91.1s]   P4: RJ_median(h=4) -0.038 big>4sig 0.006 signed +0.010
+[reddit_comments_ext   104.2s]   Jstar: RJ_median(h=4) -0.042 big>4sig 0.055 signed +0.037
+[reddit_comments_ext   117.5s]   W0: RJ_median(h=4) -0.050 big>4sig 0.002 signed +0.003
+[reddit_comments_ext   129.8s]   Hstar: RJ_median(h=4) -0.059 big>4sig 0.002 signed +0.015
+[reddit_comments_ext   142.7s]   P4v: RJ_median(h=4) -0.046 big>4sig 0.004 signed +0.016
+[reddit_comments_ext   200.7s]   SV: RJ_median(h=4) -0.061 big>4sig 0.036 signed +0.030
+[reddit_comments_ext   200.7s] saved

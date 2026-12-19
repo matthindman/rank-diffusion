@@ -1,0 +1,25 @@
+[instagram_hm     4.1s] data stats done; target mean log P0(13..52) = 0.5614
+[instagram_hm    29.4s] fits done: P4 sigma_L0=0.0200 jump_c=0.2495 gap_share(data)=0.977 planted share=0.926; max |diff vs Suite A| P4=0.00e+00
+[instagram_hm    31.3s]   cal H s_L=0.00: 0.3442 (target 0.5614)
+[instagram_hm    33.2s]   cal H s_L=0.50: 0.3451 (target 0.5614)
+[instagram_hm    35.1s]   cal H s_L=1.00: 0.3514 (target 0.5614)
+[instagram_hm    37.0s]   cal H s_L=1.50: 0.3640 (target 0.5614)
+[instagram_hm    38.9s]   cal H s_L=2.00: 0.3826 (target 0.5614)
+[instagram_hm    40.7s]   cal H s_L=2.50: 0.3994 (target 0.5614)
+[instagram_hm    42.5s]   cal H s_L=3.00: 0.4131 (target 0.5614)
+[instagram_hm    44.4s]   cal J lam=0.02000: 0.3577 (target 0.5614)
+[instagram_hm    46.2s]   cal J lam=0.01000: 0.3618 (target 0.5614)
+[instagram_hm    48.0s]   cal J lam=0.00500: 0.3850 (target 0.5614)
+[instagram_hm    49.7s]   cal J lam=0.00250: 0.4075 (target 0.5614)
+[instagram_hm    51.5s]   cal J lam=0.00125: 0.4340 (target 0.5614)
+[instagram_hm    51.5s] calibrated: s_L*=3.000 (unreachable_grid_end); lambda*=0.00125 (unreachable_grid_end)
+[instagram_hm    64.7s]   eval P4: P0(13)=1.439 S1(13)=1.349 S2(13)=2.064 S3(13)=nan
+[instagram_hm    77.2s]   eval Jstar: P0(13)=1.538 S1(13)=1.507 S2(13)=2.070 S3(13)=nan
+[instagram_hm    90.0s]   eval W0: P0(13)=1.426 S1(13)=1.323 S2(13)=2.060 S3(13)=nan
+[instagram_hm   102.1s]   eval Hstar: P0(13)=1.494 S1(13)=1.316 S2(13)=2.058 S3(13)=nan
+[instagram_hm   114.8s]   eval A3: P0(13)=1.441 S1(13)=1.314 S2(13)=2.060 S3(13)=nan
+[instagram_hm   123.7s]   ident P4: gap_share median=0.504 active 4/5 lam_c median=0.00169 (planted lam_c 0.00499)
+[instagram_hm   132.5s]   ident Jstar: gap_share median=0.359 active 4/5 lam_c median=0.00435 (planted lam_c 0.00499)
+[instagram_hm   141.5s]   ident W0: gap_share median=0.262 active 3/5 lam_c median=0.00118 (planted lam_c 0.00000)
+[instagram_hm   150.4s]   ident Hstar: gap_share median=0.665 active 5/5 lam_c median=0.00606 (planted lam_c 0.00000)
+[instagram_hm   150.4s] saved results_instagram_hm.json

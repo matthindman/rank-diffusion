@@ -1,0 +1,36 @@
+waiting for a heavy-job slot; held by:
+  pid 92046 since 2026-12-17 20:55:54 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_submissions_long --tag RS
+  pid 92036 since 2026-12-17 20:55:24 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_comments_ext --tag RC
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 92754 since 2026-12-17 21:03:19 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/mechanism_jumps :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u run_posthoc.py facebook_a
+  facebook_a o4 (T0=59) h=1: n*=193 MAE=0.5033 CRPS=0.3670 (constant scale 0.3805, +3.7%) [17s]
+    level_rank: loc MAE +2.2% / loc CRPS +2.0% / scale CRPS +0.2%; recent_changes: loc MAE +29.8% / loc CRPS +30.4% / scale CRPS +1.7%; local_volatility: loc MAE +0.4% / loc CRPS +0.4% / scale CRPS +3.1%; presence_history: loc MAE +0.4% / loc CRPS +0.3% / scale CRPS +0.2%
+  facebook_a o4 (T0=59) h=4: n*=253 MAE=0.5912 CRPS=0.4323 (constant scale 0.4453, +3.0%) [17s]
+    level_rank: loc MAE +3.6% / loc CRPS +3.5% / scale CRPS +0.2%; recent_changes: loc MAE +31.0% / loc CRPS +31.3% / scale CRPS +1.7%; local_volatility: loc MAE +0.1% / loc CRPS +0.1% / scale CRPS +2.5%; presence_history: loc MAE +0.7% / loc CRPS +0.7% / scale CRPS +0.1%
+  facebook_a o4 (T0=59) h=13: n*=681 MAE=0.6835 CRPS=0.5005 (constant scale 0.5130, +2.5%) [18s]
+    level_rank: loc MAE +11.5% / loc CRPS +11.4% / scale CRPS +0.4%; recent_changes: loc MAE +22.4% / loc CRPS +22.1% / scale CRPS +1.3%; local_volatility: loc MAE +0.5% / loc CRPS +0.4% / scale CRPS +2.1%; presence_history: loc MAE +1.1% / loc CRPS +1.0% / scale CRPS +0.1%
+  facebook_a o4 (T0=59) h=26: n*=844 MAE=0.7590 CRPS=0.5567 (constant scale 0.5663, +1.7%) [20s]
+    level_rank: loc MAE +17.2% / loc CRPS +17.5% / scale CRPS +0.4%; recent_changes: loc MAE +13.9% / loc CRPS +13.4% / scale CRPS +1.1%; local_volatility: loc MAE +0.6% / loc CRPS +0.5% / scale CRPS +1.4%; presence_history: loc MAE +1.2% / loc CRPS +1.1% / scale CRPS +0.1%
+  instagram_hm o4 (T0=38) h=1: n*=874 MAE=0.7132 CRPS=0.5188 (constant scale 0.5295, +2.1%) [19s]
+    level_rank: loc MAE +9.0% / loc CRPS +8.6% / scale CRPS +0.1%; recent_changes: loc MAE +33.5% / loc CRPS +34.6% / scale CRPS +1.0%; local_volatility: loc MAE +0.3% / loc CRPS +0.3% / scale CRPS +1.7%; presence_history: loc MAE +1.3% / loc CRPS +1.4% / scale CRPS +0.2%
+  instagram_hm o4 (T0=38) h=4: n*=592 MAE=0.7473 CRPS=0.5443 (constant scale 0.5535, +1.7%) [20s]
+    level_rank: loc MAE +13.1% / loc CRPS +12.6% / scale CRPS +0.2%; recent_changes: loc MAE +30.3% / loc CRPS +30.7% / scale CRPS +0.7%; local_volatility: loc MAE +0.1% / loc CRPS +0.1% / scale CRPS +1.5%; presence_history: loc MAE +1.3% / loc CRPS +1.4% / scale CRPS +0.1%
+  instagram_hm o4 (T0=38) h=13: n*=805 MAE=0.8070 CRPS=0.5904 (constant scale 0.5975, +1.2%) [20s]
+    level_rank: loc MAE +24.3% / loc CRPS +25.1% / scale CRPS +0.1%; recent_changes: loc MAE +21.8% / loc CRPS +21.4% / scale CRPS +0.8%; local_volatility: loc MAE +0.2% / loc CRPS +0.1% / scale CRPS +1.0%; presence_history: loc MAE +2.6% / loc CRPS +2.6% / scale CRPS +0.1%
+  reddit_comments_ext o4 (T0=160) h=1: n*=143 MAE=0.5127 CRPS=0.3678 (constant scale 0.3866, +5.1%) [17s]
+    level_rank: loc MAE +2.3% / loc CRPS +2.4% / scale CRPS +0.3%; recent_changes: loc MAE +34.7% / loc CRPS +36.6% / scale CRPS +1.1%; local_volatility: loc MAE +1.0% / loc CRPS +1.0% / scale CRPS +5.5%; presence_history: loc MAE +1.0% / loc CRPS +1.1% / scale CRPS +0.2%
+  reddit_comments_ext o4 (T0=160) h=4: n*=392 MAE=0.5770 CRPS=0.4154 (constant scale 0.4323, +4.1%) [19s]
+    level_rank: loc MAE +3.5% / loc CRPS +3.6% / scale CRPS +0.3%; recent_changes: loc MAE +32.4% / loc CRPS +33.9% / scale CRPS +1.0%; local_volatility: loc MAE +1.0% / loc CRPS +1.1% / scale CRPS +4.1%; presence_history: loc MAE +0.9% / loc CRPS +1.0% / scale CRPS +0.4%
+  reddit_comments_ext o4 (T0=160) h=13: n*=886 MAE=0.6854 CRPS=0.4936 (constant scale 0.5083, +3.0%) [22s]
+    level_rank: loc MAE +8.3% / loc CRPS +9.2% / scale CRPS +0.4%; recent_changes: loc MAE +24.3% / loc CRPS +25.1% / scale CRPS +1.1%; local_volatility: loc MAE +1.6% / loc CRPS +1.9% / scale CRPS +2.5%; presence_history: loc MAE +2.2% / loc CRPS +2.6% / scale CRPS +0.7%
+  reddit_comments_ext o4 (T0=160) h=52: n*=987 MAE=0.9169 CRPS=0.6629 (constant scale 0.6753, +1.9%) [22s]
+    level_rank: loc MAE +24.1% / loc CRPS +26.1% / scale CRPS +0.9%; recent_changes: loc MAE +9.7% / loc CRPS +9.4% / scale CRPS +0.9%; local_volatility: loc MAE +2.3% / loc CRPS +2.5% / scale CRPS +1.4%; presence_history: loc MAE +6.7% / loc CRPS +7.3% / scale CRPS +1.3%
+  reddit_submissions_long o4 (T0=159) h=1: n*=221 MAE=0.2954 CRPS=0.2171 (constant scale 0.2296, +5.8%) [17s]
+    level_rank: loc MAE +1.8% / loc CRPS +1.8% / scale CRPS +0.1%; recent_changes: loc MAE +37.5% / loc CRPS +39.6% / scale CRPS +2.0%; local_volatility: loc MAE +1.8% / loc CRPS +1.6% / scale CRPS +6.1%; presence_history: loc MAE +0.1% / loc CRPS +0.1% / scale CRPS +0.0%
+  reddit_submissions_long o4 (T0=159) h=4: n*=565 MAE=0.3421 CRPS=0.2531 (constant scale 0.2634, +4.1%) [18s]
+    level_rank: loc MAE +3.3% / loc CRPS +3.6% / scale CRPS +0.1%; recent_changes: loc MAE +35.3% / loc CRPS +36.7% / scale CRPS +1.8%; local_volatility: loc MAE +0.9% / loc CRPS +0.8% / scale CRPS +3.7%; presence_history: loc MAE +0.2% / loc CRPS +0.1% / scale CRPS +0.1%
+  reddit_submissions_long o4 (T0=159) h=13: n*=1000 MAE=0.4224 CRPS=0.3108 (constant scale 0.3196, +2.8%) [22s]
+    level_rank: loc MAE +6.2% / loc CRPS +7.3% / scale CRPS +0.2%; recent_changes: loc MAE +24.2% / loc CRPS +24.7% / scale CRPS +1.4%; local_volatility: loc MAE +1.7% / loc CRPS +2.0% / scale CRPS +2.8%; presence_history: loc MAE +0.3% / loc CRPS +0.3% / scale CRPS +0.1%
+  reddit_submissions_long o4 (T0=159) h=52: n*=982 MAE=0.5965 CRPS=0.4388 (constant scale 0.4441, +1.2%) [23s]
+    level_rank: loc MAE +13.6% / loc CRPS +15.2% / scale CRPS +0.1%; recent_changes: loc MAE +9.0% / loc CRPS +8.6% / scale CRPS +0.9%; local_volatility: loc MAE +1.6% / loc CRPS +1.7% / scale CRPS +1.2%; presence_history: loc MAE +1.3% / loc CRPS +1.3% / scale CRPS +0.1%
+saved gbm_importance_o-1.json

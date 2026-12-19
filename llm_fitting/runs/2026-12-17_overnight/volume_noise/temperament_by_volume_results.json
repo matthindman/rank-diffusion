@@ -1,0 +1,74 @@
+{
+ "facebook_a": {
+  "volatility": {
+   "q_ratio": 1.1958015556530601,
+   "D1_ratio": 3.3195775104911522,
+   "n_cells": 6
+  },
+  "volume": {
+   "q_ratio": 1.1507150546680018,
+   "D1_ratio": 2.0064740490104276,
+   "n_cells": 6
+  },
+  "volatility_net_of_volume": {
+   "q_ratio": 1.2520344400806642,
+   "D1_ratio": 2.8435107262394026,
+   "n_cells": 6
+  },
+  "phi": 0.84
+ },
+ "reddit_submissions_long": {
+  "volatility": {
+   "q_ratio": 0.702132249492855,
+   "D1_ratio": 2.8453791806656072,
+   "n_cells": 6
+  },
+  "volume": {
+   "q_ratio": 0.8210274539583355,
+   "D1_ratio": 1.9945136530719172,
+   "n_cells": 6
+  },
+  "volatility_net_of_volume": {
+   "q_ratio": 0.9699569833597248,
+   "D1_ratio": 2.4183630793040662,
+   "n_cells": 6
+  },
+  "phi": 0.93
+ },
+ "reddit_comments_ext": {
+  "volatility": {
+   "q_ratio": 0.5782415031618345,
+   "D1_ratio": 3.8543559460816734,
+   "n_cells": 6
+  },
+  "volume": {
+   "q_ratio": 0.7370238675099848,
+   "D1_ratio": 1.85666026018932,
+   "n_cells": 6
+  },
+  "volatility_net_of_volume": {
+   "q_ratio": 1.1019471477939293,
+   "D1_ratio": 3.3765836781975933,
+   "n_cells": 6
+  },
+  "phi": 0.93
+ },
+ "hacker_news_domains": {
+  "volatility": {
+   "q_ratio": 1.0547162759423405,
+   "D1_ratio": 1.9100898463816842,
+   "n_cells": 6
+  },
+  "volume": {
+   "q_ratio": 1.028244055592719,
+   "D1_ratio": 1.5576188911748798,
+   "n_cells": 6
+  },
+  "volatility_net_of_volume": {
+   "q_ratio": 0.9402671714611736,
+   "D1_ratio": 1.4433749678837045,
+   "n_cells": 6
+  },
+  "phi": 0.35
+ }
+}

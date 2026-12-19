@@ -1,0 +1,14 @@
+[instagram_hm    22.2s] t0=13 L=13 data FULL: up 0.860 (n 309, miss 0.034) down 0.232 (n 234, miss 0.064) mid 0.581 | PRE: up 0.858 (n 295, miss 0.054) down 0.299 (n 223, miss 0.122) mid 0.561
+[instagram_hm    22.7s]   P4 seed 300: FULL: up 0.561 (n 155, miss 0.019) down 0.630 (n 154, miss 0.049) mid 0.593 | PRE: up 0.558 (n 161, miss 0.030) down 0.624 (n 138, miss 0.092) mid 0.601
+[instagram_hm    23.2s]   P4 seed 301: FULL: up 0.668 (n 138, miss 0.028) down 0.571 (n 133, miss 0.015) mid 0.592 | PRE: up 0.692 (n 143, miss 0.027) down 0.586 (n 160, miss 0.070) mid 0.585
+[instagram_hm    23.6s]   P4 seed 302: FULL: up 0.601 (n 147, miss 0.013) down 0.615 (n 131, miss 0.058) mid 0.562 | PRE: up 0.591 (n 141, miss 0.047) down 0.623 (n 124, miss 0.068) mid 0.568
+[instagram_hm    24.0s]   Jstar seed 300: FULL: up 0.727 (n 204, miss 0.019) down 0.631 (n 190, miss 0.050) mid 0.584 | PRE: up 0.640 (n 166, miss 0.035) down 0.646 (n 171, miss 0.034) mid 0.584
+[instagram_hm    24.5s]   Jstar seed 301: FULL: up 0.707 (n 187, miss 0.016) down 0.623 (n 131, miss 0.071) mid 0.578 | PRE: up 0.567 (n 155, miss 0.037) down 0.560 (n 121, miss 0.083) mid 0.580
+[instagram_hm    24.9s]   Jstar seed 302: FULL: up 0.774 (n 204, miss 0.064) down 0.604 (n 129, miss 0.072) mid 0.573 | PRE: up 0.679 (n 163, miss 0.069) down 0.661 (n 115, miss 0.042) mid 0.576
+[instagram_hm    25.4s]   Hstar seed 300: FULL: up 0.587 (n 152, miss 0.067) down 0.578 (n 154, miss 0.078) mid 0.571 | PRE: up 0.575 (n 163, miss 0.063) down 0.595 (n 136, miss 0.075) mid 0.570
+[instagram_hm    25.8s]   Hstar seed 301: FULL: up 0.620 (n 135, miss 0.043) down 0.633 (n 164, miss 0.057) mid 0.585 | PRE: up 0.623 (n 159, miss 0.054) down 0.611 (n 165, miss 0.052) mid 0.583
+[instagram_hm    26.3s]   Hstar seed 302: FULL: up 0.672 (n 144, miss 0.046) down 0.611 (n 154, miss 0.061) mid 0.578 | PRE: up 0.627 (n 148, miss 0.045) down 0.551 (n 131, miss 0.071) mid 0.581
+[instagram_hm    26.7s]   SV seed 300: FULL: up 0.641 (n 171, miss 0.066) down 0.680 (n 161, miss 0.064) mid 0.565 | PRE: up 0.612 (n 168, miss 0.061) down 0.711 (n 132, miss 0.083) mid 0.563
+[instagram_hm    27.1s]   SV seed 301: FULL: up 0.661 (n 148, miss 0.063) down 0.647 (n 181, miss 0.042) mid 0.563 | PRE: up 0.627 (n 160, miss 0.059) down 0.653 (n 170, miss 0.061) mid 0.566
+[instagram_hm    27.6s]   SV seed 302: FULL: up 0.692 (n 150, miss 0.032) down 0.628 (n 157, miss 0.060) mid 0.568 | PRE: up 0.614 (n 160, miss 0.048) down 0.595 (n 149, miss 0.063) mid 0.572
+[instagram_hm    27.6s] saved

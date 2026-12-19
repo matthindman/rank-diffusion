@@ -1,0 +1,512 @@
+{
+ "gbm_version": "gbm_ls_v1",
+ "groups": {
+  "level_rank": [
+   "level_ff",
+   "log_rank_t",
+   "log_perm_rank_exp"
+  ],
+  "recent_changes": [
+   "chg_1",
+   "chg_2",
+   "chg_4",
+   "chg_13",
+   "dev_ewma_2",
+   "dev_ewma_4",
+   "dev_ewma_13",
+   "dev_ewma_26"
+  ],
+  "local_volatility": [
+   "mad1_13",
+   "mad1_52"
+  ],
+  "presence_history": [
+   "absent_t",
+   "pres_13",
+   "pres_52",
+   "run_present",
+   "n_obs"
+  ]
+ },
+ "n_rep": 3,
+ "panels": {
+  "facebook_a": {
+   "panel": "facebook_a",
+   "origin_index": 4,
+   "T0": 59,
+   "horizons": {
+    "1": {
+     "n_rows": 400000,
+     "n_late": 62136,
+     "n_star": 193,
+     "mae": 0.5033466909646935,
+     "crps": 0.3669880798999516,
+     "crps_constant_scale": 0.380466476027955,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 2.171329522161278,
+       "loc_crps_pct": 2.042048707022967,
+       "scale_crps_pct": 0.15419384490886387
+      },
+      "recent_changes": {
+       "loc_mae_pct": 29.754168127106812,
+       "loc_crps_pct": 30.371599392034085,
+       "scale_crps_pct": 1.6908188444463665
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.38393104310199283,
+       "loc_crps_pct": 0.3724222946338511,
+       "scale_crps_pct": 3.1482093940782057
+      },
+      "presence_history": {
+       "loc_mae_pct": 0.4307016281335836,
+       "loc_crps_pct": 0.34328922379543997,
+       "scale_crps_pct": 0.17892726237531573
+      }
+     }
+    },
+    "4": {
+     "n_rows": 400000,
+     "n_late": 65405,
+     "n_star": 253,
+     "mae": 0.5911908169821233,
+     "crps": 0.4322731162232285,
+     "crps_constant_scale": 0.44529348246658745,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 3.587664656632482,
+       "loc_crps_pct": 3.4512909481619882,
+       "scale_crps_pct": 0.19183376485681014
+      },
+      "recent_changes": {
+       "loc_mae_pct": 30.95106215380203,
+       "loc_crps_pct": 31.303580103645146,
+       "scale_crps_pct": 1.6703893818516786
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.1440264694119302,
+       "loc_crps_pct": 0.14548957583392627,
+       "scale_crps_pct": 2.4664613537725044
+      },
+      "presence_history": {
+       "loc_mae_pct": 0.7323574073430148,
+       "loc_crps_pct": 0.6842199735720991,
+       "scale_crps_pct": 0.11161102418485502
+      }
+     }
+    },
+    "13": {
+     "n_rows": 400000,
+     "n_late": 60920,
+     "n_star": 681,
+     "mae": 0.6834724717248654,
+     "crps": 0.5005325189113123,
+     "crps_constant_scale": 0.5130232174681808,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 11.52573641959909,
+       "loc_crps_pct": 11.406282728618267,
+       "scale_crps_pct": 0.37425595070426027
+      },
+      "recent_changes": {
+       "loc_mae_pct": 22.37627197796672,
+       "loc_crps_pct": 22.052072459124286,
+       "scale_crps_pct": 1.277501465396008
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.4715510403327355,
+       "loc_crps_pct": 0.4474505351863692,
+       "scale_crps_pct": 2.0938434936749757
+      },
+      "presence_history": {
+       "loc_mae_pct": 1.130832467015641,
+       "loc_crps_pct": 1.0291590617005413,
+       "scale_crps_pct": 0.0830151901730332
+      }
+     }
+    },
+    "26": {
+     "n_rows": 400000,
+     "n_late": 60644,
+     "n_star": 844,
+     "mae": 0.7589698069676041,
+     "crps": 0.5566967270178336,
+     "crps_constant_scale": 0.5662659840255411,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 17.156802366794224,
+       "loc_crps_pct": 17.546880941786004,
+       "scale_crps_pct": 0.36441372096169466
+      },
+      "recent_changes": {
+       "loc_mae_pct": 13.918001883776883,
+       "loc_crps_pct": 13.415853253189482,
+       "scale_crps_pct": 1.1037475739324536
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.5947706059678247,
+       "loc_crps_pct": 0.5287121438107598,
+       "scale_crps_pct": 1.407870253491052
+      },
+      "presence_history": {
+       "loc_mae_pct": 1.1805704306570275,
+       "loc_crps_pct": 1.0694320682099134,
+       "scale_crps_pct": 0.07175400321547452
+      }
+     }
+    }
+   }
+  },
+  "instagram_hm": {
+   "panel": "instagram_hm",
+   "origin_index": 4,
+   "T0": 38,
+   "horizons": {
+    "1": {
+     "n_rows": 400000,
+     "n_late": 66640,
+     "n_star": 874,
+     "mae": 0.7131962295611595,
+     "crps": 0.5187601095427233,
+     "crps_constant_scale": 0.5295414925972959,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 8.996079307998338,
+       "loc_crps_pct": 8.58918798266093,
+       "scale_crps_pct": 0.11607026499764812
+      },
+      "recent_changes": {
+       "loc_mae_pct": 33.53621114886692,
+       "loc_crps_pct": 34.60694087204157,
+       "scale_crps_pct": 0.9983935780471817
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.273373329827539,
+       "loc_crps_pct": 0.28318916183031057,
+       "scale_crps_pct": 1.7294852992699798
+      },
+      "presence_history": {
+       "loc_mae_pct": 1.3403629416493148,
+       "loc_crps_pct": 1.3607447085343898,
+       "scale_crps_pct": 0.16143739395781476
+      }
+     }
+    },
+    "4": {
+     "n_rows": 400000,
+     "n_late": 72554,
+     "n_star": 592,
+     "mae": 0.7473208411242644,
+     "crps": 0.5442753497288845,
+     "crps_constant_scale": 0.5534912360429045,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 13.113323992997737,
+       "loc_crps_pct": 12.577668394987574,
+       "scale_crps_pct": 0.16101682193829744
+      },
+      "recent_changes": {
+       "loc_mae_pct": 30.29949537685647,
+       "loc_crps_pct": 30.731661893375996,
+       "scale_crps_pct": 0.7300045734470547
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.10729762507014991,
+       "loc_crps_pct": 0.09559007062460324,
+       "scale_crps_pct": 1.521765910597806
+      },
+      "presence_history": {
+       "loc_mae_pct": 1.3337816449745228,
+       "loc_crps_pct": 1.3514159893033286,
+       "scale_crps_pct": 0.14407691710869275
+      }
+     }
+    },
+    "13": {
+     "n_rows": 400000,
+     "n_late": 66678,
+     "n_star": 805,
+     "mae": 0.8069956716404667,
+     "crps": 0.5903611720671579,
+     "crps_constant_scale": 0.5974830703153828,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 24.298001158396506,
+       "loc_crps_pct": 25.079057229785946,
+       "scale_crps_pct": 0.14258051339603448
+      },
+      "recent_changes": {
+       "loc_mae_pct": 21.830922821852244,
+       "loc_crps_pct": 21.401464969781358,
+       "scale_crps_pct": 0.7644430800087448
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.1731561222316058,
+       "loc_crps_pct": 0.1414994972088195,
+       "scale_crps_pct": 1.0475859429888512
+      },
+      "presence_history": {
+       "loc_mae_pct": 2.59223833514081,
+       "loc_crps_pct": 2.554504662032553,
+       "scale_crps_pct": 0.14162792396907706
+      }
+     }
+    }
+   }
+  },
+  "reddit_comments_ext": {
+   "panel": "reddit_comments_ext",
+   "origin_index": 4,
+   "T0": 160,
+   "horizons": {
+    "1": {
+     "n_rows": 400000,
+     "n_late": 71152,
+     "n_star": 143,
+     "mae": 0.5127488249943652,
+     "crps": 0.36780334911538987,
+     "crps_constant_scale": 0.3865617258202046,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 2.3078785272945095,
+       "loc_crps_pct": 2.363676673057296,
+       "scale_crps_pct": 0.28577111730187116
+      },
+      "recent_changes": {
+       "loc_mae_pct": 34.69842296807125,
+       "loc_crps_pct": 36.599939854830666,
+       "scale_crps_pct": 1.0852439040113324
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.9786526525470003,
+       "loc_crps_pct": 1.0151081994909525,
+       "scale_crps_pct": 5.547500983908702
+      },
+      "presence_history": {
+       "loc_mae_pct": 1.0268392934127484,
+       "loc_crps_pct": 1.0937008503248766,
+       "scale_crps_pct": 0.23209912744501213
+      }
+     }
+    },
+    "4": {
+     "n_rows": 400000,
+     "n_late": 72557,
+     "n_star": 392,
+     "mae": 0.5770490297025018,
+     "crps": 0.41540874624671914,
+     "crps_constant_scale": 0.4322537291789714,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 3.5070254650757477,
+       "loc_crps_pct": 3.648187237449763,
+       "scale_crps_pct": 0.2530807503835273
+      },
+      "recent_changes": {
+       "loc_mae_pct": 32.40356594888386,
+       "loc_crps_pct": 33.94089243688537,
+       "scale_crps_pct": 0.9802455234467876
+      },
+      "local_volatility": {
+       "loc_mae_pct": 1.048921111627364,
+       "loc_crps_pct": 1.143857926161414,
+       "scale_crps_pct": 4.147564061494348
+      },
+      "presence_history": {
+       "loc_mae_pct": 0.9384501172496336,
+       "loc_crps_pct": 0.967972769974255,
+       "scale_crps_pct": 0.3929168233455546
+      }
+     }
+    },
+    "13": {
+     "n_rows": 400000,
+     "n_late": 73773,
+     "n_star": 886,
+     "mae": 0.6854400159144342,
+     "crps": 0.49364957090288003,
+     "crps_constant_scale": 0.5082600484861898,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 8.292864849138596,
+       "loc_crps_pct": 9.159769457815317,
+       "scale_crps_pct": 0.3654089118591801
+      },
+      "recent_changes": {
+       "loc_mae_pct": 24.31684133341281,
+       "loc_crps_pct": 25.090784574864383,
+       "scale_crps_pct": 1.1262274993881194
+      },
+      "local_volatility": {
+       "loc_mae_pct": 1.5876523964532379,
+       "loc_crps_pct": 1.892155092707484,
+       "scale_crps_pct": 2.5464562509696322
+      },
+      "presence_history": {
+       "loc_mae_pct": 2.2299946508165953,
+       "loc_crps_pct": 2.5970813517243068,
+       "scale_crps_pct": 0.6739782484701887
+      }
+     }
+    },
+    "52": {
+     "n_rows": 400000,
+     "n_late": 72846,
+     "n_star": 987,
+     "mae": 0.9168768891778226,
+     "crps": 0.662900901326105,
+     "crps_constant_scale": 0.6752840203547104,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 24.06768177704764,
+       "loc_crps_pct": 26.11719233904795,
+       "scale_crps_pct": 0.8830133326358433
+      },
+      "recent_changes": {
+       "loc_mae_pct": 9.746606581693463,
+       "loc_crps_pct": 9.448184773110858,
+       "scale_crps_pct": 0.9074193911020695
+      },
+      "local_volatility": {
+       "loc_mae_pct": 2.2932988802893,
+       "loc_crps_pct": 2.5366177389187956,
+       "scale_crps_pct": 1.426182911094191
+      },
+      "presence_history": {
+       "loc_mae_pct": 6.729214732169439,
+       "loc_crps_pct": 7.328645034999038,
+       "scale_crps_pct": 1.316536129963579
+      }
+     }
+    }
+   }
+  },
+  "reddit_submissions_long": {
+   "panel": "reddit_submissions_long",
+   "origin_index": 4,
+   "T0": 159,
+   "horizons": {
+    "1": {
+     "n_rows": 400000,
+     "n_late": 61465,
+     "n_star": 221,
+     "mae": 0.29544335161209695,
+     "crps": 0.21710395445430247,
+     "crps_constant_scale": 0.22962207859466424,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 1.838784059434443,
+       "loc_crps_pct": 1.8490189198188023,
+       "scale_crps_pct": 0.10720518285707116
+      },
+      "recent_changes": {
+       "loc_mae_pct": 37.50902424734204,
+       "loc_crps_pct": 39.55622888927011,
+       "scale_crps_pct": 2.013857736386069
+      },
+      "local_volatility": {
+       "loc_mae_pct": 1.759168913421463,
+       "loc_crps_pct": 1.646188687266818,
+       "scale_crps_pct": 6.141639030427214
+      },
+      "presence_history": {
+       "loc_mae_pct": 0.06439758921331076,
+       "loc_crps_pct": 0.05242353414191247,
+       "scale_crps_pct": 0.03182220664815652
+      }
+     }
+    },
+    "4": {
+     "n_rows": 400000,
+     "n_late": 62540,
+     "n_star": 565,
+     "mae": 0.3421047818236894,
+     "crps": 0.2530759456392755,
+     "crps_constant_scale": 0.2633999594176465,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 3.3240252835570634,
+       "loc_crps_pct": 3.5985310510069524,
+       "scale_crps_pct": 0.14637579055774444
+      },
+      "recent_changes": {
+       "loc_mae_pct": 35.31011165683645,
+       "loc_crps_pct": 36.696091535817,
+       "scale_crps_pct": 1.8317091629240767
+      },
+      "local_volatility": {
+       "loc_mae_pct": 0.895656170922608,
+       "loc_crps_pct": 0.831263101120726,
+       "scale_crps_pct": 3.742141978956234
+      },
+      "presence_history": {
+       "loc_mae_pct": 0.15286575388707932,
+       "loc_crps_pct": 0.133747174984196,
+       "scale_crps_pct": 0.051548339408738965
+      }
+     }
+    },
+    "13": {
+     "n_rows": 400000,
+     "n_late": 61133,
+     "n_star": 1000,
+     "mae": 0.4224228766656208,
+     "crps": 0.31076276328540103,
+     "crps_constant_scale": 0.31958575698068165,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 6.221149089960181,
+       "loc_crps_pct": 7.3457205052880825,
+       "scale_crps_pct": 0.15057265493829972
+      },
+      "recent_changes": {
+       "loc_mae_pct": 24.156882567158856,
+       "loc_crps_pct": 24.726574252492636,
+       "scale_crps_pct": 1.3795205141576325
+      },
+      "local_volatility": {
+       "loc_mae_pct": 1.6732030850566642,
+       "loc_crps_pct": 1.9967727188480264,
+       "scale_crps_pct": 2.804780929718666
+      },
+      "presence_history": {
+       "loc_mae_pct": 0.3261602686938179,
+       "loc_crps_pct": 0.33362068776326387,
+       "scale_crps_pct": 0.09274379686938132
+      }
+     }
+    },
+    "52": {
+     "n_rows": 400000,
+     "n_late": 64257,
+     "n_star": 982,
+     "mae": 0.5964594893207283,
+     "crps": 0.43878553897958095,
+     "crps_constant_scale": 0.444063190217008,
+     "groups": {
+      "level_rank": {
+       "loc_mae_pct": 13.57108788553378,
+       "loc_crps_pct": 15.2383437382208,
+       "scale_crps_pct": 0.12143242763790263
+      },
+      "recent_changes": {
+       "loc_mae_pct": 8.971554494595328,
+       "loc_crps_pct": 8.594649247524522,
+       "scale_crps_pct": 0.8537868414021088
+      },
+      "local_volatility": {
+       "loc_mae_pct": 1.5510038681676208,
+       "loc_crps_pct": 1.6892439639092032,
+       "scale_crps_pct": 1.1565221143845308
+      },
+      "presence_history": {
+       "loc_mae_pct": 1.3201411961918514,
+       "loc_crps_pct": 1.2542177410153978,
+       "scale_crps_pct": 0.12498522561018799
+      }
+     }
+    }
+   }
+  }
+ }
+}

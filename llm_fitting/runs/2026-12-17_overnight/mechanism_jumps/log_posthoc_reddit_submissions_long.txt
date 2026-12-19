@@ -1,0 +1,25 @@
+waiting for a heavy-job slot; held by:
+  pid 92046 since 2026-12-17 20:55:54 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_submissions_long --tag RS
+  pid 92036 since 2026-12-17 20:55:24 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_comments_ext --tag RC
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 92754 since 2026-12-17 21:03:19 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/mechanism_jumps :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u run_posthoc.py facebook_a
+[reddit_submissions_long    19.7s] fit done; data S4 {'13|lag1': -0.25638772825671025, '13|lag2': -0.02186965092463815, '26|lag1': -0.19874310244303303, '26|lag2': 0.10912775236374252}; data S5 {'26': {'slope_all': 0.7346311310106711, 'slope_big': 0.7074891937486869, 'ratio': 0.9630536522123101, 'slope_big_up': 0.9887079593415616, 'slope_big_down': 0.189792153982793, 'slope_mid': 0.7573734685144192, 'n_big': 2126, 'n_up': 1405, 'n_down': 721, 'n_all': 69538, 'miss_frac_up': 0.0007112375533428165, 'miss_frac_down': 0.006887052341597796}, '52': {'slope_all': 0.8492101613665755, 'slope_big': 0.7634346257025849, 'ratio': 0.898993747877489, 'slope_big_up': 1.0350791176371437, 'slope_big_down': 0.18054100217249852, 'slope_mid': 0.9687743826887366, 'n_big': 1826, 'n_up': 1237, 'n_down': 589, 'n_all': 59554, 'miss_frac_up': 0.0008077544426494346, 'miss_frac_down': 0.0}}
+[reddit_submissions_long    23.3s]   cal J lam=0.000625: 0.4941 (target 1.0682)
+[reddit_submissions_long    27.1s]   cal J lam=0.000313: 0.5439 (target 1.0682)
+[reddit_submissions_long    30.9s]   cal J lam=0.000156: 0.5420 (target 1.0682)
+[reddit_submissions_long    34.3s]   cal H s_L=3.50: 0.7991 (target 1.0682)
+[reddit_submissions_long    37.6s]   cal H s_L=4.00: 0.8446 (target 1.0682)
+[reddit_submissions_long    40.8s]   cal H s_L=5.00: 0.8841 (target 1.0682)
+[reddit_submissions_long    40.8s] extended calibration: lambda**=0.000156 (unreachable_grid_end); s_L**=5.000 (unreachable_grid_end)
+[reddit_submissions_long   129.3s]   eval P4: P0(13)=1.346 S1(13)=1.163 S3(13)=0.350 S3s(26)=0.393 S4(13|lag2)=-0.050 S5(52) ratio=1.108
+[reddit_submissions_long   218.1s]   eval Jstar: P0(13)=1.565 S1(13)=1.409 S3(13)=0.306 S3s(26)=0.421 S4(13|lag2)=-0.045 S5(52) ratio=1.327
+[reddit_submissions_long   306.8s]   eval W0: P0(13)=1.261 S1(13)=1.083 S3(13)=0.367 S3s(26)=0.370 S4(13|lag2)=-0.050 S5(52) ratio=0.972
+[reddit_submissions_long   392.0s]   eval Hstar: P0(13)=1.809 S1(13)=1.091 S3(13)=0.632 S3s(26)=0.860 S4(13|lag2)=-0.045 S5(52) ratio=1.093
+[reddit_submissions_long   475.6s]   eval A3: P0(13)=1.268 S1(13)=1.091 S3(13)=0.372 S3s(26)=0.382 S4(13|lag2)=-0.047 S5(52) ratio=0.995
+[reddit_submissions_long   561.5s]   eval Hc: P0(13)=1.467 S1(13)=1.082 S3(13)=0.577 S3s(26)=0.687 S4(13|lag2)=-0.047 S5(52) ratio=1.000
+[reddit_submissions_long   653.5s]   eval P4c: P0(13)=1.460 S1(13)=1.188 S3(13)=0.449 S3s(26)=0.544 S4(13|lag2)=-0.050 S5(52) ratio=1.119
+[reddit_submissions_long   742.2s]   eval P4v: P0(13)=1.522 S1(13)=1.131 S3(13)=0.557 S3s(26)=0.688 S4(13|lag2)=-0.048 S5(52) ratio=1.098
+[reddit_submissions_long   770.7s]   ident Hc: gap_share median=0.108 active 0/5
+[reddit_submissions_long   800.7s]   ident P4c: gap_share median=0.029 active 0/5
+[reddit_submissions_long   831.9s]   ident P4v: gap_share median=0.075 active 0/5
+[reddit_submissions_long   831.9s] saved posthoc_reddit_submissions_long.json

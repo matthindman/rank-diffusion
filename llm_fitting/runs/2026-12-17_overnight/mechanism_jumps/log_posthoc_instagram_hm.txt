@@ -1,0 +1,25 @@
+waiting for a heavy-job slot; held by:
+  pid 92046 since 2026-12-17 20:55:54 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_submissions_long --tag RS
+  pid 92036 since 2026-12-17 20:55:24 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels reddit_comments_ext --tag RC
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 91824 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_submissions_long
+[instagram_hm    26.3s] fit done; data S4 {'13|lag1': -0.3895181010535753, '13|lag2': -0.003148431152034699}; data S5 {'26': {'slope_all': 0.6449490092352828, 'slope_big': 0.6682810902000074, 'ratio': 1.0361766288972045, 'slope_big_up': 0.880487834083671, 'slope_big_down': 0.20012772286842448, 'slope_mid': 0.6247408133047712, 'n_big': 224, 'n_up': 141, 'n_down': 83, 'n_all': 7637, 'miss_frac_up': 0.053691275167785234, 'miss_frac_down': 0.06741573033707865}}
+[instagram_hm    28.2s]   cal J lam=0.000625: 0.4553 (target 0.5614)
+[instagram_hm    30.1s]   cal J lam=0.000313: 0.4627 (target 0.5614)
+[instagram_hm    31.8s]   cal J lam=0.000156: 0.4815 (target 0.5614)
+[instagram_hm    33.6s]   cal H s_L=3.50: 0.4245 (target 0.5614)
+[instagram_hm    35.3s]   cal H s_L=4.00: 0.4331 (target 0.5614)
+[instagram_hm    36.9s]   cal H s_L=5.00: 0.4435 (target 0.5614)
+[instagram_hm    36.9s] extended calibration: lambda**=0.000156 (unreachable_grid_end); s_L**=5.000 (unreachable_grid_end)
+[instagram_hm    51.0s]   eval P4: P0(13)=1.439 S1(13)=1.349 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.037 S5(52) ratio=nan
+[instagram_hm    64.6s]   eval Jstar: P0(13)=1.538 S1(13)=1.507 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.034 S5(52) ratio=nan
+[instagram_hm    78.5s]   eval W0: P0(13)=1.426 S1(13)=1.323 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.032 S5(52) ratio=nan
+[instagram_hm    91.6s]   eval Hstar: P0(13)=1.494 S1(13)=1.316 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.027 S5(52) ratio=nan
+[instagram_hm   105.1s]   eval A3: P0(13)=1.441 S1(13)=1.314 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.030 S5(52) ratio=nan
+[instagram_hm   119.5s]   eval Hc: P0(13)=1.485 S1(13)=1.315 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.027 S5(52) ratio=nan
+[instagram_hm   133.8s]   eval P4c: P0(13)=1.444 S1(13)=1.352 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.040 S5(52) ratio=nan
+[instagram_hm   148.3s]   eval P4v: P0(13)=1.489 S1(13)=1.328 S3(13)=nan S3s(26)=nan S4(13|lag2)=-0.036 S5(52) ratio=nan
+[instagram_hm   158.2s]   ident Hc: gap_share median=0.643 active 4/5
+[instagram_hm   168.1s]   ident P4c: gap_share median=0.424 active 4/5
+[instagram_hm   177.9s]   ident P4v: gap_share median=0.515 active 5/5
+[instagram_hm   177.9s] saved posthoc_instagram_hm.json

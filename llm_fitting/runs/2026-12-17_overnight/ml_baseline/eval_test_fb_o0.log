@@ -1,0 +1,64 @@
+eval_gbm_dev: panels=['facebook_a'] gbm=gbm_ls_v1 out=eval_gbm_dev_test_fb_o0.json start=2026-12-17 20:52:10
+
+=== facebook_a: T=86 N=14000 K=3500 horizons=[1, 4, 13, 26] origins=[36, 42, 48, 53, 59] ===
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:972: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:973: RuntimeWarning: Mean of empty slice
+  m_all = np.nanmean(X, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: divide by zero encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: overflow encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: invalid value encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: divide by zero encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: overflow encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: invalid value encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1716: RuntimeWarning: Mean of empty slice
+  mean_X_i = np.nanmean(X_tr, axis=0)
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1674: RuntimeWarning: divide by zero encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1674: RuntimeWarning: overflow encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1674: RuntimeWarning: invalid value encountered in matmul
+  v_hat[valid] = np.exp(grid) @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1675: RuntimeWarning: divide by zero encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1675: RuntimeWarning: overflow encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1675: RuntimeWarning: invalid value encountered in matmul
+  mean_log = grid @ weights
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1676: RuntimeWarning: divide by zero encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1676: RuntimeWarning: overflow encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+/Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/common_rankdiff.py:1676: RuntimeWarning: invalid value encountered in matmul
+  post_sd[valid] = np.sqrt(np.maximum(0.0, (grid ** 2) @ weights - mean_log ** 2))
+  origin 0 (T0=36, cohort 3483) 86s [fit 4s, GBM 71s]: h=1: M0_R6=0.2827 P4_m3_9sc=0.2824 GBM=0.2720 NC_EMP=0.3280 | h=4: M0_R6=0.3587 P4_m3_9sc=0.3589 GBM=0.3512 NC_EMP=0.4103 | h=13: M0_R6=0.4877 P4_m3_9sc=0.4870 GBM=0.4866 NC_EMP=0.5533 | h=26: M0_R6=0.4905 P4_m3_9sc=0.4885 GBM=0.5060 NC_EMP=0.5537
+
+--- facebook_a: X-CRPS (all stratum), paired rel% with one-sided 90% bounds [LB, UB] over 1 origins ---
+  h= 1: M0_R6=0.2827/cov0.898 P4_m3_9sc=0.2824/cov0.896 GBM=0.2720/cov0.909 NC_EMP=0.3280/cov0.897
+        GBM_vs_P4_m3_9sc: -3.71% [+nan, +nan]; GBM_vs_M0_R6: -3.81% [+nan, +nan]; P4_m3_9sc_vs_M0_R6: -0.10% [+nan, +nan]; NC_EMP_vs_P4_m3_9sc: +16.12% [+nan, +nan]
+  h= 4: M0_R6=0.3587/cov0.891 P4_m3_9sc=0.3589/cov0.887 GBM=0.3512/cov0.896 NC_EMP=0.4103/cov0.892
+        GBM_vs_P4_m3_9sc: -2.13% [+nan, +nan]; GBM_vs_M0_R6: -2.10% [+nan, +nan]; P4_m3_9sc_vs_M0_R6: +0.03% [+nan, +nan]; NC_EMP_vs_P4_m3_9sc: +14.32% [+nan, +nan]
+  h=13: M0_R6=0.4877/cov0.885 P4_m3_9sc=0.4870/cov0.881 GBM=0.4866/cov0.887 NC_EMP=0.5533/cov0.872
+        GBM_vs_P4_m3_9sc: -0.08% [+nan, +nan]; GBM_vs_M0_R6: -0.22% [+nan, +nan]; P4_m3_9sc_vs_M0_R6: -0.14% [+nan, +nan]; NC_EMP_vs_P4_m3_9sc: +13.62% [+nan, +nan]
+  h=26: M0_R6=0.4905/cov0.924 P4_m3_9sc=0.4885/cov0.918 GBM=0.5060/cov0.913 NC_EMP=0.5537/cov0.903
+        GBM_vs_P4_m3_9sc: +3.57% [+nan, +nan]; GBM_vs_M0_R6: +3.16% [+nan, +nan]; P4_m3_9sc_vs_M0_R6: -0.40% [+nan, +nan]; NC_EMP_vs_P4_m3_9sc: +13.34% [+nan, +nan]
+  timing (s, mean per origin): fit_models=3.8, M0_R6=5.3, P4_m3_9sc=5.5, GBM=71.0, NC_EMP=0.0
+  [facebook_a done in 86s; saved eval_gbm_dev_test_fb_o0.json]
+
+Done in 86s at 2026-12-17 20:53:35

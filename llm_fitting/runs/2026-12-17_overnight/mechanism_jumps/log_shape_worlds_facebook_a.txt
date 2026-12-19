@@ -1,0 +1,7 @@
+[facebook_a     9.4s] fit done
+[facebook_a    11.9s]   P4: weekly h13 z-up 0.760 z-down 0.560; event up kept>=half@52 nan
+[facebook_a    14.4s]   Jstar: weekly h13 z-up 0.899 z-down 0.588; event up kept>=half@52 0.83
+[facebook_a    16.9s]   W0: weekly h13 z-up 0.778 z-down 0.610; event up kept>=half@52 nan
+[facebook_a    19.4s]   Hstar: weekly h13 z-up 0.949 z-down 0.574; event up kept>=half@52 nan
+[facebook_a    21.9s]   P4v: weekly h13 z-up 0.790 z-down 0.514; event up kept>=half@52 nan
+[facebook_a    21.9s] saved

@@ -1,0 +1,27 @@
+waiting for a heavy-job slot; held by:
+  pid 91823 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py instagram_hm
+  pid 91822 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py facebook_a
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 91824 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_submissions_long
+eval_gbm_dev: panels=['facebook_a'] gbm=gbm_ls_v1 out=eval_gbm_dev_FB.json start=2026-12-17 21:08:55
+
+=== facebook_a: T=86 N=14000 K=3500 horizons=[1, 4, 13, 26] origins=[36, 42, 48, 53, 59] ===
+  origin 0 (T0=36, cohort 3483) 92s [fit 4s, GBM 77s]: h=1: M0_R6=0.2827 P4_m3_9sc=0.2824 GBM=0.2720 NC_EMP=0.3280 | h=4: M0_R6=0.3587 P4_m3_9sc=0.3589 GBM=0.3512 NC_EMP=0.4103 | h=13: M0_R6=0.4877 P4_m3_9sc=0.4870 GBM=0.4866 NC_EMP=0.5533 | h=26: M0_R6=0.4905 P4_m3_9sc=0.4885 GBM=0.5060 NC_EMP=0.5537
+  origin 1 (T0=42, cohort 3464) 96s [fit 4s, GBM 82s]: h=1: M0_R6=0.2851 P4_m3_9sc=0.2862 GBM=0.2830 NC_EMP=0.3326 | h=4: M0_R6=0.3319 P4_m3_9sc=0.3319 GBM=0.3244 NC_EMP=0.3866 | h=13: M0_R6=0.4125 P4_m3_9sc=0.4091 GBM=0.4030 NC_EMP=0.4831 | h=26: M0_R6=0.4903 P4_m3_9sc=0.4847 GBM=0.4912 NC_EMP=0.5531
+  origin 2 (T0=48, cohort 3480) 103s [fit 4s, GBM 88s]: h=1: M0_R6=0.3261 P4_m3_9sc=0.3267 GBM=0.3194 NC_EMP=0.3626 | h=4: M0_R6=0.3460 P4_m3_9sc=0.3449 GBM=0.3417 NC_EMP=0.4129 | h=13: M0_R6=0.3997 P4_m3_9sc=0.4022 GBM=0.3981 NC_EMP=0.4930 | h=26: M0_R6=0.4984 P4_m3_9sc=0.5000 GBM=0.4999 NC_EMP=0.5754
+  origin 3 (T0=53, cohort 3480) 103s [fit 4s, GBM 88s]: h=1: M0_R6=0.2862 P4_m3_9sc=0.2849 GBM=0.2766 NC_EMP=0.3192 | h=4: M0_R6=0.3465 P4_m3_9sc=0.3457 GBM=0.3457 NC_EMP=0.3943 | h=13: M0_R6=0.4143 P4_m3_9sc=0.4115 GBM=0.4134 NC_EMP=0.4692 | h=26: M0_R6=0.5643 P4_m3_9sc=0.5615 GBM=0.5681 NC_EMP=0.6134
+  origin 4 (T0=59, cohort 3476) 103s [fit 4s, GBM 88s]: h=1: M0_R6=0.3096 P4_m3_9sc=0.3091 GBM=0.3075 NC_EMP=0.3595 | h=4: M0_R6=0.3221 P4_m3_9sc=0.3233 GBM=0.3202 NC_EMP=0.4037 | h=13: M0_R6=0.4222 P4_m3_9sc=0.4237 GBM=0.4238 NC_EMP=0.5075 | h=26: M0_R6=0.5063 P4_m3_9sc=0.5058 GBM=0.5094 NC_EMP=0.5698
+
+--- facebook_a: X-CRPS (all stratum), paired rel% with one-sided 90% bounds [LB, UB] over 5 origins ---
+  h= 1: M0_R6=0.2980/cov0.882 P4_m3_9sc=0.2979/cov0.882 GBM=0.2917/cov0.898 NC_EMP=0.3404/cov0.895
+        GBM_vs_P4_m3_9sc: -2.10% [-2.99, -1.21]; GBM_vs_M0_R6: -2.13% [-3.13, -1.14]; P4_m3_9sc_vs_M0_R6: -0.03% [-0.26, +0.19]; NC_EMP_vs_P4_m3_9sc: +14.33% [+12.54, +16.12]
+  h= 4: M0_R6=0.3411/cov0.891 P4_m3_9sc=0.3409/cov0.891 GBM=0.3366/cov0.906 NC_EMP=0.4016/cov0.900
+        GBM_vs_P4_m3_9sc: -1.26% [-1.90, -0.61]; GBM_vs_M0_R6: -1.29% [-1.90, -0.68]; P4_m3_9sc_vs_M0_R6: -0.03% [-0.21, +0.15]; NC_EMP_vs_P4_m3_9sc: +17.89% [+14.80, +20.99]
+  h=13: M0_R6=0.4273/cov0.897 P4_m3_9sc=0.4267/cov0.892 GBM=0.4250/cov0.902 NC_EMP=0.5012/cov0.895
+        GBM_vs_P4_m3_9sc: -0.42% [-0.98, +0.13]; GBM_vs_M0_R6: -0.55% [-1.25, +0.15]; P4_m3_9sc_vs_M0_R6: -0.13% [-0.56, +0.30]; NC_EMP_vs_P4_m3_9sc: +17.61% [+15.00, +20.23]
+  h=26: M0_R6=0.5100/cov0.892 P4_m3_9sc=0.5081/cov0.890 GBM=0.5149/cov0.896 NC_EMP=0.5731/cov0.897
+        GBM_vs_P4_m3_9sc: +1.36% [+0.44, +2.28]; GBM_vs_M0_R6: +0.99% [+0.15, +1.83]; P4_m3_9sc_vs_M0_R6: -0.37% [-0.73, -0.00]; NC_EMP_vs_P4_m3_9sc: +12.89% [+11.36, +14.42]
+  timing (s, mean per origin): fit_models=3.9, M0_R6=5.4, P4_m3_9sc=5.3, GBM=84.6, NC_EMP=0.0
+  [facebook_a done in 496s; saved eval_gbm_dev_FB.json]
+
+Done in 497s at 2026-12-17 21:17:12

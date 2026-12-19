@@ -1,0 +1,25 @@
+waiting for a heavy-job slot; held by:
+  pid 93699 since 2026-12-17 21:14:46 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/diagnose_presence_conditioning.py
+  pid 92067 since 2026-12-17 21:13:25 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/eval_gbm_dev.py --panels instagram_hm --tag IG
+  pid 95814 since 2026-12-17 21:20:04 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u hn_runner.py /Users/hindman/Documents/GitHub/rank-diffusion/data/raw/hn_derived_2018-12_2022-12 /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/out
+  pid 93517 since 2026-12-17 21:17:17 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/mechanism_jumps :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u run_posthoc.py reddit_submissions_long
+[reddit_comments_ext    54.0s] fit done; data S4 {'13|lag1': -0.30817629313285116, '13|lag2': -0.014703358383758497, '26|lag1': -0.28884276742108755, '26|lag2': 0.11888394298121982}; data S5 {'26': {'slope_all': 0.6959873686313962, 'slope_big': 0.767558219009204, 'ratio': 1.1028335478538154, 'slope_big_up': 0.9243106870698742, 'slope_big_down': 0.42924464787483535, 'slope_mid': 0.653581610283016, 'n_big': 4391, 'n_up': 2834, 'n_down': 1557, 'n_all': 171328, 'miss_frac_up': 0.0024639211545230554, 'miss_frac_down': 0.012055837563451776}, '52': {'slope_all': 0.782798913579906, 'slope_big': 0.7998752751179105, 'ratio': 1.021814493149857, 'slope_big_up': 0.9843277507267129, 'slope_big_down': 0.3590527882043469, 'slope_mid': 0.7677672965874325, 'n_big': 3960, 'n_up': 2605, 'n_down': 1355, 'n_all': 146371, 'miss_frac_up': 0.002297970126388357, 'miss_frac_down': 0.0022091310751104565}}
+[reddit_comments_ext    63.8s]   cal J lam=0.000625: 0.4378 (target 0.7524)
+[reddit_comments_ext    73.3s]   cal J lam=0.000313: 0.4498 (target 0.7524)
+[reddit_comments_ext    83.0s]   cal J lam=0.000156: 0.4713 (target 0.7524)
+[reddit_comments_ext    92.1s]   cal H s_L=3.50: 0.5598 (target 0.7524)
+[reddit_comments_ext   101.3s]   cal H s_L=4.00: 0.5851 (target 0.7524)
+[reddit_comments_ext   110.1s]   cal H s_L=5.00: 0.6143 (target 0.7524)
+[reddit_comments_ext   110.1s] extended calibration: lambda**=0.000156 (unreachable_grid_end); s_L**=5.000 (unreachable_grid_end)
+[reddit_comments_ext   334.0s]   eval P4: P0(13)=1.306 S1(13)=1.121 S3(13)=0.431 S3s(26)=0.474 S4(13|lag2)=-0.059 S5(52) ratio=1.119
+[reddit_comments_ext   566.6s]   eval Jstar: P0(13)=1.468 S1(13)=1.277 S3(13)=0.405 S3s(26)=0.527 S4(13|lag2)=-0.059 S5(52) ratio=1.404
+[reddit_comments_ext   786.7s]   eval W0: P0(13)=1.242 S1(13)=1.063 S3(13)=0.436 S3s(26)=0.451 S4(13|lag2)=-0.059 S5(52) ratio=1.002
+[reddit_comments_ext  1001.3s]   eval Hstar: P0(13)=1.531 S1(13)=1.063 S3(13)=0.604 S3s(26)=0.782 S4(13|lag2)=-0.054 S5(52) ratio=1.073
+[reddit_comments_ext  1219.3s]   eval A3: P0(13)=1.237 S1(13)=1.070 S3(13)=0.409 S3s(26)=0.419 S4(13|lag2)=-0.052 S5(52) ratio=1.017
+[reddit_comments_ext  1428.5s]   eval Hc: P0(13)=1.374 S1(13)=1.064 S3(13)=0.568 S3s(26)=0.672 S4(13|lag2)=-0.059 S5(52) ratio=1.003
+[reddit_comments_ext  1635.2s]   eval P4c: P0(13)=1.356 S1(13)=1.129 S3(13)=0.475 S3s(26)=0.550 S4(13|lag2)=-0.059 S5(52) ratio=1.125
+[reddit_comments_ext  1849.6s]   eval P4v: P0(13)=1.410 S1(13)=1.090 S3(13)=0.561 S3s(26)=0.677 S4(13|lag2)=-0.059 S5(52) ratio=1.100
+[reddit_comments_ext  1924.9s]   ident Hc: gap_share median=0.000 active 0/5
+[reddit_comments_ext  1998.8s]   ident P4c: gap_share median=0.000 active 0/5
+[reddit_comments_ext  2072.6s]   ident P4v: gap_share median=0.001 active 0/5
+[reddit_comments_ext  2072.6s] saved posthoc_reddit_comments_ext.json

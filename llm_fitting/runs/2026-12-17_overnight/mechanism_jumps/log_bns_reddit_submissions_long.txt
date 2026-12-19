@@ -1,0 +1,22 @@
+waiting for a heavy-job slot; held by:
+  pid 93699 since 2026-12-17 21:14:46 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/ml_baseline/diagnose_presence_conditioning.py
+  pid 96076 since 2026-12-17 21:21:22 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/mechanism_jumps :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u run_posthoc.py reddit_comments_ext
+  pid 95814 since 2026-12-17 21:20:04 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u hn_runner.py /Users/hindman/Documents/GitHub/rank-diffusion/data/raw/hn_derived_2018-12_2022-12 /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/hn_prospective/out
+  pid 93517 since 2026-12-17 21:17:17 in /Users/hindman/Documents/GitHub/rank-diffusion/llm_fitting/runs/2026-12-17_overnight/mechanism_jumps :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u run_posthoc.py reddit_submissions_long
+[reddit_submissions_long     0.2s] data h=1: RJ pooled 0.067 median -0.054; big>4sig 0.402 (up 0.211 down 0.191); signed +0.025
+[reddit_submissions_long     0.2s] data h=4: RJ pooled 0.113 median -0.031; big>4sig 0.321 (up 0.174 down 0.146); signed +0.033
+[reddit_submissions_long     0.2s] data h=13: RJ pooled 0.135 median -0.014; big>4sig 0.146 (up 0.078 down 0.068); signed +0.040
+[reddit_submissions_long    18.1s] fit done
+[reddit_submissions_long    19.8s]   cal SV s_a=0.0: 0.1697 (target 1.0682)
+[reddit_submissions_long    21.7s]   cal SV s_a=1.0: 0.2811 (target 1.0682)
+[reddit_submissions_long    23.5s]   cal SV s_a=2.0: 0.5234 (target 1.0682)
+[reddit_submissions_long    25.2s]   cal SV s_a=3.0: 0.7046 (target 1.0682)
+[reddit_submissions_long    26.8s]   cal SV s_a=4.0: 0.7131 (target 1.0682)
+[reddit_submissions_long    26.8s] SV s_a*=4.000 (unreachable_grid_end)
+[reddit_submissions_long    31.2s]   P4: RJ_median(h=4) -0.029 big>4sig 0.011 signed +0.015
+[reddit_submissions_long    35.5s]   Jstar: RJ_median(h=4) -0.035 big>4sig 0.087 signed +0.063
+[reddit_submissions_long    39.9s]   W0: RJ_median(h=4) -0.045 big>4sig 0.003 signed +0.006
+[reddit_submissions_long    43.9s]   Hstar: RJ_median(h=4) -0.059 big>4sig 0.004 signed +0.024
+[reddit_submissions_long    48.2s]   P4v: RJ_median(h=4) -0.040 big>4sig 0.009 signed +0.021
+[reddit_submissions_long    68.7s]   SV: RJ_median(h=4) -0.062 big>4sig 0.062 signed +0.053
+[reddit_submissions_long    68.7s] saved

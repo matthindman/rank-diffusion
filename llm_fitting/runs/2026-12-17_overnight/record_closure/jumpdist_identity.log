@@ -1,0 +1,14 @@
+frozen reddit_submissions_long {'M0_R6': {'sigma_L0': 0.07238, 'a_xi': -1.00816, 'a_obs': -1.22054, 's_vol': 0.71775, 'jump_lam': 0.02, 'jump_c': 0.17087}, 'P4_m3_9sc': {'sigma_L0': 0.05863, 'a_xi': -0.94268, 'a_obs': -1.28602, 's_vol': 0.71775, 'jump_lam': 0.02, 'jump_c': 0.17927}}
+working reddit_submissions_long {'M0_R6': {'sigma_L0': 0.07238, 'a_xi': -1.00816, 'a_obs': -1.22054, 's_vol': 0.71775, 'jump_lam': 0.02, 'jump_c': 0.17087}, 'P4_m3_9sc': {'sigma_L0': 0.05863, 'a_xi': -0.94268, 'a_obs': -1.28602, 's_vol': 0.71775, 'jump_lam': 0.02, 'jump_c': 0.17927}}
+frozen reddit_comments_ext {'M0_R6': {'sigma_L0': 0.07418, 'a_xi': -0.83554, 'a_obs': -1.12715, 's_vol': 0.69167, 'jump_lam': 0.02, 'jump_c': 0.18067}, 'P4_m3_9sc': {'sigma_L0': 0.04666, 'a_xi': -0.75563, 'a_obs': -1.20706, 's_vol': 0.69167, 'jump_lam': 0.02, 'jump_c': 0.19554}}
+working reddit_comments_ext {'M0_R6': {'sigma_L0': 0.07418, 'a_xi': -0.83554, 'a_obs': -1.12715, 's_vol': 0.69167, 'jump_lam': 0.02, 'jump_c': 0.18067}, 'P4_m3_9sc': {'sigma_L0': 0.04666, 'a_xi': -0.75563, 'a_obs': -1.20706, 's_vol': 0.69167, 'jump_lam': 0.02, 'jump_c': 0.19554}}
+frozen instagram_hm {'M0_R6': {'sigma_L0': 0.04552, 'a_xi': -0.51089, 'a_obs': -0.1643, 's_vol': 0.75943, 'jump_lam': 0.02, 'jump_c': 0.22535}, 'P4_m3_9sc': {'sigma_L0': 0.02002, 'a_xi': -0.4115, 'a_obs': -0.26369, 's_vol': 0.75943, 'jump_lam': 0.02, 'jump_c': 0.24948}}
+working instagram_hm {'M0_R6': {'sigma_L0': 0.04552, 'a_xi': -0.51089, 'a_obs': -0.1643, 's_vol': 0.75943, 'jump_lam': 0.02, 'jump_c': 0.22535}, 'P4_m3_9sc': {'sigma_L0': 0.02002, 'a_xi': -0.4115, 'a_obs': -0.26369, 's_vol': 0.75943, 'jump_lam': 0.02, 'jump_c': 0.24948}}
+facebook_a M0_R6 IDENTICAL
+facebook_a P4_m3_9sc IDENTICAL
+reddit_submissions_long M0_R6 IDENTICAL
+reddit_submissions_long P4_m3_9sc IDENTICAL
+reddit_comments_ext M0_R6 IDENTICAL
+reddit_comments_ext P4_m3_9sc IDENTICAL
+instagram_hm M0_R6 IDENTICAL
+instagram_hm P4_m3_9sc IDENTICAL

@@ -1,0 +1,14 @@
+[reddit_submissions_long    17.5s] t0=60 L=52 data FULL: up 0.907 (n 1232, miss 0.005) down 0.135 (n 746, miss 0.003) mid 1.049 | PRE: up 0.900 (n 1151, miss 0.007) down 0.191 (n 758, miss 0.005) mid 1.026
+[reddit_submissions_long    18.5s]   P4 seed 300: FULL: up 0.726 (n 530, miss 0.000) down 0.579 (n 335, miss 0.003) mid 0.645 | PRE: up 0.675 (n 452, miss 0.000) down 0.619 (n 343, miss 0.003) mid 0.638
+[reddit_submissions_long    19.4s]   P4 seed 301: FULL: up 0.756 (n 484, miss 0.002) down 0.641 (n 339, miss 0.000) mid 0.649 | PRE: up 0.687 (n 434, miss 0.002) down 0.656 (n 358, miss 0.003) mid 0.644
+[reddit_submissions_long    20.3s]   P4 seed 302: FULL: up 0.697 (n 528, miss 0.002) down 0.662 (n 328, miss 0.006) mid 0.655 | PRE: up 0.689 (n 457, miss 0.002) down 0.661 (n 345, miss 0.006) mid 0.647
+[reddit_submissions_long    21.2s]   Jstar seed 300: FULL: up 0.892 (n 873, miss 0.000) down 0.728 (n 364, miss 0.000) mid 0.624 | PRE: up 0.848 (n 630, miss 0.000) down 0.811 (n 498, miss 0.002) mid 0.625
+[reddit_submissions_long    22.1s]   Jstar seed 301: FULL: up 0.932 (n 830, miss 0.000) down 0.704 (n 342, miss 0.000) mid 0.613 | PRE: up 0.876 (n 629, miss 0.000) down 0.774 (n 443, miss 0.004) mid 0.600
+[reddit_submissions_long    23.0s]   Jstar seed 302: FULL: up 0.913 (n 837, miss 0.000) down 0.630 (n 358, miss 0.000) mid 0.623 | PRE: up 0.865 (n 617, miss 0.000) down 0.744 (n 501, miss 0.000) mid 0.614
+[reddit_submissions_long    23.9s]   Hstar seed 300: FULL: up 0.634 (n 296, miss 0.000) down 0.634 (n 309, miss 0.003) mid 0.555 | PRE: up 0.641 (n 312, miss 0.000) down 0.645 (n 291, miss 0.000) mid 0.553
+[reddit_submissions_long    24.8s]   Hstar seed 301: FULL: up 0.598 (n 309, miss 0.000) down 0.564 (n 312, miss 0.003) mid 0.552 | PRE: up 0.571 (n 335, miss 0.000) down 0.731 (n 295, miss 0.003) mid 0.556
+[reddit_submissions_long    25.6s]   Hstar seed 302: FULL: up 0.570 (n 302, miss 0.000) down 0.640 (n 317, miss 0.003) mid 0.558 | PRE: up 0.537 (n 320, miss 0.000) down 0.638 (n 298, miss 0.003) mid 0.553
+[reddit_submissions_long    26.5s]   SV seed 300: FULL: up 0.975 (n 575, miss 0.000) down 0.408 (n 404, miss 0.000) mid 0.522 | PRE: up 0.896 (n 501, miss 0.000) down 1.137 (n 422, miss 0.007) mid 0.522
+[reddit_submissions_long    27.4s]   SV seed 301: FULL: up 0.957 (n 557, miss 0.000) down 0.138 (n 418, miss 0.000) mid 0.531 | PRE: up 0.912 (n 495, miss 0.000) down 0.429 (n 436, miss 0.000) mid 0.526
+[reddit_submissions_long    28.2s]   SV seed 302: FULL: up 0.924 (n 617, miss 0.000) down 0.613 (n 417, miss 0.002) mid 0.538 | PRE: up 0.724 (n 459, miss 0.000) down 0.801 (n 432, miss 0.002) mid 0.538
+[reddit_submissions_long    28.2s] saved

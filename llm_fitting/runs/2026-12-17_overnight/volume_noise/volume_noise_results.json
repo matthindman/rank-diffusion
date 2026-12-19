@@ -1,0 +1,277 @@
+{
+ "facebook_a": {
+  "panel": "facebook_a",
+  "K": 3500,
+  "T": 86,
+  "n_entities": 2683,
+  "partial_slope_log_items": -0.1405687318227782,
+  "partial_slope_ci90": [
+   -0.15173613677958642,
+   -0.1305008316276453
+  ],
+  "partial_slope_log_rank": 0.05401515720992198,
+  "slope_items_only": -0.15217319713381222,
+  "slope_rank_only": 0.10954671319323576,
+  "r2_rank_only": 0.05314135344107018,
+  "r2_rank_and_items": 0.20038453255583744,
+  "within_decile_median_slope": -0.15441031624346557,
+  "within_deciles": [
+   {
+    "n": 269,
+    "slope": -0.053280792374022425,
+    "sd_log_items": 1.048320535609261,
+    "median_rank": 272.41860465116287
+   },
+   {
+    "n": 268,
+    "slope": -0.14986816966757932,
+    "sd_log_items": 1.0806120621351274,
+    "median_rank": 727.2315136313913
+   },
+   {
+    "n": 268,
+    "slope": -0.163739665068423,
+    "sd_log_items": 1.1120880791812733,
+    "median_rank": 1133.3255813953488
+   },
+   {
+    "n": 268,
+    "slope": -0.12300780947647179,
+    "sd_log_items": 1.0360343210066587,
+    "median_rank": 1482.0405415665734
+   },
+   {
+    "n": 269,
+    "slope": -0.13098057019286857,
+    "sd_log_items": 1.1141498675410477,
+    "median_rank": 1779.1860465116276
+   },
+   {
+    "n": 269,
+    "slope": -0.17793640487088336,
+    "sd_log_items": 1.033996114056887,
+    "median_rank": 2091.279069767442
+   },
+   {
+    "n": 268,
+    "slope": -0.10364294494446223,
+    "sd_log_items": 1.1145050097835585,
+    "median_rank": 2423.569762727702
+   },
+   {
+    "n": 268,
+    "slope": -0.17752068646840513,
+    "sd_log_items": 1.1409396431618393,
+    "median_rank": 2763.2498530544844
+   },
+   {
+    "n": 268,
+    "slope": -0.15895246281935185,
+    "sd_log_items": 1.158600465121949,
+    "median_rank": 3094.778959648971
+   },
+   {
+    "n": 269,
+    "slope": -0.16572710927323578,
+    "sd_log_items": 1.1776522319391614,
+    "median_rank": 3366.337209302324
+   }
+  ],
+  "leader_weeks_at_1": 20,
+  "leader_noise": 0.219402355649367,
+  "leader_median_items": 651.5,
+  "peers_2_20_median_noise": 0.20444561058366803,
+  "peers_2_20_median_items": 262.0
+ },
+ "reddit_submissions_long": {
+  "panel": "reddit_submissions_long",
+  "K": 5000,
+  "T": 212,
+  "n_entities": 4277,
+  "partial_slope_log_items": -0.19566862884142275,
+  "partial_slope_ci90": [
+   -0.2045148782414813,
+   -0.1871222896853099
+  ],
+  "partial_slope_log_rank": 0.02712514456530569,
+  "slope_items_only": -0.20739281379469326,
+  "slope_rank_only": 0.16884171290927708,
+  "r2_rank_only": 0.1411456862330378,
+  "r2_rank_and_items": 0.3593514140182025,
+  "within_decile_median_slope": -0.1824600519026412,
+  "within_deciles": [
+   {
+    "n": 428,
+    "slope": -0.17695407936593133,
+    "sd_log_items": 1.1054149285889088,
+    "median_rank": 294.87970542720853
+   },
+   {
+    "n": 428,
+    "slope": -0.155808948434049,
+    "sd_log_items": 0.9726503927685014,
+    "median_rank": 816.4450801405592
+   },
+   {
+    "n": 427,
+    "slope": -0.16850472526379437,
+    "sd_log_items": 0.9931768076215988,
+    "median_rank": 1377.2122641509438
+   },
+   {
+    "n": 428,
+    "slope": -0.1935757000366346,
+    "sd_log_items": 1.0477840377258754,
+    "median_rank": 1859.863193765567
+   },
+   {
+    "n": 428,
+    "slope": -0.15750039289353207,
+    "sd_log_items": 0.9714845049328122,
+    "median_rank": 2371.648346376731
+   },
+   {
+    "n": 428,
+    "slope": -0.18514866030825533,
+    "sd_log_items": 1.0178383653441436,
+    "median_rank": 2868.5257632877865
+   },
+   {
+    "n": 428,
+    "slope": -0.1797714434970271,
+    "sd_log_items": 0.9861177817459783,
+    "median_rank": 3342.4528067036254
+   },
+   {
+    "n": 427,
+    "slope": -0.22587657130553182,
+    "sd_log_items": 1.03555653142334,
+    "median_rank": 3836.3915094339613
+   },
+   {
+    "n": 428,
+    "slope": -0.23979105409422238,
+    "sd_log_items": 1.089173195570007,
+    "median_rank": 4315.915034785393
+   },
+   {
+    "n": 428,
+    "slope": -0.22619247184044777,
+    "sd_log_items": 0.9778361908592405,
+    "median_rank": 4782.316035912054
+   }
+  ],
+  "leader_weeks_at_1": 198,
+  "leader_noise": 0.03321317498820017,
+  "leader_median_items": 50696.0,
+  "peers_2_20_median_noise": 0.06169739080588848,
+  "peers_2_20_median_items": 8386.0
+ },
+ "reddit_comments_ext": {
+  "panel": "reddit_comments_ext",
+  "K": 12500,
+  "T": 213,
+  "n_entities": 9845,
+  "partial_slope_log_items": -0.37247698262676243,
+  "partial_slope_ci90": [
+   -0.38464779432321766,
+   -0.3607024807348909
+  ],
+  "partial_slope_log_rank": -0.2513541416905584,
+  "slope_items_only": -0.2140811586180258,
+  "slope_rank_only": 0.17459494912645054,
+  "r2_rank_only": 0.1517749849867731,
+  "r2_rank_and_items": 0.5019674404506363,
+  "within_decile_median_slope": -0.3769393320811657,
+  "within_deciles": [
+   {
+    "n": 985,
+    "slope": -0.1450097341566535,
+    "sd_log_items": 0.9278653290737435,
+    "median_rank": 687.7230046948359
+   },
+   {
+    "n": 984,
+    "slope": -0.35335571372926217,
+    "sd_log_items": 0.6128804070093496,
+    "median_rank": 1972.152564320761
+   },
+   {
+    "n": 985,
+    "slope": -0.39102428323026,
+    "sd_log_items": 0.6297051480494427,
+    "median_rank": 3207.774647887324
+   },
+   {
+    "n": 984,
+    "slope": -0.4040023774095143,
+    "sd_log_items": 0.647211859770256,
+    "median_rank": 4436.401367431588
+   },
+   {
+    "n": 985,
+    "slope": -0.44148899715580153,
+    "sd_log_items": 0.6203571238327366,
+    "median_rank": 5710.04225352113
+   },
+   {
+    "n": 985,
+    "slope": -0.41409777390941976,
+    "sd_log_items": 0.6726808478484699,
+    "median_rank": 6934.920187793431
+   },
+   {
+    "n": 984,
+    "slope": -0.43317492518331563,
+    "sd_log_items": 0.6510070494760729,
+    "median_rank": 8187.582138592669
+   },
+   {
+    "n": 985,
+    "slope": -0.36285438093207134,
+    "sd_log_items": 0.7228669743211645,
+    "median_rank": 9358.39906103286
+   },
+   {
+    "n": 984,
+    "slope": -0.3161822694424579,
+    "sd_log_items": 0.7651266831404262,
+    "median_rank": 10619.316897223769
+   },
+   {
+    "n": 985,
+    "slope": -0.3241531386309066,
+    "sd_log_items": 0.7975670656404222,
+    "median_rank": 11910.666666666657
+   }
+  ],
+  "leader_weeks_at_1": 209,
+  "leader_noise": 0.08077883031122592,
+  "leader_median_items": 1497146.0,
+  "peers_2_20_median_noise": 0.12244711636259789,
+  "peers_2_20_median_items": 182156.0
+ },
+ "hacker_news_domains": {
+  "panel": "hacker_news_domains",
+  "K": 320,
+  "T": 212,
+  "n_entities": 153,
+  "partial_slope_log_items": -0.29641457507203445,
+  "partial_slope_ci90": [
+   -0.37832029004881657,
+   -0.21706358682164945
+  ],
+  "partial_slope_log_rank": 0.05290103658686782,
+  "slope_items_only": -0.3415520992894545,
+  "slope_rank_only": 0.35115847609360706,
+  "r2_rank_only": 0.6262474471648614,
+  "r2_rank_and_items": 0.7006798048192167,
+  "within_decile_median_slope": null,
+  "within_deciles": [],
+  "leader_weeks_at_1": 184,
+  "leader_noise": 0.19696273125039815,
+  "leader_median_items": 249.5,
+  "peers_2_20_median_noise": 0.39625592016131017,
+  "peers_2_20_median_items": 72.0
+ }
+}

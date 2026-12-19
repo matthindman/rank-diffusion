@@ -1,0 +1,9 @@
+  facebook_a o4 (T0=59) h=1: n*=193 MAE=0.5033 CRPS=0.3670 (constant scale 0.3805, +3.7%) [26s]
+    level_rank: loc MAE +2.2% / loc CRPS +2.0% / scale CRPS +0.2%; recent_changes: loc MAE +29.8% / loc CRPS +30.4% / scale CRPS +1.7%; local_volatility: loc MAE +0.4% / loc CRPS +0.4% / scale CRPS +3.1%; presence_history: loc MAE +0.4% / loc CRPS +0.3% / scale CRPS +0.2%
+  facebook_a o4 (T0=59) h=4: n*=253 MAE=0.5912 CRPS=0.4323 (constant scale 0.4453, +3.0%) [29s]
+    level_rank: loc MAE +3.6% / loc CRPS +3.5% / scale CRPS +0.2%; recent_changes: loc MAE +31.0% / loc CRPS +31.3% / scale CRPS +1.7%; local_volatility: loc MAE +0.1% / loc CRPS +0.1% / scale CRPS +2.5%; presence_history: loc MAE +0.7% / loc CRPS +0.7% / scale CRPS +0.1%
+  facebook_a o4 (T0=59) h=13: n*=681 MAE=0.6835 CRPS=0.5005 (constant scale 0.5130, +2.5%) [30s]
+    level_rank: loc MAE +11.5% / loc CRPS +11.4% / scale CRPS +0.4%; recent_changes: loc MAE +22.4% / loc CRPS +22.1% / scale CRPS +1.3%; local_volatility: loc MAE +0.5% / loc CRPS +0.4% / scale CRPS +2.1%; presence_history: loc MAE +1.1% / loc CRPS +1.0% / scale CRPS +0.1%
+  facebook_a o4 (T0=59) h=26: n*=844 MAE=0.7590 CRPS=0.5567 (constant scale 0.5663, +1.7%) [29s]
+    level_rank: loc MAE +17.2% / loc CRPS +17.5% / scale CRPS +0.4%; recent_changes: loc MAE +13.9% / loc CRPS +13.4% / scale CRPS +1.1%; local_volatility: loc MAE +0.6% / loc CRPS +0.5% / scale CRPS +1.4%; presence_history: loc MAE +1.2% / loc CRPS +1.1% / scale CRPS +0.1%
+saved gbm_importance_o-1.json

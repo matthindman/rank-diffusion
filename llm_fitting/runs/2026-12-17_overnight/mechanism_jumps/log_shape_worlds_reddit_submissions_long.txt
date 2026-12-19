@@ -1,0 +1,7 @@
+[reddit_submissions_long    17.6s] fit done
+[reddit_submissions_long    36.4s]   P4: weekly h13 z-up 0.752 z-down 0.635; event up kept>=half@52 0.53
+[reddit_submissions_long    55.9s]   Jstar: weekly h13 z-up 0.918 z-down 0.677; event up kept>=half@52 0.60
+[reddit_submissions_long    75.5s]   W0: weekly h13 z-up 0.652 z-down 0.568; event up kept>=half@52 0.43
+[reddit_submissions_long    94.4s]   Hstar: weekly h13 z-up 0.757 z-down 0.623; event up kept>=half@52 0.24
+[reddit_submissions_long   113.5s]   P4v: weekly h13 z-up 0.761 z-down 0.559; event up kept>=half@52 0.45
+[reddit_submissions_long   113.6s] saved

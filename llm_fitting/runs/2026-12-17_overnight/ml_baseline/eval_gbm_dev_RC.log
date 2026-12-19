@@ -1,0 +1,29 @@
+waiting for a heavy-job slot; held by:
+  pid 91823 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py instagram_hm
+  pid 91822 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py facebook_a
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 91824 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_submissions_long
+eval_gbm_dev: panels=['reddit_comments_ext'] gbm=gbm_ls_v1 out=eval_gbm_dev_RC.json start=2026-12-17 20:55:25
+
+=== reddit_comments_ext: T=213 N=50000 K=12500 horizons=[1, 4, 13, 26, 52] origins=[78, 98, 119, 140, 160] ===
+  origin 0 (T0=78, cohort 12476) 203s [fit 14s, GBM 111s]: h=1: M0_R6=0.2062 P4_m3_9sc=0.2070 GBM=0.2037 NC_EMP=0.2422 | h=4: M0_R6=0.2514 P4_m3_9sc=0.2523 GBM=0.2462 NC_EMP=0.2911 | h=13: M0_R6=0.3349 P4_m3_9sc=0.3365 GBM=0.3257 NC_EMP=0.3730 | h=26: M0_R6=0.3876 P4_m3_9sc=0.3890 GBM=0.3735 NC_EMP=0.4185 | h=52: M0_R6=0.5041 P4_m3_9sc=0.5024 GBM=0.4788 NC_EMP=0.5209
+  origin 1 (T0=98, cohort 12474) 206s [fit 17s, GBM 108s]: h=1: M0_R6=0.1979 P4_m3_9sc=0.1985 GBM=0.1934 NC_EMP=0.2392 | h=4: M0_R6=0.2506 P4_m3_9sc=0.2518 GBM=0.2429 NC_EMP=0.2935 | h=13: M0_R6=0.3054 P4_m3_9sc=0.3070 GBM=0.2907 NC_EMP=0.3457 | h=26: M0_R6=0.3633 P4_m3_9sc=0.3661 GBM=0.3431 NC_EMP=0.3961 | h=52: M0_R6=0.5197 P4_m3_9sc=0.5205 GBM=0.5076 NC_EMP=0.5425
+  origin 2 (T0=119, cohort 12474) 218s [fit 18s, GBM 119s]: h=1: M0_R6=0.1929 P4_m3_9sc=0.1939 GBM=0.1899 NC_EMP=0.2339 | h=4: M0_R6=0.2293 P4_m3_9sc=0.2307 GBM=0.2256 NC_EMP=0.2736 | h=13: M0_R6=0.2932 P4_m3_9sc=0.2951 GBM=0.2860 NC_EMP=0.3309 | h=26: M0_R6=0.4186 P4_m3_9sc=0.4206 GBM=0.4118 NC_EMP=0.4497 | h=52: M0_R6=0.5128 P4_m3_9sc=0.5157 GBM=0.5048 NC_EMP=0.5364
+  origin 3 (T0=140, cohort 12367) 221s [fit 22s, GBM 119s]: h=1: M0_R6=0.2088 P4_m3_9sc=0.2084 GBM=0.2060 NC_EMP=0.2494 | h=4: M0_R6=0.2741 P4_m3_9sc=0.2747 GBM=0.2717 NC_EMP=0.3132 | h=13: M0_R6=0.3370 P4_m3_9sc=0.3389 GBM=0.3317 NC_EMP=0.3726 | h=26: M0_R6=0.4022 P4_m3_9sc=0.4065 GBM=0.3952 NC_EMP=0.4364 | h=52: M0_R6=0.5017 P4_m3_9sc=0.5055 GBM=0.4673 NC_EMP=0.5056
+  origin 4 (T0=160, cohort 12466) 227s [fit 22s, GBM 122s]: h=1: M0_R6=0.2313 P4_m3_9sc=0.2322 GBM=0.2269 NC_EMP=0.2682 | h=4: M0_R6=0.2578 P4_m3_9sc=0.2580 GBM=0.2532 NC_EMP=0.3101 | h=13: M0_R6=0.3359 P4_m3_9sc=0.3371 GBM=0.3289 NC_EMP=0.3892 | h=26: M0_R6=0.3917 P4_m3_9sc=0.3939 GBM=0.3941 NC_EMP=0.4432 | h=52: M0_R6=0.4661 P4_m3_9sc=0.4715 GBM=0.4534 NC_EMP=0.4859
+
+--- reddit_comments_ext: X-CRPS (all stratum), paired rel% with one-sided 90% bounds [LB, UB] over 5 origins ---
+  h= 1: M0_R6=0.2074/cov0.905 P4_m3_9sc=0.2080/cov0.903 GBM=0.2040/cov0.897 NC_EMP=0.2466/cov0.903
+        GBM_vs_P4_m3_9sc: -1.93% [-2.31, -1.55]; GBM_vs_M0_R6: -1.65% [-1.95, -1.36]; P4_m3_9sc_vs_M0_R6: +0.29% [+0.10, +0.47]; NC_EMP_vs_P4_m3_9sc: +18.66% [+17.10, +20.23]
+  h= 4: M0_R6=0.2526/cov0.905 P4_m3_9sc=0.2535/cov0.908 GBM=0.2479/cov0.892 NC_EMP=0.2963/cov0.904
+        GBM_vs_P4_m3_9sc: -2.22% [-2.83, -1.61]; GBM_vs_M0_R6: -1.88% [-2.44, -1.32]; P4_m3_9sc_vs_M0_R6: +0.34% [+0.21, +0.48]; NC_EMP_vs_P4_m3_9sc: +16.96% [+15.26, +18.66]
+  h=13: M0_R6=0.3213/cov0.915 P4_m3_9sc=0.3229/cov0.920 GBM=0.3126/cov0.898 NC_EMP=0.3623/cov0.909
+        GBM_vs_P4_m3_9sc: -3.23% [-4.08, -2.37]; GBM_vs_M0_R6: -2.73% [-3.59, -1.88]; P4_m3_9sc_vs_M0_R6: +0.51% [+0.44, +0.58]; NC_EMP_vs_P4_m3_9sc: +12.19% [+10.76, +13.63]
+  h=26: M0_R6=0.3927/cov0.911 P4_m3_9sc=0.3952/cov0.917 GBM=0.3835/cov0.883 NC_EMP=0.4288/cov0.909
+        GBM_vs_P4_m3_9sc: -3.02% [-4.62, -1.41]; GBM_vs_M0_R6: -2.39% [-3.98, -0.79]; P4_m3_9sc_vs_M0_R6: +0.65% [+0.45, +0.84]; NC_EMP_vs_P4_m3_9sc: +8.52% [+6.96, +10.08]
+  h=52: M0_R6=0.5009/cov0.901 P4_m3_9sc=0.5031/cov0.904 GBM=0.4824/cov0.879 NC_EMP=0.5183/cov0.909
+        GBM_vs_P4_m3_9sc: -4.13% [-5.63, -2.64]; GBM_vs_M0_R6: -3.70% [-5.20, -2.20]; P4_m3_9sc_vs_M0_R6: +0.45% [+0.06, +0.85]; NC_EMP_vs_P4_m3_9sc: +3.00% [+1.82, +4.19]
+  timing (s, mean per origin): fit_models=18.6, M0_R6=40.0, P4_m3_9sc=40.0, GBM=115.8, NC_EMP=0.3
+  [reddit_comments_ext done in 1075s; saved eval_gbm_dev_RC.json]
+
+Done in 1075s at 2026-12-17 21:13:20

@@ -1,0 +1,25 @@
+waiting for a heavy-job slot; held by:
+  pid 91823 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py instagram_hm
+  pid 91822 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py facebook_a
+  pid 91825 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_comments_ext
+  pid 91824 since 2026-12-17 20:53:17 in /Users/hindman/Documents/GitHub/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore -u llm_fitting/runs/2026-12-17_overnight/mechanism_jumps/run_panel.py reddit_submissions_long
+eval_gbm_dev: panels=['instagram_hm'] gbm=gbm_ls_v1 out=eval_gbm_dev_IG.json start=2026-12-17 21:13:25
+
+=== instagram_hm: T=52 N=40000 K=10000 horizons=[1, 4, 13] origins=[22, 26, 30, 34, 38] ===
+  origin 0 (T0=22, cohort 9541) 88s [fit 11s, GBM 60s]: h=1: M0_R6=0.4613 P4_m3_9sc=0.4589 GBM=0.4486 NC_EMP=0.5695 | h=4: M0_R6=0.5041 P4_m3_9sc=0.5006 GBM=0.4914 NC_EMP=0.6048 | h=13: M0_R6=0.5819 P4_m3_9sc=0.5751 GBM=0.5906 NC_EMP=0.6916
+  origin 1 (T0=26, cohort 9409) 93s [fit 11s, GBM 65s]: h=1: M0_R6=0.4596 P4_m3_9sc=0.4563 GBM=0.4446 NC_EMP=0.5898 | h=4: M0_R6=0.5033 P4_m3_9sc=0.4999 GBM=0.4883 NC_EMP=0.6272 | h=13: M0_R6=0.5773 P4_m3_9sc=0.5731 GBM=0.5809 NC_EMP=0.7083
+  origin 2 (T0=30, cohort 9423) 91s [fit 11s, GBM 63s]: h=1: M0_R6=0.4676 P4_m3_9sc=0.4659 GBM=0.4544 NC_EMP=0.5824 | h=4: M0_R6=0.5097 P4_m3_9sc=0.5076 GBM=0.4993 NC_EMP=0.6260 | h=13: M0_R6=0.5869 P4_m3_9sc=0.5822 GBM=0.5801 NC_EMP=0.7091
+  origin 3 (T0=34, cohort 9238) 89s [fit 11s, GBM 61s]: h=1: M0_R6=0.4711 P4_m3_9sc=0.4695 GBM=0.4587 NC_EMP=0.5867 | h=4: M0_R6=0.5024 P4_m3_9sc=0.4989 GBM=0.4907 NC_EMP=0.6341 | h=13: M0_R6=0.6041 P4_m3_9sc=0.5988 GBM=0.5958 NC_EMP=0.7243
+  origin 4 (T0=38, cohort 9396) 101s [fit 11s, GBM 72s]: h=1: M0_R6=0.4693 P4_m3_9sc=0.4665 GBM=0.4587 NC_EMP=0.5810 | h=4: M0_R6=0.5185 P4_m3_9sc=0.5168 GBM=0.5078 NC_EMP=0.6408 | h=13: M0_R6=0.5707 P4_m3_9sc=0.5673 GBM=0.5625 NC_EMP=0.6933
+
+--- instagram_hm: X-CRPS (all stratum), paired rel% with one-sided 90% bounds [LB, UB] over 5 origins ---
+  h= 1: M0_R6=0.4658/cov0.892 P4_m3_9sc=0.4634/cov0.890 GBM=0.4530/cov0.901 NC_EMP=0.5819/cov0.888
+        GBM_vs_P4_m3_9sc: -2.25% [-2.49, -2.01]; GBM_vs_M0_R6: -2.75% [-3.00, -2.49]; P4_m3_9sc_vs_M0_R6: -0.51% [-0.61, -0.40]; NC_EMP_vs_P4_m3_9sc: +25.57% [+24.13, +27.00]
+  h= 4: M0_R6=0.5076/cov0.888 P4_m3_9sc=0.5048/cov0.887 GBM=0.4955/cov0.896 NC_EMP=0.6266/cov0.889
+        GBM_vs_P4_m3_9sc: -1.84% [-2.03, -1.64]; GBM_vs_M0_R6: -2.39% [-2.65, -2.12]; P4_m3_9sc_vs_M0_R6: -0.56% [-0.68, -0.44]; NC_EMP_vs_P4_m3_9sc: +24.14% [+22.52, +25.76]
+  h=13: M0_R6=0.5842/cov0.889 P4_m3_9sc=0.5793/cov0.886 GBM=0.5820/cov0.888 NC_EMP=0.7053/cov0.886
+        GBM_vs_P4_m3_9sc: +0.48% [-0.56, +1.51]; GBM_vs_M0_R6: -0.37% [-1.29, +0.56]; P4_m3_9sc_vs_M0_R6: -0.83% [-0.98, -0.69]; NC_EMP_vs_P4_m3_9sc: +21.77% [+20.90, +22.64]
+  timing (s, mean per origin): fit_models=11.0, M0_R6=8.7, P4_m3_9sc=8.5, GBM=64.1, NC_EMP=0.1
+  [instagram_hm done in 463s; saved eval_gbm_dev_IG.json]
+
+Done in 463s at 2026-12-17 21:21:08

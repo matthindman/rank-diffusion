@@ -1,0 +1,25 @@
+[reddit_comments_ext    38.4s] data stats done; target mean log P0(13..52) = 0.7524
+[reddit_comments_ext    92.2s] fits done: P4 sigma_L0=0.0467 jump_c=0.1955 gap_share(data)=0.544 planted share=0.642; max |diff vs Suite A| P4=0.00e+00
+[reddit_comments_ext   102.2s]   cal H s_L=0.00: 0.1705 (target 0.7524)
+[reddit_comments_ext   112.3s]   cal H s_L=0.50: 0.1891 (target 0.7524)
+[reddit_comments_ext   122.1s]   cal H s_L=1.00: 0.2460 (target 0.7524)
+[reddit_comments_ext   131.8s]   cal H s_L=1.50: 0.3244 (target 0.7524)
+[reddit_comments_ext   141.4s]   cal H s_L=2.00: 0.4057 (target 0.7524)
+[reddit_comments_ext   151.0s]   cal H s_L=2.50: 0.4742 (target 0.7524)
+[reddit_comments_ext   160.3s]   cal H s_L=3.00: 0.5246 (target 0.7524)
+[reddit_comments_ext   170.1s]   cal J lam=0.02000: 0.2195 (target 0.7524)
+[reddit_comments_ext   179.9s]   cal J lam=0.01000: 0.2568 (target 0.7524)
+[reddit_comments_ext   189.7s]   cal J lam=0.00500: 0.3011 (target 0.7524)
+[reddit_comments_ext   200.0s]   cal J lam=0.00250: 0.3505 (target 0.7524)
+[reddit_comments_ext   210.3s]   cal J lam=0.00125: 0.3992 (target 0.7524)
+[reddit_comments_ext   210.3s] calibrated: s_L*=3.000 (unreachable_grid_end); lambda*=0.00125 (unreachable_grid_end)
+[reddit_comments_ext   425.8s]   eval P4: P0(13)=1.306 S1(13)=1.121 S2(13)=4.730 S3(13)=0.431
+[reddit_comments_ext   633.5s]   eval Jstar: P0(13)=1.468 S1(13)=1.277 S2(13)=5.048 S3(13)=0.405
+[reddit_comments_ext   845.9s]   eval W0: P0(13)=1.242 S1(13)=1.063 S2(13)=4.535 S3(13)=0.436
+[reddit_comments_ext  1046.2s]   eval Hstar: P0(13)=1.531 S1(13)=1.063 S2(13)=4.515 S3(13)=0.604
+[reddit_comments_ext  1259.5s]   eval A3: P0(13)=1.237 S1(13)=1.070 S2(13)=4.547 S3(13)=0.409
+[reddit_comments_ext  1345.5s]   ident P4: gap_share median=0.000 active 0/5 lam_c median=0.00000 (planted lam_c 0.00391)
+[reddit_comments_ext  1430.5s]   ident Jstar: gap_share median=0.000 active 0/5 lam_c median=0.00000 (planted lam_c 0.00391)
+[reddit_comments_ext  1514.2s]   ident W0: gap_share median=0.000 active 0/5 lam_c median=0.00000 (planted lam_c 0.00000)
+[reddit_comments_ext  1596.9s]   ident Hstar: gap_share median=0.540 active 5/5 lam_c median=0.00452 (planted lam_c 0.00000)
+[reddit_comments_ext  1596.9s] saved results_reddit_comments_ext.json

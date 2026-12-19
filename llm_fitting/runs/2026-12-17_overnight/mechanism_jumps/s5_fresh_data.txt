@@ -1,0 +1,4 @@
+facebook_a L=52 {'all_up': (0.842, 106), 'all_down': (0.397, 67), 'fresh_up': (0.712, 44), 'fresh_down': (0.426, 19)}
+instagram_hm L=13 {'all_up': (0.88, 279), 'all_down': (0.262, 164), 'fresh_up': (0.787, 54), 'fresh_down': (0.253, 55)}
+reddit_comments_ext L=52 {'all_up': (0.984, 2605), 'all_down': (0.359, 1355), 'fresh_up': (0.847, 1263), 'fresh_down': (0.249, 681)}
+reddit_submissions_long L=52 {'all_up': (1.035, 1237), 'all_down': (0.181, 589), 'fresh_up': (0.92, 753), 'fresh_down': (0.077, 332)}

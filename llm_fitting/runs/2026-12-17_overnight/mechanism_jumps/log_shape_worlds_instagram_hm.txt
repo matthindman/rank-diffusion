@@ -1,0 +1,7 @@
+[instagram_hm    22.8s] fit done
+[instagram_hm    26.7s]   P4: weekly h13 z-up 0.696 z-down 0.626; event up kept>=half@52 nan
+[instagram_hm    30.6s]   Jstar: weekly h13 z-up 0.835 z-down 0.665; event up kept>=half@52 nan
+[instagram_hm    34.7s]   W0: weekly h13 z-up 0.642 z-down 0.623; event up kept>=half@52 nan
+[instagram_hm    38.7s]   Hstar: weekly h13 z-up 0.725 z-down 0.609; event up kept>=half@52 nan
+[instagram_hm    42.7s]   P4v: weekly h13 z-up 0.688 z-down 0.623; event up kept>=half@52 nan
+[instagram_hm    42.7s] saved

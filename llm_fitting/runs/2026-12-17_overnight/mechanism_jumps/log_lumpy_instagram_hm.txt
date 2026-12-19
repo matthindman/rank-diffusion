@@ -1,0 +1,21 @@
+[instagram_hm    22.1s] data raw: rises 0.82 (0.89) falls 0.80 (0.89) all 1.76; median5: rises 0.68 (0.77) falls 0.65 (0.75) all 1.37;
+[instagram_hm    23.7s]   P4 raw: rises 0.73 (0.84) falls 0.73 (0.88) all 1.73; median5: rises 0.59 (0.69) falls 0.59 (0.70) all 1.35;
+[instagram_hm    23.7s]   P4 raw: rises 0.72 (0.87) falls 0.74 (0.86) all 1.73; median5: rises 0.60 (0.70) falls 0.57 (0.64) all 1.34;
+[instagram_hm    23.7s]   P4 raw: rises 0.76 (0.87) falls 0.75 (0.85) all 1.72; median5: rises 0.59 (0.71) falls 0.60 (0.70) all 1.33;
+[instagram_hm    25.2s]   Jstar raw: rises 0.80 (0.88) falls 0.76 (0.88) all 1.74; median5: rises 0.74 (0.83) falls 0.58 (0.67) all 1.35;
+[instagram_hm    25.2s]   Jstar raw: rises 0.80 (0.89) falls 0.74 (0.85) all 1.75; median5: rises 0.70 (0.79) falls 0.58 (0.66) all 1.35;
+[instagram_hm    25.2s]   Jstar raw: rises 0.81 (0.91) falls 0.74 (0.86) all 1.74; median5: rises 0.72 (0.79) falls 0.58 (0.67) all 1.35;
+[instagram_hm    26.8s]   W0 raw: rises 0.72 (0.84) falls 0.74 (0.86) all 1.71; median5: rises 0.57 (0.66) falls 0.58 (0.64) all 1.31;
+[instagram_hm    26.8s]   W0 raw: rises 0.74 (0.88) falls 0.75 (0.86) all 1.73; median5: rises 0.59 (0.67) falls 0.59 (0.66) all 1.34;
+[instagram_hm    26.8s]   W0 raw: rises 0.73 (0.86) falls 0.74 (0.85) all 1.73; median5: rises 0.58 (0.67) falls 0.59 (0.68) all 1.32;
+[instagram_hm    28.3s]   Hstar raw: rises 0.70 (0.83) falls 0.75 (0.87) all 1.76; median5: rises 0.57 (0.63) falls 0.61 (0.70) all 1.35;
+[instagram_hm    28.3s]   Hstar raw: rises 0.71 (0.82) falls 0.75 (0.87) all 1.76; median5: rises 0.58 (0.65) falls 0.59 (0.66) all 1.38;
+[instagram_hm    28.3s]   Hstar raw: rises 0.69 (0.81) falls 0.75 (0.85) all 1.76; median5: rises 0.56 (0.62) falls 0.59 (0.69) all 1.36;
+[instagram_hm    29.8s]   P4v raw: rises 0.73 (0.84) falls 0.73 (0.88) all 1.75; median5: rises 0.60 (0.70) falls 0.59 (0.69) all 1.37;
+[instagram_hm    29.8s]   P4v raw: rises 0.73 (0.87) falls 0.75 (0.86) all 1.75; median5: rises 0.61 (0.72) falls 0.57 (0.65) all 1.36;
+[instagram_hm    29.8s]   P4v raw: rises 0.77 (0.88) falls 0.74 (0.85) all 1.75; median5: rises 0.59 (0.70) falls 0.60 (0.70) all 1.36;
+[instagram_hm    31.3s]   SV raw: rises 0.73 (0.86) falls 0.76 (0.87) all 1.78; median5: rises 0.61 (0.70) falls 0.61 (0.69) all 1.37;
+[instagram_hm    31.3s]   SV raw: rises 0.75 (0.87) falls 0.75 (0.88) all 1.79; median5: rises 0.62 (0.73) falls 0.60 (0.69) all 1.40;
+[instagram_hm    31.3s]   SV raw: rises 0.75 (0.87) falls 0.76 (0.85) all 1.79; median5: rises 0.60 (0.71) falls 0.61 (0.72) all 1.40;
+[instagram_hm    39.8s]   ident SV: gap_share median=0.537 [0.256, 0.932] active 5/5
+[instagram_hm    39.8s] saved

@@ -1,0 +1,17 @@
+[reddit_submissions_long    25.6s] data h=4: rho(near=4)=0.150 F=0.118 C=0.032 C90=[0.028 0.036] profile={1: 0.245, 2: 0.162, 3: 0.152, 4: 0.15, 5: 0.146, 6: 0.137, 7: 0.136, 8: 0.131, 9: 0.132, 10: 0.128, 11: 0.125, 12: 0.126, 13: 0.133, 14: 0.124, 15: 0.119, 16: 0.114, 17: 0.112, 18: 0.11, 19: 0.11, 20: 0.11}
+[reddit_submissions_long    25.6s] data h=13: rho(near=2)=0.140 F=0.109 C=0.032 C90=[0.025 0.039] profile={1: 0.197, 2: 0.14, 3: 0.121, 4: 0.132, 5: 0.11, 6: 0.102, 7: 0.089, 8: 0.111}
+[reddit_submissions_long    28.3s]   P4 h=4: C=[0.002 0.002 0.006] F=[0.088 0.088 0.091]
+[reddit_submissions_long    28.3s]   P4 h=13: C=[ 0.001 -0.001  0.004] F=[0.065 0.064 0.066]
+[reddit_submissions_long    31.0s]   Jstar h=4: C=[-0.002  0.005  0.003] F=[0.097 0.093 0.098]
+[reddit_submissions_long    31.0s]   Jstar h=13: C=[0.001 0.006 0.003] F=[0.072 0.071 0.074]
+[reddit_submissions_long    33.8s]   W0 h=4: C=[0.    0.003 0.004] F=[0.087 0.079 0.081]
+[reddit_submissions_long    33.8s]   W0 h=13: C=[0.004 0.008 0.002] F=[0.059 0.057 0.062]
+[reddit_submissions_long    36.4s]   Hstar h=4: C=[0.    0.001 0.004] F=[0.142 0.135 0.136]
+[reddit_submissions_long    36.4s]   Hstar h=13: C=[0.004 0.004 0.011] F=[0.158 0.154 0.156]
+[reddit_submissions_long    39.1s]   Hc h=4: C=[0.001 0.004 0.005] F=[0.125 0.115 0.119]
+[reddit_submissions_long    39.1s]   Hc h=13: C=[0.006 0.003 0.002] F=[0.121 0.118 0.121]
+[reddit_submissions_long    41.9s]   P4v h=4: C=[0.001 0.003 0.005] F=[0.118 0.118 0.122]
+[reddit_submissions_long    41.9s]   P4v h=13: C=[0.001 0.001 0.004] F=[0.121 0.118 0.121]
+[reddit_submissions_long    44.4s]   SV h=4: C=[0.008 0.008 0.011] F=[0.118 0.114 0.113]
+[reddit_submissions_long    44.4s]   SV h=13: C=[0.005 0.015 0.018] F=[0.115 0.109 0.108]
+[reddit_submissions_long    44.4s] saved

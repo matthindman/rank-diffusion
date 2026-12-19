@@ -1,0 +1,25 @@
+[facebook_a     3.4s] data stats done; target mean log P0(13..52) = 0.5511
+[facebook_a    14.7s] fits done: P4 sigma_L0=0.0775 jump_c=0.3503 gap_share(data)=0.472 planted share=0.539; max |diff vs Suite A| P4=0.00e+00
+[facebook_a    15.9s]   cal H s_L=0.00: 0.1777 (target 0.5511)
+[facebook_a    17.1s]   cal H s_L=0.50: 0.2033 (target 0.5511)
+[facebook_a    18.3s]   cal H s_L=1.00: 0.2814 (target 0.5511)
+[facebook_a    19.4s]   cal H s_L=1.50: 0.3911 (target 0.5511)
+[facebook_a    20.5s]   cal H s_L=2.00: 0.5052 (target 0.5511)
+[facebook_a    21.6s]   cal H s_L=2.50: 0.6029 (target 0.5511)
+[facebook_a    22.7s]   cal H s_L=3.00: 0.6769 (target 0.5511)
+[facebook_a    23.7s]   cal J lam=0.02000: 0.2268 (target 0.5511)
+[facebook_a    24.8s]   cal J lam=0.01000: 0.2624 (target 0.5511)
+[facebook_a    25.9s]   cal J lam=0.00500: 0.3205 (target 0.5511)
+[facebook_a    27.0s]   cal J lam=0.00250: 0.3751 (target 0.5511)
+[facebook_a    28.0s]   cal J lam=0.00125: 0.4337 (target 0.5511)
+[facebook_a    28.0s] calibrated: s_L*=2.235 (ok); lambda*=0.00125 (unreachable_grid_end)
+[facebook_a    38.4s]   eval P4: P0(13)=1.340 S1(13)=1.238 S2(13)=3.031 S3(13)=0.188
+[facebook_a    48.6s]   eval Jstar: P0(13)=1.535 S1(13)=1.511 S2(13)=3.066 S3(13)=0.190
+[facebook_a    59.2s]   eval W0: P0(13)=1.277 S1(13)=1.157 S2(13)=2.982 S3(13)=0.195
+[facebook_a    69.6s]   eval Hstar: P0(13)=1.535 S1(13)=1.160 S2(13)=2.958 S3(13)=0.335
+[facebook_a    79.3s]   eval A3: P0(13)=1.285 S1(13)=1.167 S2(13)=2.985 S3(13)=0.188
+[facebook_a    88.1s]   ident P4: gap_share median=0.105 active 0/5 lam_c median=0.00148 (planted lam_c 0.00701)
+[facebook_a    96.7s]   ident Jstar: gap_share median=0.550 active 5/5 lam_c median=0.01199 (planted lam_c 0.00701)
+[facebook_a   105.6s]   ident W0: gap_share median=0.152 active 2/5 lam_c median=0.00202 (planted lam_c 0.00000)
+[facebook_a   114.3s]   ident Hstar: gap_share median=0.886 active 5/5 lam_c median=0.01710 (planted lam_c 0.00000)
+[facebook_a   114.3s] saved results_facebook_a.json
