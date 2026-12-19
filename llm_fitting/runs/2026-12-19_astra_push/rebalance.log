@@ -1,0 +1,10 @@
+waiting for a heavy-job slot; held by:
+  pid 79903 since 2026-12-19 13:10:13 in /Users/hindman/.codex/worktrees/astra-push/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u llm_fitting/runs/2026-12-19_astra_push/calendar_check.py
+RC 0 id failed 0 gap 0.17338576502099884 0.24080967738789855
+RC 0 cluster failed 0 gap 0.16665523194555937 0.2391625168028824
+RC 1 id failed 0 gap 0.09830798056208112 0.15755060704232282
+RC 1 cluster failed 0 gap 0.0971264157998295 0.15444751487164812
+RS 0 id failed 0 gap 0.1850728102570153 0.25502564364607677
+RS 0 cluster failed 0 gap 0.18358030314189708 0.25782713346746655
+RS 1 id failed 0 gap 0.12342454501223274 0.18235512887815702
+RS 1 cluster failed 0 gap 0.1212510604079451 0.18189624767390336

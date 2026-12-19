@@ -1,0 +1,18 @@
+DuckDB 1.3.2
+RC ranked by SQL
+RS ranked by SQL
+window 13 4836 -> 4727
+window 26 4855 -> 4742
+window 39 4839 -> 4725
+window 52 4838 -> 4729
+window 65 4832 -> 4736
+own_D max difference 4.957114441150878e-10
+other_D_x max difference 4.867873049096971e-10
+rate max difference 0.002114164727272716
+Traceback (most recent call last):
+  File "/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/audit_sql.py", line 121, in <module>
+    main()
+  File "/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/audit_sql.py", line 115, in main
+    assert len(t)==20 and np.max(np.abs(t.fall_half1-t.halve))<1e-7
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

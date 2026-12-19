@@ -1,0 +1,20 @@
+waiting for a heavy-job slot; held by:
+  pid 79935 since 2026-12-19 13:14:46 in /Users/hindman/.codex/worktrees/astra-push/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u llm_fitting/runs/2026-12-19_astra_push/time_direction.py
+FB complete 3111 out of 3500
+RC complete 3464 out of 3500
+RS complete 3473 out of 3500
+FB attention 3111 A -0.00829493910496803
+FB items 3111 A -0.0026250937533483613
+FB per_item 3111 A -0.013862102217936373
+FB calendar 3111 A -0.009294974820529314
+FB unflagged 3111 A -0.009321761491481863
+RC attention 3111 A 0.04854280510018205
+RC items 3111 A 0.044171220400728635
+RC per_item 3111 A 0.01987570984678023
+RC calendar 3111 A 0.050425908068145266
+RC unflagged 3111 A 0.04844369441765775
+RS attention 3111 A 0.03322886531661849
+RS items 3111 A 0.011531661845065872
+RS per_item 3111 A 0.003147433836922741
+RS calendar 3111 A 0.03386281652916174
+RS unflagged 3111 A 0.033407443122968665

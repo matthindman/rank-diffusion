@@ -1,0 +1,9 @@
+# Does the right asymmetry imply the right dynamics?
+
+**Scope change before launch.** The original four-panel command was rejected by automatic approval review over restricted Instagram use. No simulation ran in that attempt. This check is limited to the two 2018–22 Reddit development panels and Facebook Era A. Instagram excluded.
+
+Exploratory diagnostic after seeing the paired analyses, before these simulations. Across the paired data, relative falls precede later losses. Neither existing model generates paired data. Test the weaker implication on each model's own single stream. Use the original Gold full-era permanent tiers and gapped survivor window code, and identical cohort rules between empirical and simulated data. This comparison cannot certify strict-prefix or cross-stream predictions.
+
+Separate D = pf−pr into its two slopes and P = (pf+pr)/2. If declines continue and gains flatten, pf is positive and pr near zero. If declines flatten and gains reverse, the same D is possible with smaller P. Ask how often later activity halves relative to the tier after falls vs rises, plus the mirrored doubling contrast. These are the original bottom/top tenths, not balanced triplets. P4 is expected to miss D and the halving gap low on both Reddit panels. S3 is already known to produce a closer D and underpredict persistence. I expect it to miss P and pf low on both and produce too small a halving gap (miss = empirical point outside the 5–95% simulation range in the predicted direction). Show all results. No tests of model adoption.
+
+Fixed P4 params from frozen jumpdist identity, regenerate the Gold starting ladder and drift as in Fork B. S3 via unchanged fdaf0be Gold fit. Seeds 1000–1019 in each (new relative to the published worlds), 1,000 paired entity bootstrap draws on observed windows, holding centering fixed. No parameter choice by score, no new model, gate or threshold.

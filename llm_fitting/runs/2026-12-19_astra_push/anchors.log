@@ -1,0 +1,162 @@
+RC D 0.1323492807732327 S5 0.9843277507267124 0.35905278820434633
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: divide by zero encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: overflow encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-12-19_astra_push/anchors.py:230: RuntimeWarning: invalid value encountered in matmul
+  return (ww@v[sel])/(ww@d[sel])
+RS D 0.2223054025815164 S5 1.0350791176371437 0.18054100217249838
+FB D 0.0307880351514367 S5 0.8420826140647636 0.39724256376516054
+IG D -0.08689863215440391 S5 0.8795638428738459 0.2620268286452943
+                       D  ret_rise  ret_fall   ret_gap   net_gap
+plant
+dip       0.05 -0.045573  0.955717  0.028022  0.904141 -0.015842
+          0.50  0.004247  0.965396  0.040425  0.923440  0.003409
+          0.95  0.042156  0.973304  0.060300  0.941620  0.026190
+dip_trend 0.05  0.596252  1.068069  0.029694  0.996369  0.107199
+          0.50  0.654082  1.074974  0.050015  1.022343  0.138353
+          0.95  0.701168  1.092296  0.077958  1.045550  0.167572
+peak      0.05 -0.031315  0.031197  0.948548 -0.935955 -0.020405
+          0.50  0.000313  0.042429  0.960694 -0.914474  0.003348
+          0.95  0.033397  0.057036  0.973621 -0.896571  0.024812
+permanent 0.05 -0.032262  0.972253  0.973008 -0.041604 -0.040267
+          0.50  0.001848  0.996135  0.997518  0.000629 -0.001442
+          0.95  0.037444  1.019960  1.025219  0.019015  0.016483

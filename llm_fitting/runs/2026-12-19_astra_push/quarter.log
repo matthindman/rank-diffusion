@@ -1,0 +1,8 @@
+RC full-panel intersection 10534 of 12500 common 4832
+RS full-panel intersection 4151 of 5000 common 4832
+trigger weeks [datetime.date(2020, 3, 2) datetime.date(2020, 6, 1)
+ datetime.date(2020, 8, 31) datetime.date(2020, 11, 30)
+ datetime.date(2021, 3, 1)] second weeks [datetime.date(2020, 6, 1) datetime.date(2020, 8, 31)
+ datetime.date(2020, 11, 30) datetime.date(2021, 3, 1)
+ datetime.date(2021, 5, 31)]
+complete 300 480

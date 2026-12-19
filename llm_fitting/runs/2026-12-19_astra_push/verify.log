@@ -1,0 +1,12 @@
+waiting for a heavy-job slot; held by:
+  pid 78374 since 2026-12-19 12:58:21 in /Users/hindman/.codex/worktrees/astra-push/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u llm_fitting/runs/2026-12-19_astra_push/model_check.py
+40 tied/absent panels agree with brute-force permanent ranks
+RC full-panel intersection 10534 of 12500 common 4832
+RS full-panel intersection 4151 of 5000 common 4832
+All 20 prefix x direction x outcome cases pass future replacement, balancing and integer risk checks
+All 4 quarterly slopes verified by least squares. Future replacement leaves all event labels unchanged.
+jumpdist_params_frozen_reddit_submissions_long.json 789f8bd735f3664bb71442757fe7fd9cbf87e6dd5acdf285a80119584a021bc9
+jumpdist_params_frozen_reddit_comments_ext.json d39125579071ae92db55573c69c3a9de9dd34f0c2ff11a43ce44e4410936ecf4
+jumpdist_params_frozen_facebook_a.json f24d4ca813d351c1d09e3fad9c5d8314603b0632dddcd0591e4ce7814e06097c
+matmul vs explicit summation (line: calls, maximum absolute discrepancy) {307: (3, 0.0), 308: (3, 0.0), 474: (12, 2.7755575615628914e-17), 395: (216, 1.7053025658242404e-13)}
+PASS

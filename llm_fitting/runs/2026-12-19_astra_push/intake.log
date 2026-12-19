@@ -1,0 +1,5 @@
+RC {'dataset': 'reddit_comments_ext', 'rows': 26458264, 'ids': 2997905, 'sha256': '93942240d766e5fa306f26d6c7ebda0c2da0c0aac741b76b956f5d65ce92380d', 'excluded_negative': 0, 'excluded_partial': 38347, 'weekly_rows_minmax': [62853, 179598]}
+RC rankings ready 13936
+RS {'dataset': 'reddit_submissions_long', 'rows': 53723472, 'ids': 11876520, 'sha256': '57074a57077f9e66d5f24d70df736e33c6a54d9291c1197f5432d71e2f5c8259', 'excluded_negative': 0, 'excluded_partial': 0, 'weekly_rows_minmax': [126204, 357402]}
+RS rankings ready 5536
+overlap [4836, 4855, 4839, 4838, 4832] max RSS 6726909952

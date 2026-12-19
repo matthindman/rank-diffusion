@@ -1,0 +1,21 @@
+DuckDB 1.3.2
+RC ranked by SQL
+RS ranked by SQL
+window 13 4836 -> 4727
+window 26 4855 -> 4742
+window 39 4839 -> 4725
+window 52 4838 -> 4729
+window 65 4832 -> 4736
+own_D max difference 4.957114441150878e-10
+other_D_x max difference 4.867872216429703e-10
+fall halve max difference 4.926004604222101e-10
+fall double max difference 4.693446187253869e-10
+rise halve max difference 4.5991563335512353e-10
+rise double max difference 3.6842104367273976e-10
+middle halve max difference 3.1223629237686623e-10
+middle double max difference 4.6413502208242363e-10
+Independent reproduction passed across all 20 cells
+FB all equal-size rank tails agree
+RC all equal-size rank tails agree
+RS all equal-size rank tails agree
+108 census-to-ordinal comparisons passed

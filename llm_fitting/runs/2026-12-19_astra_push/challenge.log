@@ -1,0 +1,18 @@
+done RC 0
+done RC 1
+done RS 0
+done RS 1
+world    mode
+decline  balance    0.05   -0.258634
+                    0.50   -0.221853
+                    0.95   -0.184628
+         magnitude  0.05   -0.252040
+                    0.50   -0.229646
+                    0.95   -0.204250
+odd      balance    0.05   -0.037738
+                    0.50   -0.004256
+                    0.95    0.034852
+         magnitude  0.05   -0.022582
+                    0.50   -0.000664
+                    0.95    0.025694
+Name: midpoint, dtype: float64

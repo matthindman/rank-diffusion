@@ -1,0 +1,14 @@
+waiting for a heavy-job slot; held by:
+  pid 80352 since 2026-12-19 13:19:25 in /Users/hindman/.codex/worktrees/astra-push/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u llm_fitting/runs/2026-12-19_astra_push/rebalance.py
+interpreter: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3
+python 3.11.6  pandas 2.2.2  numpy 2.0.1
+== research suite (tests/)
+606 passed, 180 warnings, 13 subtests passed in 98.87s (0:01:38)
+== sealed-data guard
+sealed list: 2 sealed, 0 released, 0 approved runners
+Claude Code hook: wired in .claude/settings.json
+== package suite (Python/rankdiff/tests)
+8 passed in 26.72s
+== legacy guard (facebook legacy panel, defaults; expect 14/15, churn 0.013)
+  >>> v4.3-style score: 14/15   |   mean churn error: 0.013
+HEALTH CHECK: PASS

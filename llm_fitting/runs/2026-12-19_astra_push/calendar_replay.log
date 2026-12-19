@@ -1,0 +1,75 @@
+FB 86 2020-11-02 00:00:00 2022-06-27 00:00:00 published 2020-11-02 00:00:00 2022-06-27 00:00:00 common 2020-11-02 00:00:00 2022-06-27 00:00:00
+Observed replication max error 9.020562075079397e-17
+FB complete
+RS 212 2018-12-03 00:00:00 2022-12-19 00:00:00 published 2020-12-28 00:00:00 2022-08-15 00:00:00 common 2020-11-02 00:00:00 2022-06-27 00:00:00
+Observed replication max error 2.7755575615628914e-17
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+RS historical filtered L0 slots 19786 4K 20000
+RS 0 replication max error 2.5673907444456745e-16
+RS 1 replication max error 2.42861286636753e-16
+RS 2 replication max error 4.371503159461554e-16
+RS 3 replication max error 2.636779683484747e-16
+RS 4 replication max error 2.0816681711721685e-16
+RS 5 replication max error 1.3877787807814457e-16
+RS 6 replication max error 7.632783294297951e-17
+RS 7 replication max error 2.3592239273284576e-16
+RS 8 replication max error 2.498001805406602e-16
+RS 9 replication max error 1.1102230246251565e-16
+RS 10 replication max error 3.191891195797325e-16
+RS 11 replication max error 1.457167719820518e-16
+RS 12 replication max error 3.8163916471489756e-16
+RS 13 replication max error 1.1102230246251565e-16
+RS 14 replication max error 3.400058012914542e-16
+RS 15 replication max error 1.6566609195578508e-16
+RS 16 replication max error 3.0184188481996443e-16
+RS 17 replication max error 1.6653345369377348e-16
+RS 18 replication max error 2.0122792321330962e-16
+RS 19 replication max error 1.1796119636642288e-16
+RS complete
+RC 213 2018-11-26 00:00:00 2022-12-19 00:00:00 published 2020-12-28 00:00:00 2022-08-15 00:00:00 common 2020-11-02 00:00:00 2022-06-27 00:00:00
+Observed replication max error 2.498001805406602e-16
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/rankdiff_rdm.py:321: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(0))) / (tt @ tt))
+RC historical filtered L0 slots 38506 4K 50000
+RC 0 replication max error 3.3306690738754696e-16
+RC 1 replication max error 7.268491364342822e-16
+RC 2 replication max error 8.560860353945543e-16
+RC 3 replication max error 2.8275992658421956e-16
+RC 4 replication max error 4.996003610813204e-16
+RC 5 replication max error 8.604228440844963e-16
+RC 6 replication max error 9.384854005034526e-16
+RC 7 replication max error 4.163336342344337e-16
+RC 8 replication max error 2.914335439641036e-16
+RC 9 replication max error 3.885780586188048e-16
+RC 10 replication max error 6.886852199627924e-16
+RC 11 replication max error 1.8041124150158794e-16
+RC 12 replication max error 2.636779683484747e-16
+RC 13 replication max error 1.3183898417423734e-16
+RC 14 replication max error 4.996003610813204e-16
+RC 15 replication max error 2.636779683484747e-16
+RC 16 replication max error 5.100087019371813e-16
+RC 17 replication max error 4.718447854656915e-16
+RC 18 replication max error 5.065392549852277e-16
+RC 19 replication max error 3.3306690738754696e-16
+RC complete

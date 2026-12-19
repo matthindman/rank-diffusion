@@ -1,0 +1,200 @@
+waiting for a heavy-job slot; held by:
+  pid 79903 since 2026-12-19 13:10:13 in /Users/hindman/.codex/worktrees/astra-push/rank-diffusion :: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -u llm_fitting/runs/2026-12-19_astra_push/calendar_check.py
+RS ordinal A 0.0539 n 4922
+RS fixed A 0.0478 n 4643
+RS activity A 0.063 n 4922
+RS items A -0.0134 n 4922
+RS omit_score_weeks A 0.0535 n 4922
+RS matched86 A 0.0392 n 4991
+RC ordinal A 0.0544 n 11949
+RC fixed A 0.0336 n 10569
+RC activity A 0.0494 n 11949
+RC items A 0.0395 n 11949
+RC omit_score_weeks A 0.0556 n 11949
+RC matched86 A 0.0397 n 12387
+FB ordinal A 0.0001 n 3369
+FB fixed A -0.0105 n 3111
+FB activity A -0.0061 n 3369
+FB items A 0.0057 n 3369
+FB matched86 A 0.0001 n 3369
+jumpdist_params_frozen_reddit_submissions_long.json 789f8bd735f3664bb71442757fe7fd9cbf87e6dd5acdf285a80119584a021bc9
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+RS P4 all 20 D reproductions passed
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: divide by zero encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: overflow encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: invalid value encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: divide by zero encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: overflow encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: invalid value encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+RS S3 all 20 D reproductions passed
+jumpdist_params_frozen_reddit_comments_ext.json d39125579071ae92db55573c69c3a9de9dd34f0c2ff11a43ce44e4410936ecf4
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+RC P4 all 20 D reproductions passed
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: divide by zero encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: overflow encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: invalid value encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: divide by zero encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: overflow encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: invalid value encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+RC S3 all 20 D reproductions passed
+jumpdist_params_frozen_facebook_a.json f24d4ca813d351c1d09e3fad9c5d8314603b0632dddcd0591e4ce7814e06097c
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+FB P4 all 20 D reproductions passed
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:966: RuntimeWarning: Mean of empty slice
+  m0 = np.nanmean(X[:b0_len], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:297: RuntimeWarning: Mean of empty slice
+  v1 = np.nanmean(d1 * d1, axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:298: RuntimeWarning: Mean of empty slice
+  v2 = np.nanmean(d2 * d2, axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: divide by zero encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: overflow encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:307: RuntimeWarning: invalid value encountered in matmul
+  r1 = l1 - A @ np.linalg.lstsq(A, l1, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: divide by zero encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: overflow encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:308: RuntimeWarning: invalid value encountered in matmul
+  r2 = l2 - A @ np.linalg.lstsq(A, l2, rcond=None)[0]
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:695: RuntimeWarning: Mean of empty slice
+  a0 = np.nanmean(Xsub[o:o + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:696: RuntimeWarning: Mean of empty slice
+  a1 = np.nanmean(Xsub[o + H - W:o + H], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:697: RuntimeWarning: Mean of empty slice
+  b0 = np.nanmean(Xsub[o + H + g:o + H + g + W], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:698: RuntimeWarning: Mean of empty slice
+  b1 = np.nanmean(Xsub[o + 2 * H + g - W:o + 2 * H + g], axis=0)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: divide by zero encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: overflow encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:474: RuntimeWarning: invalid value encountered in matmul
+  return float(a @ C @ b)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: divide by zero encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: overflow encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/common_rankdiff.py:395: RuntimeWarning: invalid value encountered in matmul
+  rates.append((tt @ (lad - lad.mean(axis=0))) / tt2)
+/Users/hindman/.codex/worktrees/astra-push/rank-diffusion/llm_fitting/runs/2026-11-25_common_model/round3_gold_benchmark.py:73: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(seg, axis=0)
+FB S3 all 20 D reproductions passed
