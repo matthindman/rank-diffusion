@@ -8,7 +8,7 @@ ends; cohort = the top K by mean log level over the selection window (disjoint f
       (raw), minus loading x aggregate level, minus the co-movement cluster's mean level (k-means, k = 20)
   D8  sign asymmetry: Spearman within change-1 risers and fallers (split at the median), and quintile rank means
   D9  lag profile (one origin): gaps 0, 26, 52 (Reddit)
-  D10 Reddit at Facebook's settings and dates: 4-week windows, 26-week changes, gaps 0/4/8, from 2020-12-28
+  D10 Reddit at Facebook's settings and dates: 4-week windows, 26-week changes, gaps 0/4/8, from 2020-11-02 (Era A)
 
     python llm_fitting/runs/2026-10-18_pnas_push/momentum_decomposition.py <panel>
 """
@@ -172,8 +172,9 @@ if reddit:
         if a + 2 * h + 2 * w + g <= T:
             res["D9"][g] = rho(*changes("x", coh, a, w, h, g))
     print("D9 lag profile (origin week 26): " + ", ".join(f"g{g} {v:+.3f}" for g, v in res["D9"].items()), flush=True)
-    # D10: Facebook's settings and dates
-    t_fb = int(np.argmin(np.abs(dates - pd.Timestamp("2020-12-28"))))
+    # D10: Facebook's settings and Era A dates (2020-11-02..2022-06-27, omitting 2021-10-18;
+    # fixed 2026-12-19 per §2z-ef from the historical 2020-12-28 offset)
+    t_fb = int(np.argmin(np.abs(dates - pd.Timestamp("2020-11-02"))))
     coh_fb = cohort(t_fb, t_fb + 13)
     for g in (0, 4, 8):
         vals = [rho(*changes("x", coh_fb, a, 4, 26, g)) for a in origins(t_fb + 13, 4, 26, g, min(T, t_fb + 86))]

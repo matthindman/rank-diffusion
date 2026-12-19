@@ -315,7 +315,9 @@ def run_d3_matched_length_and_placebo() -> dict:
     print("\n================ D3: MATCHED-LENGTH REDDIT & s_vol COUNT-NOISE PLACEBO ================", flush=True)
     out = dict(matched_length={}, multi_gap={}, s_vol_placebo={})
 
-    # 1. Matched-length Reddit: 86w from R19 date (approx week 109..195 -> 2020-12-28..2022-08-22) + 52w (last 52w)
+    # 1. Matched-length Reddit: 86w from historical R19 offset (idx86=109 -> 2020-12-28..2022-08-22) + 52w (last 52w)
+    # Note (§2z-ef, 2026-12-19): Facebook Era A actually starts 2020-11-02 (omitting 2021-10-18), 8 weeks earlier than R19's
+    # historical 2020-12-28 start; kept here only for historical reproduction of round2a_diagnostics.json.
     for pn in ["reddit_comments_ext", "reddit_submissions_long"]:
         data, _ = load_cached(pn)
         X, R, floors, K = data["X"].astype(float), data["R"].astype(float), data["floors"].astype(float), int(data["K"])

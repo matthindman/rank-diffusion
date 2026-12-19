@@ -1,11 +1,14 @@
 """R19 of PLAN.md (owner, 2026-10-21: "Yes, worth doing Reddit sims on FB settings"): Reddit at Facebook's settings and
 dates, against Reddit's own homogeneous worlds.
 
-The Reddit universe frame, and each world's frame, is cut to the 86 weeks starting at the week nearest 2020-12-28
-(Facebook's first week) and renumbered from 0; `r18_facebook.fb_stats` is then applied unchanged, so every number is
-Facebook's statistic computed by Facebook's code.  Worlds: the Reddit model fitted on the whole panel as R12 and R17
-(`r12_hetgrowth.fit_model`, L0 from weeks < 30), the matched control (`control_num`) and the calibrated model
-(`control`), simulated over the whole panel and cut to the same window.
+The Reddit universe frame, and each world's frame, is cut to Facebook Era A's 86 observed Mondays
+(2020-11-02 through 2022-06-27, omitting 2021-10-18) and renumbered from 0; `r18_facebook.fb_stats` is then applied
+unchanged, so every number is Facebook's statistic computed by Facebook's code.
+Note (§2z-ef, 2026-12-19): the archived §2z-dv R19 outputs (`r19_data__*.json`) inadvertently used 2020-12-28
+(8 weeks late) and did not omit 2021-10-18; see `llm_fitting/runs/2026-12-19_astra_push/calendar_check.py` for the
+side-by-side audit showing the corrected calendar strengthens Reddit's persistence gap over Facebook. Worlds: the Reddit
+model fitted on the whole panel as R12 and R17 (`r12_hetgrowth.fit_model`, L0 from weeks < 30), the matched control
+(`control_num`) and the calibrated model (`control`), simulated over the whole panel and cut to the same window.
 
     python r19_fbsettings.py data <panel>                      fb_stats on the cut data frame; writes the window
     python r19_fbsettings.py boot <panel>                      200 bootstrap draws (as R18-A1)
@@ -31,11 +34,29 @@ import r12_hetgrowth as h  # noqa: E402
 import r17_round8 as r17  # noqa: E402
 import r18_facebook as fb  # noqa: E402
 
-FB_START, T_W = pd.Timestamp("2020-12-28"), 86
+FB_START, FB_END, FB_OMIT, T_W = (
+    pd.Timestamp("2020-11-02"),
+    pd.Timestamp("2022-06-27"),
+    pd.Timestamp("2021-10-18"),
+    86,
+)
+FB_CALENDAR = pd.date_range(FB_START, FB_END, freq="W-MON")
+FB_STAMPS = FB_CALENDAR[FB_CALENDAR != FB_OMIT]  # exact 86 observed Era A Mondays
 
 
-def cut(fr, t0):
-    """The frame's weeks t0 .. t0 + 85, renumbered from 0."""
+def cut(fr, t0, *, omit_offset=None):
+    """Cut to 86 observed Era A Mondays when `ts` is present, else periods t0..t0+85 (skipping omit_offset if set)."""
+    if "ts" in fr.columns:
+        c = fr[fr["ts"].isin(FB_STAMPS)].copy()
+        wk_map = {ts: i for i, ts in enumerate(sorted(c["ts"].unique()))}
+        c["period"] = c["ts"].map(wk_map).astype(int)
+        return c
+    if omit_offset is not None:
+        keep = [t0 + k for k in range(T_W + 1) if k != omit_offset][:T_W]
+        c = fr[fr["period"].isin(keep)].copy()
+        p_map = {p: i for i, p in enumerate(keep)}
+        c["period"] = c["period"].map(p_map).astype(int)
+        return c
     c = fr[(fr["period"] >= t0) & (fr["period"] < t0 + T_W)].copy()
     c["period"] = c["period"] - t0
     return c
@@ -132,9 +153,10 @@ def mode_worlds(pn, variant, s0, s1):
     q = h.het_params(p, ladder, variant)
     del df
     gc.collect()
+    omit_off = int((FB_OMIT - FB_START).days // 7)
     for seed in range(s0, s1 + 1):
         fr, _, _ = h.sim_frame(q, L0, T, seed, K)
-        c = cut(fr, t0)
+        c = cut(fr, t0, omit_offset=omit_off)
         del fr
         out = dict(panel=pn, world=variant, seed=seed, t0=t0, **fb.fb_stats(c, K, T_W))
         (HERE / f"r19_world__{pn}__{variant}__s{seed}.json").write_text(json.dumps(out, indent=1, default=float))
