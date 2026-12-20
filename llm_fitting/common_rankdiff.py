@@ -1191,19 +1191,38 @@ def estimate_common(
         if scale_moment == "meta":
             # Round 6 meta lasting split: preserve exact mean-square (phi, V_xi, sigma_obs) so short-lag
             # forecast calibration is untouched, and split ONLY lasting variance into diffusive core + rare Gaussian jumps.
+            # Floor the diffusive core BEFORE taking the jump gap so diffusive + jump variance always sum to 100%
+            # of fit_var["sL2_b"] (prevents +15% double-counting when fit0["sL2_b"] < 0.15 * fit_var["sL2_b"]).
             fit, ratio_last = fit_var, ratio0
-            if (not asymmetry) and gap_share > JUMP_MIN_SHARE and lam_c0 > 0.0:
+            sL2_rem = np.where(
+                np.isfinite(fit_var["sL2_b"]) & np.isfinite(fit0["sL2_b"]),
+                np.clip(fit0["sL2_b"], 0.15 * fit_var["sL2_b"], fit_var["sL2_b"]),
+                fit_var["sL2_b"],
+            )
+            gap_meta = np.where(
+                np.isfinite(fit_var["sL2_b"]) & np.isfinite(sL2_rem),
+                np.maximum(fit_var["sL2_b"] - sL2_rem, 0.0),
+                np.nan,
+            )
+            ok_m = in_k & np.isfinite(gap_meta) & np.isfinite(fit_var["sL2_b"])
+            lam_c_m = (
+                float(np.sum(w_oct[ok_m] * gap_meta[ok_m]) / max(float(np.sum(w_oct[ok_m] * s_sc0[ok_m] ** 2)), 1e-12))
+                if ok_m.any() else 0.0
+            )
+            gap_share_m = (
+                float(np.sum(w_oct[ok_m] * gap_meta[ok_m]) / max(float(np.sum(w_oct[ok_m] * tot_last[ok_m])), 1e-12))
+                if ok_m.any() else 0.0
+            )
+            if (not asymmetry) and gap_share_m > JUMP_MIN_SHARE and lam_c_m > 0.0:
                 jump_lam = JUMP_LAM_FIXED
-                jump_c = lam_c0 / jump_lam
-                sL2_rem = np.where(
-                    np.isfinite(fit_var["sL2_b"]) & np.isfinite(fit0["sL2_b"]),
-                    np.clip(fit0["sL2_b"], 0.15 * fit_var["sL2_b"], fit_var["sL2_b"]),
-                    fit_var["sL2_b"],
-                )
+                jump_c = lam_c_m / jump_lam
                 fit = {**fit_var, "sL2_b": sL2_rem}
-                jump_diag = dict(active=True, mode="meta_gaussian_split", gap_share=gap_share,
-                                 gap_band=gap0.tolist(), lam_c=lam_c0,
+                jump_diag = dict(active=True, mode="meta_gaussian_split", gap_share=gap_share_m,
+                                 gap_band=gap_meta.tolist(), lam_c=lam_c_m,
                                  jump_var_per_week_at_K=jump_lam * jump_c, jump_sd_at_K=math.sqrt(jump_c))
+            else:
+                jump_diag = dict(active=False, gap_share=gap_share_m, gap_band=gap_meta.tolist(),
+                                 lam_c=lam_c_m, sse_profile=sse_profile)
         else:
             fit, ratio_last = fit0, ratio0
             # Symmetric jumps belong to the core model; the Stage 3 comparator's tail process is its surge.

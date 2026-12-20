@@ -512,4 +512,39 @@ def test_jump_simulator_variance_matches_formula():
         assert 0.8 < ratio < 1.25
 
 
+def test_meta_split_conserves_lasting_variance_when_floor_hits():
+    """scale_moment='meta' must conserve total lasting variance even when fit0 hits the 15% diffusive floor."""
+    # Pure jump lasting dynamics (sigma_L0=0) forces fit0 below 0.15 * fit_var across inside-K bands.
+    p_true, L0 = _make_planted_params(
+        N=8000, K=2000, sigma_L0=0.0, beta=0.0, phi=0.70,
+        a_xi=-1.4, b_xi=0.08, a_obs=-1.6, b_obs=0.0, s_vol=0.4, gamma_L=0.0, a_abs=-8.0, b_abs=0.0,
+    )
+    p_j = cr.CommonParams(**{**p_true.__dict__, "jump_lam": 0.02, "jump_c": 1.0, "jump_dist": "gaussian"})
+    X, R, _ = cr.simulate_common_panel(p_j, L0, T_sim=100, seed=19, apply_absence=False, burn=15)
+    p_hat = cr.estimate_common(X, R, K=2000, refine_drift=False, scale_moment="meta")
+    jd = p_hat.diag["jumps"]
+    assert jd["active"] is True
+    sL2_var = np.asarray(p_hat.diag["sL2_band_var"], dtype=float)
+    sL2_rem = np.asarray(p_hat.diag["sL2_band"], dtype=float)
+    gap_b = np.asarray(jd["gap_band"], dtype=float)
+    nb = len(sL2_var)
+    in_k = np.arange(nb) < (nb - 1)
+    ok = in_k & np.isfinite(sL2_var) & np.isfinite(sL2_rem) & np.isfinite(gap_b)
+    assert ok.any()
+    # Verify the test actually exercised the 15% diffusive floor
+    assert np.any(np.isclose(sL2_rem[ok], 0.15 * sL2_var[ok], rtol=1e-9, atol=1e-12))
+    # Exact band-by-band conservation: diffusive + jump gap == measured lasting variance (zero double-counting)
+    assert np.allclose(sL2_rem[ok] + gap_b[ok], sL2_var[ok], rtol=1e-12, atol=1e-12)
+    assert jd["gap_share"] <= 0.85 + 1e-12
+    # Exact octave-weighted conservation using the instantiated jump_lam * jump_c * s_sc(z)^2
+    edges = cr._band_edges(2000, 8000)
+    b_idx = np.clip(np.searchsorted(edges, np.arange(1, 8001), side="right") - 1, 0, nb - 1)
+    w_oct = np.minimum(np.bincount(b_idx, minlength=nb).astype(float), 100.0)
+    band_z = np.asarray(p_hat.diag["band_z"], dtype=float)
+    s_sc0 = cr._jump_scale_of(p_hat.b_xi, band_z, p_hat.z_K)
+    modeled = sL2_rem[ok] + (p_hat.jump_lam * p_hat.jump_c) * (s_sc0[ok] ** 2)
+    assert np.isclose(float(np.sum(w_oct[ok] * modeled)), float(np.sum(w_oct[ok] * sL2_var[ok])), rtol=1e-10, atol=1e-12)
+
+
+
 

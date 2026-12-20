@@ -14999,3 +14999,25 @@ All paths below are under `llm_fitting/runs/2026-12-17_overnight/` unless given 
 - **Ledgers:** Existing DEVELOPMENT panels only; zero new dataset exposure (`EXPOSURE_LEDGER.md` unchanged), zero Gate v1 evaluations (`GATE_LEDGER.md` unchanged; see `GATE_ROWS.md`), zero sealed data contact.
 - **Replay command:** `bash llm_fitting/runs/2026-12-19_astra_push/run.sh` (from repository root with `/Volumes/T9` mounted).
 - **Document & template sync:** Finding 3 and Discussion in `llm_fitting/SUBSTANTIVE_INSIGHTS_DIGITAL_ATTENTION_2026-11-27.md`, `paper/keynumbers_9sc.tex`, and `paper/pnas_template_9sc.tex` updated to incorporate the pure-rank arrow of time, cross-stream halving risk, Fork B selection resolution, corrected R19 calendar numbers, and the $1/h$ kurtosis-decay theoretical clarification for Finding 1's 52-week tail gap.
+
+---
+
+## 2z-eg. 2026-12-20 — CODE BUG FIX (`common_rankdiff.py` `scale_moment="meta"`): Eliminate +15% diffusive-floor variance double-counting when robust core hits the 15% floor. Bit-identical on Facebook, Reddit Comments, and Reddit Submissions; fixes Instagram `+14.66%` lasting-variance excess; zero gate evaluations; zero sealed contact
+
+**Provenance.**
+- **Bug report & verification:** Reported by the owner on 2026-12-20; independently verified and fixed by Antigravity (Gemini) from `d272d28` on `main` at the owner's instruction ("review this report of a bug, and fix it if you confirm it is a real issue. then commit and push.").
+
+**Bug confirmed (`llm_fitting/common_rankdiff.py:1177–1206`).**
+- Under `scale_moment="meta"` (Round 6 lasting-variance split), the estimator previously computed the jump variance `gap0 = max(fit_var["sL2_b"] - fit0["sL2_b"], 0)` *before* flooring the diffusive core `sL2_rem = clip(fit0["sL2_b"], 0.15 * fit_var["sL2_b"], fit_var["sL2_b"])`. Whenever any inside-$K$ band had `fit0["sL2_b"] < 0.15 * fit_var["sL2_b"]`, the `0.15 * fit_var["sL2_b"] - fit0["sL2_b"]` lift was double-counted in both `sL2_rem` and `jump_c`, violating the variance-conserving split by up to `+15%`.
+- **Verified pre-fix impact on the four DEVELOPMENT panels (`scale_moment="meta"`, `refine_drift=False`):**
+  - `facebook_a`: `0/7` bands hit floor, modeled/measured ratio `1.000000` (`jump_c = 0.33352`, `gap_share = 0.4718`).
+  - `reddit_comments_ext`: `0/7` bands hit floor, ratio `1.000000` (`jump_c = 0.18067`, `gap_share = 0.5437`).
+  - `reddit_submissions_long`: `0/7` bands hit floor, ratio `1.000000` (`jump_c = 0.17087`, `gap_share = 0.3871`).
+  - `instagram_hm`: **`6/7` bands hit floor** (bands 0, 2, 3, 4, 5, 6 at `1.1500`), total ratio **`1.146609`** (`+14.66%` excess; `jump_c = 0.22535`, `gap_share = 0.9774`).
+
+**Fix & post-fix verification.**
+- Inside `scale_moment == "meta"`, `sL2_rem` is now floored *first*, and `gap_meta = max(fit_var["sL2_b"] - sL2_rem, 0)`, `lam_c_m`, and `gap_share_m` are computed from `sL2_rem`, guaranteeing exact band-by-band (`sL2_rem + gap_meta == fit_var["sL2_b"]`) and octave-weighted variance conservation (`1.000000`). `scale_moment="robust"` is untouched.
+- **Post-fix on all four DEVELOPMENT panels:**
+  - `facebook_a`, `reddit_comments_ext`, `reddit_submissions_long`: **bit-identical** (`ratio = 1.000000`; exact same `gap_share`, `jump_c`, `sigma_L0`, `beta`).
+  - `instagram_hm`: **`ratio = 1.000000`** (`gap_share 0.9774 → 0.8308`, `jump_c 0.22535 → 0.19155`; `sigma_L0 = 0.04552`, `beta = 0.3859` unchanged).
+- **Regression test:** Added `test_meta_split_conserves_lasting_variance_when_floor_hits` in `tests/test_common_rankdiff.py` (verifies floor activation, exact bandwise sum `1e-12`, `gap_share ≤ 0.85`, and exact octave-weighted variance conservation `1e-10`). Zero sealed data contact; `scripts/health_check.sh` passed.
