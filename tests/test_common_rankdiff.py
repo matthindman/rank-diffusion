@@ -546,5 +546,27 @@ def test_meta_split_conserves_lasting_variance_when_floor_hits():
     assert np.isclose(float(np.sum(w_oct[ok] * modeled)), float(np.sum(w_oct[ok] * sL2_var[ok])), rtol=1e-10, atol=1e-12)
 
 
+def test_closed_form_atlas_drift_balance_bottom_conserves_sum():
+    """Opt-in balance_bottom=True conserves total drift sum_k g(k) == 0 while leaving defaults bit-identical."""
+    N = 1000
+    k = np.arange(1, N + 1, dtype=float)
+    ladder = 10.0 - 1.1 * np.log(k)
+    L_K = float(ladder[249])
+    dz0, dg0 = cr._closed_form_atlas_drift(0.10, 0.0, L_K, -2.0, 6.0, ladder, N)
+    dz1, dg1 = cr._closed_form_atlas_drift(0.10, 0.0, L_K, -2.0, 6.0, ladder, N, balance_bottom=False)
+    assert np.array_equal(dz0, dz1) and np.array_equal(dg0, dg1)
+    # Unbalanced closed-form Atlas drift has strictly negative sum (net downward outflow)
+    z_full = np.log(np.clip((k - 0.5) / N, cr.Z_CLIP, 1.0))
+    g_unbal = np.interp(z_full, dz0, dg0)
+    assert float(np.sum(g_unbal)) < -1e-3
+    # Balanced bottom returns outflow to lowest 10% of ranks, keeping top 90% identical and sum == 0
+    dz_b, dg_b = cr._closed_form_atlas_drift(0.10, 0.0, L_K, -2.0, 6.0, ladder, N, balance_bottom=True)
+    assert dz_b.size == N and dg_b.size == N
+    assert abs(float(np.sum(dg_b))) < 1e-12
+    top90 = k <= 0.9 * N
+    assert np.allclose(dg_b[top90], g_unbal[top90], rtol=1e-12, atol=1e-12)
+
+
+
 
 

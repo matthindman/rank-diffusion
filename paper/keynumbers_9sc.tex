@@ -88,7 +88,9 @@
 \newcommand{\CrossRankJump}{\KNrec{1.56}}
 \newcommand{\CrossFixedLadder}{\KNrec{1.05}}
 
-%% Heavy-tailed lasting change: Var / (IQR/1.349)^2 (SUBST §1; MS §2z-dz; Fork B REPORT_GOAL2_FORK_B.md)
+%% Heavy-tailed lasting change: Var / (IQR/1.349)^2 (SUBST §1; MS §2z-dz; Fork B; 2026-12-25/29 checks)
+\newcommand{\WkLastShareRange}{\KNrpt{2--13\%}}       % model-free share of 1w change still visible 13-26w later
+\newcommand{\AnnThreeYrMult}{\KNrpt{\ensuremath{1.8\text{--}2.5\times}}} % 3yr vs 1yr annual-list replacement ratio (RD/SO/GH)
 \newcommand{\TailFiftyTwoFB}{\KNrec{1.58}}
 \newcommand{\TailTwentySixIG}{\KNrec{1.71}} % IG max empirical tail horizon is 26w (distinct from 13w G2 max)
 \newcommand{\TailFiftyTwoRC}{\KNrec{1.98}}
@@ -107,8 +109,14 @@
 \newcommand{\GammaNRS}{\KNrec{0.078}}      \newcommand{\GammaNRSCI}{\KNrec{[0.033, 0.138]}}
 \newcommand{\GammaERS}{\KNrec{0.120}}      \newcommand{\GammaERSCI}{\KNrec{[0.085, 0.179]}}
 \newcommand{\GammaNFB}{\KNrec{0.187}}      \newcommand{\GammaEFB}{\KNrec{0.072}}
-\newcommand{\BetaRecovRC}{\KNrec{0.13}}    % recovery-checked lasting beta on Comments (MS §2z-dq)
+\newcommand{\BetaRecovRC}{\KNrec{0.13}}    % recovery-checked lasting beta on Comments (MS §2z-dq; ~0.17 Opus 5.6)
 \newcommand{\GeomEffectRS}{\KNrec{+0.061}} \newcommand{\GeomEffectCI}{\KNrec{[0.031, 0.091]}}
+
+%% Time in place descriptive stylized fact (top-1,000 leaders, 850 GH; 10x fall/silence; Opus 5.6 2026-12-25)
+\newcommand{\TipAUCRange}{\KNrpt{81--87\%}}           % FB 83%, RC 87%, RS 81%, GH 86% (IG 63%)
+\newcommand{\TipRankAUCRange}{\KNrpt{50--66\%}}       % present-rank AUC across same 5 panels
+\newcommand{\TipNewFallRD}{\KNrpt{16--19\%}}          % <13w arrivals falling 10x (FB 16%, RC 17%, RS 19%; GH 62%)
+\newcommand{\TipEstFallRD}{\KNrpt{0.3--1.4\%}}        % established leaders falling 10x (FB 1.4%, RC 0.3%, RS 0.7%; GH 4.3%)
 
 %% Persistent volatility heterogeneity within long-run rank tiers (SUBST §5; MS §2z-dy)
 \newcommand{\VolRatioFB}{\KNrec{\ensuremath{3.32\times}}}
@@ -129,7 +137,8 @@
 %% 3. PARSIMONY & MECHANISM ABLATION CLIFF (SUITE A; ROUND 10B, REPORT-SOURCED)
 %% ============================================================================
 \newcommand{\ScalarsParent}{\KNrec{12}}
-\newcommand{\ScalarsReduced}{\KNrpt{9}}
+\newcommand{\ScalarsCore}{\KNrec{7}}       % 7 dynamical scalars on fully observed platforms
+\newcommand{\ScalarsReduced}{\KNrec{9}}    % 7 dyn + 2 absence scalars when censoring/intermittency is material
 \newcommand{\ScalarsLegacy}{\KNrec{\ensuremath{\sim 500}}}
 
 %% Mean ΔX-CRPS across 17 panel x horizon `all` cells (PARS §3; verified JSON)
@@ -189,7 +198,7 @@
 
 %% Goal 1 key structural diagnostics across ablation arms (20-seed medians; PARS §4)
 \newcommand{\PFourBndRange}{\KNrpt{0.996--1.024}}
-\newcommand{\PFourROneIG}{\KNrpt{0.775}}        % vs M0 0.618, EMP 0.392
+\newcommand{\PFourROneIG}{\KNrec{0.608}}        % post-1c5ec8c IG bug fix (was 0.775 pre-fix; M0 0.618, EMP 0.392; MS §2z-eh)
 \newcommand{\MZeroROneIG}{\KNrec{0.618}}
 \newcommand{\AThreeROneIG}{\KNrpt{0.814}}
 \newcommand{\PFourDepRC}{\KNrpt{0.0127}}        \newcommand{\PFourDepRS}{\KNrpt{0.0126}}
@@ -211,13 +220,20 @@
 \newcommand{\GateModARC}{\KNrec{0.123}}  \newcommand{\GateModARS}{\KNrec{0.188}}
 \newcommand{\GateMZeroFB}{\KNrec{0.089}} \newcommand{\GateMZeroIG}{\KNrec{0.306}}
 \newcommand{\GateMZeroRC}{\KNrec{0.113}} \newcommand{\GateMZeroRS}{\KNrec{0.178}}
+\newcommand{\GatePFourFB}{\KNrec{0.088}} \newcommand{\GatePFourIG}{\KNrec{0.299}}
+\newcommand{\GatePFourRC}{\KNrec{0.153}} \newcommand{\GatePFourRS}{\KNrec{0.199}}
 \newcommand{\GateSThreeFB}{\KNrec{0.091}}\newcommand{\GateSThreeIG}{\KNrec{0.304}}
 \newcommand{\GateSThreeRC}{\KNrec{0.124}}\newcommand{\GateSThreeRS}{\KNrec{0.198}}
 \newcommand{\GateNoiseSE}{\KNrpt{0.010--0.020}} % Round 10A Screen S1
 
-\DefKN{all}{P4}{gate}{\KNpend{G2}}
-\DefKN{all}{C2}{gate}{\KNpend{G2}}
+\DefKN{all}{P4}{gate}{\GatePFourFB/\GatePFourIG/\GatePFourRC/\GatePFourRS}
+\DefKN{all}{C2}{gate}{\KNrec{0.075/0.359/0.132/0.216}}
 \DefKN{all}{M0}{gate}{\GateMZeroFB/\GateMZeroIG/\GateMZeroRC/\GateMZeroRS}
+
+%% Regulars vs. Visitors scope boundary (GitHub; Opus 5.6 2026-12-25)
+\newcommand{\GHVisitorShare}{\KNrpt{37\%}}
+\newcommand{\GHFullErr}{\KNrpt{22.5}}
+\newcommand{\GHRegErr}{\KNrpt{1.7}}
 
 %% Black-box ML empirical ceiling (Fork C; REPORT_FORK_C.md, 17 all-cohort cells vs. P4)
 \newcommand{\GBMMeanDelta}{\KNrpt{-2.55\%}}      % mean X-CRPS vs P4 across 17 cells (median -2.25%)
@@ -246,6 +262,10 @@
 \newcommand{\ArrowAnnRC}{\KNrec{+5.44}}    \newcommand{\ArrowAnnRS}{\KNrec{+5.39}}
 \newcommand{\ArrowPFourRC}{\KNrec{+0.57}}  \newcommand{\ArrowPFourRS}{\KNrec{+0.19}}
 \newcommand{\ArrowSThreeRC}{\KNrec{+2.69}} \newcommand{\ArrowSThreeRS}{\KNrec{+3.17}}
+\newcommand{\ArrowPacesMed}{\KNrec{-0.18}} \newcommand{\ArrowPacesCI}{\KNrec{[-0.99, +0.97]}} % 20 stationary fixed-pace worlds (MS §2z-eh)
+\newcommand{\SpikeKeepRange}{\KNrpt{36--42\%}}   % 1w 3x climb 26w retention (vs 67-69% falls; Opus 5.6)
+\newcommand{\FallKeepRange}{\KNrpt{67--69\%}}
+\newcommand{\GradKeepRC}{\KNrec{69.3\%}}   \newcommand{\GradKeepRS}{\KNrec{78.7\%}}  % 13w gradual 3x build 26w retention (MS §2z-eh)
 \newcommand{\XStreamDRC}{\KNrec{+0.266}}   \newcommand{\XStreamDRCCI}{\KNrec{[+0.205, +0.336]}}
 \newcommand{\XStreamDRS}{\KNrec{+0.299}}   \newcommand{\XStreamDRSCI}{\KNrec{[+0.236, +0.361]}}
 \newcommand{\HalveCP}{\KNrec{38.5\%}}      \newcommand{\HalveCPBase}{\KNrec{18.0\%}}  \newcommand{\HalveCPGap}{\KNrec{+20.4}}
@@ -277,12 +297,13 @@
 \newcommand{\SThreeLev}{\KNrec{0.89}}      \newcommand{\EmpLevRD}{\KNrec{1.11--1.13}}
 \newcommand{\ShareCorrSTwo}{\KNrec{-0.44}} \newcommand{\ShareCorrSThree}{\KNrec{+0.81}}
 
-%% Rank != Concentration (SUBST §4; MS §2z-dj/dk)
+%% Rank != Concentration (SUBST §4; MS §2z-dj/dk/eh)
 \newcommand{\AskTenure}{\KNrec{209/213}}   \newcommand{\AskShareDrop}{\KNrec{\ensuremath{11.3\%\to 4.9\%}}}
-\newcommand{\MemesTenure}{\KNrec{196/212}} \newcommand{\MemesShareDrop}{\KNrec{\ensuremath{7.0\%\to 1.8\%}}}
+\newcommand{\MemesTenure}{\KNrec{196/212}} \newcommand{\MemesShareDrop}{\KNrec{\ensuremath{4\%\to 11\%\to 1.3\%}}}
 \newcommand{\FBHeadShares}{\KNrec{\ensuremath{23.9\%\to 22.2\%\to 22.9\%}}}
 \newcommand{\RSHeadShareDrop}{\KNrec{\ensuremath{50.2\%\to 34.0\%}}}
-\newcommand{\RSHeadBand}{\KNrec{[49.0\%, 64.2\%]}}
+\newcommand{\RSHeadBand}{\KNrpt{[42\%, 58\%]}}   % balanced stationary 20-seed 90% band (Comments [58%, 70%])
+\newcommand{\RCHeadBand}{\KNrpt{[58\%, 70\%]}}
 \newcommand{\RSNewcomerRep}{\KNrec{36\%}}  \newcommand{\RCNewcomerRep}{\KNrec{46\%}}
 \newcommand{\RCHeadShareDrop}{\KNrec{\ensuremath{61.0\%\to 49.7\%}}}
 \newcommand{\RSItemShareDrop}{\KNrec{\ensuremath{22.4\%\to 8.7\%}}}

@@ -326,9 +326,14 @@ def _smooth_ladder_slope(ladder_desc: np.ndarray, grid_r: np.ndarray) -> tuple[n
 
 
 def _closed_form_atlas_drift(sigma_L0: float, beta: float, L_K: float, u_lo: float, u_hi: float,
-                             ladder_desc: np.ndarray, N: int, jump_var_fn=None) -> tuple[np.ndarray, np.ndarray]:
+                             ladder_desc: np.ndarray, N: int, jump_var_fn=None,
+                             balance_bottom: bool = False) -> tuple[np.ndarray, np.ndarray]:
     """Closed-form Atlas balance drift g(k) = -d(k s_k)/dk with s_k = sigma_L^2(k) / (2 S_k)
-    (sigma_L^2 is the TOTAL weekly lasting variance: diffusive core plus jump variance when active)."""
+    (sigma_L^2 is the TOTAL weekly lasting variance: diffusive core plus jump variance when active).
+
+    When ``balance_bottom=True`` (opt-in), interpolates g onto all N ranks and returns the
+    net boundary outflow sum(g) equally to the lowest 10% of ranks so sum_k g(k) == 0.
+    """
     k = np.unique(np.round(np.geomspace(1, N, 64)).astype(int)).astype(float)
     S, lev = _smooth_ladder_slope(ladder_desc, k)
     u = np.clip(lev - L_K, u_lo, u_hi)
@@ -343,6 +348,14 @@ def _closed_form_atlas_drift(sigma_L0: float, beta: float, L_K: float, u_lo: flo
     k_all = np.concatenate([[1.0], km, [float(N)]])
     g_all = np.concatenate([[g[0]], g, [g[-1]]])
     z_all = np.log(np.clip((k_all - 0.5) / N, Z_CLIP, 1.0))
+    if balance_bottom:
+        k_full = np.arange(1, N + 1, dtype=float)
+        z_full = np.log(np.clip((k_full - 0.5) / N, Z_CLIP, 1.0))
+        g_full = np.interp(z_full, z_all, g_all)
+        low = k_full > 0.9 * N
+        if np.any(low):
+            g_full[low] -= float(np.sum(g_full)) / float(np.sum(low))
+        return z_full, g_full
     return z_all, g_all
 
 
@@ -916,6 +929,7 @@ def estimate_common(
     fit_gamma_L: bool = False,
     asymmetry: bool = False,
     scale_moment: str = "meta",
+    balance_bottom: bool = False,
 ) -> CommonParams:
     """Estimate the Common Rank-Diffusion meta-model (11-12 core scalars; 14-15 with asymmetry=True).
 
@@ -1364,7 +1378,10 @@ def estimate_common(
         _jfn = _surge_scale_of if jump_dist == "laplace" else _jump_scale_of
         def jump_var_fn(z_arr, _lam=jump_lam, _c=jump_c, _b=b_xi, _zk=z_K, _fn=_jfn):
             return _lam * _c * _fn(_b, z_arr, _zk) ** 2
-    dz, dg = _closed_form_atlas_drift(sigma_L0, beta, L_K, u_lo, u_hi, ladder_obs, N, jump_var_fn=jump_var_fn)
+    dz, dg = _closed_form_atlas_drift(
+        sigma_L0, beta, L_K, u_lo, u_hi, ladder_obs, N,
+        jump_var_fn=jump_var_fn, balance_bottom=balance_bottom,
+    )
 
     diag = dict(
         D=D.tolist(), H=H, sse_phi=float(sse_best), scale_moment=scale_moment,
